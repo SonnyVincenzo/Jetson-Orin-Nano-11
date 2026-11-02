@@ -1,0 +1,19 @@
+
+QUIZ 1:
+
+Q1.1: c) To create a new thread
+
+Q1.2: d) 10
+
+Q1.3: a) The main thread always finishes last
+
+Q1.4: a) It ensures that the main thread waits for the worker threads to finishes
+
+Q1.5: c) Terminates the current thread
+
+Q1.6:   cores:        6 
+        CPU max MHz:  1728,0000
+        Model name:   Cortex-A78AE
+        Architecture: aarch64
+        Byte Order:   Little Endian
+

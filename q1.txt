@@ -3,7 +3,7 @@ QUIZ 1:
 
 Q1.1: c) To create a new thread
 
-Q1.2: d) 10
+Q1.2: d) 6
 
 Q1.3: a) The main thread always finishes last
 

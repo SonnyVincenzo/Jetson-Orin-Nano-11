@@ -1,0 +1,380 @@
+////////////////////////////////////// 1 threads  std ///////////////////////////
+hpc29@jetson11:~/lab1$ ./mult_threads 1 100000000 1 0
+Threads:      1
+Mode:         0
+Elapsed time: 0.086393
+hpc29@jetson11:~/lab1$ ./mult_threads 1 100000000 1 0
+Threads:      1
+Mode:         0
+Elapsed time: 0.084878
+hpc29@jetson11:~/lab1$ ./mult_threads 1 100000000 1 0
+Threads:      1
+Mode:         0
+Elapsed time: 0.085494
+////////////////////////////////////// 2 threads std ///////////////////////////
+hpc29@jetson11:~/lab1$ ./mult_threads 2 100000000 1 0
+Threads:      2
+Mode:         0
+Elapsed time: 0.051228
+hpc29@jetson11:~/lab1$ ./mult_threads 2 100000000 1 0
+Threads:      2
+Mode:         0
+Elapsed time: 0.049637
+hpc29@jetson11:~/lab1$ ./mult_threads 2 100000000 1 0
+Threads:      2
+Mode:         0
+Elapsed time: 0.051900
+////////////////////////////////////// 3 threads std ///////////////////////////
+hpc29@jetson11:~/lab1$ ./mult_threads 3 100000000 1 0
+Threads:      3
+Mode:         0
+Elapsed time: 0.034818
+hpc29@jetson11:~/lab1$ ./mult_threads 3 100000000 1 0
+Threads:      3
+Mode:         0
+Elapsed time: 0.035023
+hpc29@jetson11:~/lab1$ ./mult_threads 3 100000000 1 0
+Threads:      3
+Mode:         0
+Elapsed time: 0.036516
+////////////////////////////////////// 4 threads std ///////////////////////////
+hpc29@jetson11:~/lab1$ ./mult_threads 4 100000000 1 0
+Threads:      4
+Mode:         0
+Elapsed time: 0.039396
+hpc29@jetson11:~/lab1$ ./mult_threads 4 100000000 1 0
+Threads:      4
+Mode:         0
+Elapsed time: 0.039549
+hpc29@jetson11:~/lab1$ ./mult_threads 4 100000000 1 0
+Threads:      4
+Mode:         0
+Elapsed time: 0.038805
+
+hpc29@jetson11:~/lab1$ ./mult_threads 6 100000000 1 0
+Threads:      6
+Mode:         0
+Elapsed time: 0.032950
+hpc29@jetson11:~/lab1$ ./mult_threads 6 100000000 1 0
+Threads:      6
+Mode:         0
+Elapsed time: 0.032971
+hpc29@jetson11:~/lab1$ ./mult_threads 6 100000000 1 0
+Threads:      6
+Mode:         0
+Elapsed time: 0.031283
+
+hpc29@jetson11:~/lab1$ ./mult_threads 8 100000000 1 0
+Threads:      8
+Mode:         0
+Elapsed time: 0.032728
+hpc29@jetson11:~/lab1$ ./mult_threads 8 100000000 1 0
+Threads:      8
+Mode:         0
+Elapsed time: 0.031052
+hpc29@jetson11:~/lab1$ ./mult_threads 8 100000000 1 0
+Threads:      8
+Mode:         0
+Elapsed time: 0.035741
+
+hpc29@jetson11:~/lab1$ ./mult_threads 12 100000000 1 0
+Threads:      12
+Mode:         0
+Elapsed time: 0.035322
+hpc29@jetson11:~/lab1$ ./mult_threads 12 100000000 1 0
+Threads:      12
+Mode:         0
+Elapsed time: 0.035254
+hpc29@jetson11:~/lab1$ ./mult_threads 12 100000000 1 0
+Threads:      12
+Mode:         0
+Elapsed time: 0.029174
+
+
+
+
+
+
+hpc29@jetson11:~/lab1$ ./mult_threads 1 4096 25000 0
+Threads:      1
+Mode:         0
+Elapsed time: 0.086132
+hpc29@jetson11:~/lab1$ ./mult_threads 1 4096 25000 0
+Threads:      1
+Mode:         0
+Elapsed time: 0.087221
+hpc29@jetson11:~/lab1$ ./mult_threads 1 4096 25000 0
+Threads:      1
+Mode:         0
+Elapsed time: 0.086097
+
+hpc29@jetson11:~/lab1$ ./mult_threads 2 4096 25000 0
+Threads:      2
+Mode:         0
+Elapsed time: 0.044107
+hpc29@jetson11:~/lab1$ ./mult_threads 2 4096 25000 0
+Threads:      2
+Mode:         0
+Elapsed time: 0.042378
+hpc29@jetson11:~/lab1$ ./mult_threads 2 4096 25000 0
+Threads:      2
+Mode:         0
+Elapsed time: 0.042134
+
+hpc29@jetson11:~/lab1$ ./mult_threads 3 4096 25000 0
+Threads:      3
+Mode:         0
+Elapsed time: 0.029705
+hpc29@jetson11:~/lab1$ ./mult_threads 3 4096 25000 0
+Threads:      3
+Mode:         0
+Elapsed time: 0.029508
+hpc29@jetson11:~/lab1$ ./mult_threads 3 4096 25000 0
+Threads:      3
+Mode:         0
+Elapsed time: 0.029611
+
+hpc29@jetson11:~/lab1$ ./mult_threads 4 4096 25000 0
+Threads:      4
+Mode:         0
+Elapsed time: 0.021841
+hpc29@jetson11:~/lab1$ ./mult_threads 4 4096 25000 0
+Threads:      4
+Mode:         0
+Elapsed time: 0.023679
+hpc29@jetson11:~/lab1$ ./mult_threads 4 4096 25000 0
+Threads:      4
+Mode:         0
+Elapsed time: 0.025854
+
+hpc29@jetson11:~/lab1$ ./mult_threads 6 4096 25000 0
+Threads:      6
+Mode:         0
+Elapsed time: 0.027117
+hpc29@jetson11:~/lab1$ ./mult_threads 6 4096 25000 0
+Threads:      6
+Mode:         0
+Elapsed time: 0.027573
+hpc29@jetson11:~/lab1$ ./mult_threads 6 4096 25000 0
+Threads:      6
+Mode:         0
+Elapsed time: 0.028070
+
+hpc29@jetson11:~/lab1$ ./mult_threads 8 4096 25000 0
+Threads:      8
+Mode:         0
+Elapsed time: 0.022222
+hpc29@jetson11:~/lab1$ ./mult_threads 8 4096 25000 0
+Threads:      8
+Mode:         0
+Elapsed time: 0.020954
+hpc29@jetson11:~/lab1$ ./mult_threads 8 4096 25000 0
+Threads:      8
+Mode:         0
+Elapsed time: 0.021121
+
+hpc29@jetson11:~/lab1$ ./mult_threads 12 4096 25000 0
+Threads:      12
+Mode:         0
+Elapsed time: 0.021229
+hpc29@jetson11:~/lab1$ ./mult_threads 12 4096 25000 0
+Threads:      12
+Mode:         0
+Elapsed time: 0.022726
+hpc29@jetson11:~/lab1$ ./mult_threads 12 4096 25000 0
+Threads:      12
+Mode:         0
+Elapsed time: 0.022722
+
+
+
+
+
+
+
+//////////////////////////////////////////NEON///////////////////////////////////
+hpc29@jetson11:~/lab1$ ./mult_threads 1 100000000 1 1
+Threads:      1
+Mode:         1
+Elapsed time: 0.082651
+hpc29@jetson11:~/lab1$ ./mult_threads 1 100000000 1 1
+Threads:      1
+Mode:         1
+Elapsed time: 0.082716
+hpc29@jetson11:~/lab1$ ./mult_threads 1 100000000 1 1
+Threads:      1
+Mode:         1
+Elapsed time: 0.082419
+
+hpc29@jetson11:~/lab1$ ./mult_threads 2 100000000 1 1
+Threads:      2
+Mode:         1
+Elapsed time: 0.054112
+hpc29@jetson11:~/lab1$ ./mult_threads 2 100000000 1 1
+Threads:      2
+Mode:         1
+Elapsed time: 0.053659
+hpc29@jetson11:~/lab1$ ./mult_threads 2 100000000 1 1
+Threads:      2
+Mode:         1
+Elapsed time: 0.048705
+
+hpc29@jetson11:~/lab1$ ./mult_threads 3 100000000 1 1
+Threads:      3
+Mode:         1
+Elapsed time: 0.035136
+hpc29@jetson11:~/lab1$ ./mult_threads 3 100000000 1 1
+Threads:      3
+Mode:         1
+Elapsed time: 0.035182
+hpc29@jetson11:~/lab1$ ./mult_threads 3 100000000 1 1
+Threads:      3
+Mode:         1
+Elapsed time: 0.035862
+
+hpc29@jetson11:~/lab1$ ./mult_threads 4 100000000 1 1
+Threads:      4
+Mode:         1
+Elapsed time: 0.037576
+hpc29@jetson11:~/lab1$ ./mult_threads 4 100000000 1 1
+Threads:      4
+Mode:         1
+Elapsed time: 0.029282
+hpc29@jetson11:~/lab1$ ./mult_threads 4 100000000 1 1
+Threads:      4
+Mode:         1
+Elapsed time: 0.039451
+
+hpc29@jetson11:~/lab1$ ./mult_threads 6 100000000 1 1
+Threads:      6
+Mode:         1
+Elapsed time: 0.037892
+hpc29@jetson11:~/lab1$ ./mult_threads 6 100000000 1 1
+Threads:      6
+Mode:         1
+Elapsed time: 0.034271
+hpc29@jetson11:~/lab1$ ./mult_threads 6 100000000 1 1
+Threads:      6
+Mode:         1
+Elapsed time: 0.032553
+
+hpc29@jetson11:~/lab1$ ./mult_threads 8 100000000 1 1
+Threads:      8
+Mode:         1
+Elapsed time: 0.031363
+hpc29@jetson11:~/lab1$ ./mult_threads 8 100000000 1 1
+Threads:      8
+Mode:         1
+Elapsed time: 0.037058
+hpc29@jetson11:~/lab1$ ./mult_threads 8 100000000 1 1
+Threads:      8
+Mode:         1
+Elapsed time: 0.033437
+
+hpc29@jetson11:~/lab1$ ./mult_threads 12 100000000 1 1
+Threads:      12
+Mode:         1
+Elapsed time: 0.032700
+hpc29@jetson11:~/lab1$ ./mult_threads 12 100000000 1 1
+Threads:      12
+Mode:         1
+Elapsed time: 0.031613
+hpc29@jetson11:~/lab1$ ./mult_threads 12 100000000 1 1
+Threads:      12
+Mode:         1
+Elapsed time: 0.029352
+
+
+
+
+
+hpc29@jetson11:~/lab1$ ./mult_threads 1 4096 25000 1
+Threads:      1
+Mode:         1
+Elapsed time: 0.023349
+hpc29@jetson11:~/lab1$ ./mult_threads 1 4096 25000 1
+Threads:      1
+Mode:         1
+Elapsed time: 0.022942
+hpc29@jetson11:~/lab1$ ./mult_threads 1 4096 25000 1
+Threads:      1
+Mode:         1
+Elapsed time: 0.023029
+
+hpc29@jetson11:~/lab1$ ./mult_threads 2 4096 25000 1
+Threads:      2
+Mode:         1
+Elapsed time: 0.011735
+hpc29@jetson11:~/lab1$ ./mult_threads 2 4096 25000 1
+Threads:      2
+Mode:         1
+Elapsed time: 0.011714
+hpc29@jetson11:~/lab1$ ./mult_threads 2 4096 25000 1
+Threads:      2
+Mode:         1
+Elapsed time: 0.011748
+
+hpc29@jetson11:~/lab1$ ./mult_threads 3 4096 25000 1
+Threads:      3
+Mode:         1
+Elapsed time: 0.008128
+hpc29@jetson11:~/lab1$ ./mult_threads 3 4096 25000 1
+Threads:      3
+Mode:         1
+Elapsed time: 0.008189
+hpc29@jetson11:~/lab1$ ./mult_threads 3 4096 25000 1
+Threads:      3
+Mode:         1
+Elapsed time: 0.009155
+
+hpc29@jetson11:~/lab1$ ./mult_threads 4 4096 25000 1
+Threads:      4
+Mode:         1
+Elapsed time: 0.006411
+hpc29@jetson11:~/lab1$ ./mult_threads 4 4096 25000 1
+Threads:      4
+Mode:         1
+Elapsed time: 0.008118
+hpc29@jetson11:~/lab1$ ./mult_threads 4 4096 25000 1
+Threads:      4
+Mode:         1
+Elapsed time: 0.006280
+
+hpc29@jetson11:~/lab1$ ./mult_threads 6 4096 25000 1
+Threads:      6
+Mode:         1
+Elapsed time: 0.006000
+hpc29@jetson11:~/lab1$ ./mult_threads 6 4096 25000 1
+Threads:      6
+Mode:         1
+Elapsed time: 0.006410
+hpc29@jetson11:~/lab1$ ./mult_threads 6 4096 25000 1
+Threads:      6
+Mode:         1
+Elapsed time: 0.006145
+
+hpc29@jetson11:~/lab1$ ./mult_threads 8 4096 25000 1
+Threads:      8
+Mode:         1
+Elapsed time: 0.006266
+hpc29@jetson11:~/lab1$ ./mult_threads 8 4096 25000 1
+Threads:      8
+Mode:         1
+Elapsed time: 0.006129
+hpc29@jetson11:~/lab1$ ./mult_threads 8 4096 25000 1
+Threads:      8
+Mode:         1
+Elapsed time: 0.006475
+
+hpc29@jetson11:~/lab1$ ./mult_threads 12 4096 25000 1
+Threads:      12
+Mode:         1
+Elapsed time: 0.006396
+hpc29@jetson11:~/lab1$ ./mult_threads 12 4096 25000 1
+Threads:      12
+Mode:         1
+Elapsed time: 0.006527
+hpc29@jetson11:~/lab1$ ./mult_threads 12 4096 25000 1
+Threads:      12
+Mode:         1
+Elapsed time: 0.006800

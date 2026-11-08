@@ -136,14 +136,14 @@ int main(int argc, char* argv[]){
         w[t].use_neon   = use_neon;
 
         //start the thread
-        pthread_create(&threads[t], NULL, worker, &w[t]);
+        pthread_create(&th[t], NULL, worker, &w[t]);
     } 
     
     //TODO: pthread_join all threads, THEN the end time
 
     //wait for every thread to finish
     for(int t = 0; t < nthreads; t++){
-        pthread_join(threads[t], NULL);
+        pthread_join(th[t], NULL);
     }
 
     //stop timer

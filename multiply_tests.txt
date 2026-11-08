@@ -1,0 +1,36 @@
+hpc29@jetson11:~/lab1$ gcc -O0 multiply.c -o multiply
+hpc29@jetson11:~/lab1$ ./multiply
+Elapsed time std: 0.515522
+Elapsed time vec: 0.477030
+Speed-up vec/std: 1.08
+hpc29@jetson11:~/lab1$ ./multiply 4096 25000
+Elapsed time std: 0.511837
+Elapsed time vec: 0.481040
+Speed-up vec/std: 1.06
+hpc29@jetson11:~/lab1$ gcc -O1 multiply.c -o multiply
+hpc29@jetson11:~/lab1$ ./multiply
+Elapsed time std: 0.082349
+Elapsed time vec: 0.082746
+Speed-up vec/std: 1.00
+hpc29@jetson11:~/lab1$ ./multiply 4096 25000
+Elapsed time std: 0.081323
+Elapsed time vec: 0.022830
+Speed-up vec/std: 3.56
+hpc29@jetson11:~/lab1$ gcc -O2 multiply.c -o multiply
+hpc29@jetson11:~/lab1$ ./multiply
+Elapsed time std: 0.085721
+Elapsed time vec: 0.082756
+Speed-up vec/std: 1.04
+hpc29@jetson11:~/lab1$ ./multiply 4096 25000
+Elapsed time std: 0.084871
+Elapsed time vec: 0.022702
+Speed-up vec/std: 3.74
+hpc29@jetson11:~/lab1$ gcc -O3 multiply.c -o multiply
+hpc29@jetson11:~/lab1$ ./multiply
+Elapsed time std: 0.097320
+Elapsed time vec: 0.085432
+Speed-up vec/std: 1.14
+hpc29@jetson11:~/lab1$ ./multiply 4096 25000
+Elapsed time std: 0.021879
+Elapsed time vec: 0.022706
+Speed-up vec/std: 0.96

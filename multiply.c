@@ -26,7 +26,7 @@ void mult_vect(float* a, float* b, float* r, int num){
 
 int main(int argc, char *argv[]){
 
-    int num  = (argc > 1) ? atoi(argv[1]) : 100000000 //array length
+    int num  = (argc > 1) ? atoi(argv[1]) : 100000000; //array length
     int reps = (argc > 2) ? atoi(argv[2]) : 1; //passes
 
     float *a = (float*)aligned_alloc(16, num*sizeof(float));
@@ -67,7 +67,7 @@ int main(int argc, char *argv[]){
 
     free(a);
     free(b);
-    free(c);
+    free(r);
 
     return 0;
 }

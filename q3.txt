@@ -1,0 +1,51 @@
+
+QUIZ 3:
+
+Q3.1: 
+6 threads is the most optimal because it doesn't get much faster after that.
+Also, the jetson has 6 cores so each core is used and uses 1 thread each.
+
+Q3.2:
+using more than 1 core is faster because the work is divided among several threads.
+
+lecture 1. pg 18
+
+Q3.3:
+I expected 6 times the performance when I used 6 threads instead of 1. 
+Instead I only got around 3 times the performance.
+
+(1 thread time) / (6 thread time) = performance increase
+
+example: 0.086097/0.027117 = 3.2 times the performance
+
+I assume that it is because the threads share CPU and memory
+with each other, hence why the speed increase isn't linear.
+
+Q3.4:
+Small arrays speed up because the arrays fit inside the fast L1d cache. 
+The big arrays need to use the RAM which is slower than the cache.
+
+mult_vect with 6 threads: 0.006000 s 
+mult_std with 1 thread:   0.086097 s
+
+0.086097/0.006000 = 14.35 times faster
+
+lecture 1, pg 18
+
+Q3.5:
+
+100,000,000 elements -> 100000000 * 12 = 1.2 GB
+
+Bandwidth = Data transferred / Execution time
+
+mult_std 6 threads (big) : 0.031283
+(1.2 * 10^9) / 0.031283 = 38.4 GB/s
+
+mult_vect 6 threads (big): 0.032553 
+(1.2 * 10^9) / 0.032553 = 36.9 GB/s
+
+CPU can't reach the full 102 GB/s because it can't have enough
+memory requests at the same time. The GPU can handle much more threads
+and memory requests, which makes it use more bandwidth.
+
+*lecture 2, pg 23 (little's law)

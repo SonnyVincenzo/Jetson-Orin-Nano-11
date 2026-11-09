@@ -3,7 +3,7 @@ QUIZ 1:
 
 Q1.1: c) To create a new thread
 
-Q1.2: d) 6
+Q1.2: c) 6
 
 Q1.3: a) The main thread always finishes last
 
@@ -16,4 +16,12 @@ Q1.6:   cores:        6
         Model name:   Cortex-A78AE
         Architecture: aarch64
         Byte Order:   Little Endian
+        
+        Cache:  L1d:  64 kB
+                L1i:  64 kB
+                L2 : 256 kB
+                L3 :   2 MB
+
+
+                
 

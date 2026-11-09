@@ -2,3 +2,48 @@
 QUIZ 2:
 
 Q2.1: 
+The optimization level is faster the higher it gets.
+-O0 is the slowest while -O3 is the fastest.
+mult_vect is a little bit faster than mult_std on big array sizes
+but mult_vect is much faster on smaller arrays.
+mult_vect is around 3 times faster than mult_std on small array sizes
+and on -O1 and -O2 optimization level.
+On -O3, both mult_std and mult_vect perform about the same. 
+
+Q2.2: 
+My fastest big run move was 0.081634 seconds (mult_vect, -O3)
+Each element tranfers 12 bytes. 1 gb is 1000,000 bytes.
+12 * 100,000,000 = 1.2 GB.
+
+(1.2 * 10^9)/0.081634 = 14.7 GB/s. 
+
+*Lecture 2, pg 23
+
+Q2.3: 
+Neon is much faster in small arrays because the data fits
+in the fast CPU cache (L1d). In big arrays, it doesn't fit
+in just the caches, which makes the performance slower.
+
+*lecture 2 pg 17
+
+Q2.4:
+mult_std multiplies numbers 1 pair after another while 
+mult_vect multiplies 4 pair after another using NEON.
+When mult_std goes to -O3, it automatically calculates as well with
+the same method as mult_vect. 
+
+Q2.5:
+
+-O1:
+mult_std:   fmul	s0, s0, s1 
+mult_vect   fmul	v0.4s, v0.4s, v1.4s
+
+-O3:
+mult_std:   both    fmul	v0.4s, v0.4s, v1.4s and fmul	s0, s0, s1
+mult_vect:  fmul	v0.4s, v0.4s, v1.4s
+
+Q2.6:
+Just because something can use vectorization automatically, doesn't mean that 
+it will always do it right. Not all code is the same, hence why handwriting 
+NEON intrinsics is still important.
+

@@ -44,13 +44,13 @@ int main() {
         h_perm[i] = i;
     }
     //shuffle perm
-    /*
+    
     for(int i = N-1; i > 0; i--){
     
         int j = rand() % (i+1);
         std::swap(h_perm[i], h_perm[j]);
     }
-    */
+
     // Copy data from host to device
     cudaMemcpy(d_a, h_a, N * sizeof(float), cudaMemcpyHostToDevice);
     cudaMemcpy(d_b, h_b, N * sizeof(float), cudaMemcpyHostToDevice);

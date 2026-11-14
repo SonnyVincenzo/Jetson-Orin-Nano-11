@@ -31,7 +31,7 @@ __global__ void multKernel(int n, float* a, float* b, float* c)
     cudaMemcpy(d_a, h_a, N * sizeof(float), cudaMemcpyHostToDevice);
     cudaMemcpy(d_b, h_b, N * sizeof(float), cudaMemcpyHostToDevice);
     // Launch the kernel
-    multKernel<<<1, 256>>>(N, d_a, d_b, d_c);
+    multKernel<<<1, 1024>>>(N, d_a, d_b, d_c);
 
     // Copy result back to host
     cudaMemcpy(h_c, d_c, N * sizeof(float), cudaMemcpyDeviceToHost);

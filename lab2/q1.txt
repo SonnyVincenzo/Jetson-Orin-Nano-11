@@ -1,0 +1,8 @@
+
+QUIZ 1:
+
+Q1.1 How much time is spent in running the kernel, copying data from host to device and from device to host?
+
+
+Q1.2 Why is the performance so poor?
+

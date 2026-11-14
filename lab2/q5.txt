@@ -1,0 +1,23 @@
+
+QUIZ 5:
+
+Q5.1 Look at K = 1. How many times faster is the GPU? Why so little? Compare with your
+answer to Q3.2.
+
+Q5.2 Look at K = 1024. How many times faster is the GPU now? The memory traffic is the
+same as for K = 1. What limits the speed now?
+
+Q5.3 Compute the peak of each, in the 25 W mode: CPU = 6 cores × 2 NEON multiply-add
+units × 4 floats × 2 FLOPs × 1.344 GHz; GPU = 1024 CUDA cores × 2 FLOPs × 0.918 GHz.
+How close do you get at K = 1024? Why is the peak ratio not 1024/6 ≈ 170?
+
+Q5.4 fma_cpu.c works on 8 registers at once, x0 to x7. Why 8? What would happen with
+only one? (Lecture 3: latency and chains.)
+
+Q5.5 What is the maximum error now? Why? What else did the last cudaMemcpy do,
+apart from copying?
+
+Q5.6 Compare with Exercise 3: the kernel time, the copies and the whole program (real). Is
+the whole program faster? When would zero-copy pay most: a program that fills its buffers
+once, or one that uses the same buffers again and again, like camera frames in Lab 3?
+

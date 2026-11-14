@@ -1,0 +1,15 @@
+
+QUIZ 3:
+
+Q3.1 How much time is spent in running the kernel, copying data from host to device and
+from device to host? Better or worse than before? Why the difference?
+
+Q3.2 How many times faster is the GPU kernel than your best CPU version? Why is it not
+1024/6 ≈ 170 times faster?
+
+Q3.3 Now include the copies: is the GPU still faster? On the Jetson, CPU and GPU share one
+memory (Lecture 4): how could the copies be avoided?
+
+Q3.4 Compare the three launches: 1 block (Exercise 2), 48 blocks, and all 262144 blocks
+(Exercise 3). Why is 48 so much faster than 1? Why is 262144 not faster than 48?
+

@@ -1,0 +1,26 @@
+
+QUIZ 2:
+
+Q2.1 How much time is spent running the kernel, copying data from host to device and
+from device to host?
+
+Q2.2 How much has the performance improved? Try other block sizes than 256. 512?
+1024?
+
+Q2.3 Given two arrays A and B, both of size N, you launch a kernel with one thread per
+array element to multiply them. If you launch the kernel with <<<N, 1>>>, what does this
+configuration imply?
+
+Q2.4 If you're using a 1D grid and 1D block configuration for the kernel launch and you
+wish to compute the global index of a thread in the grid, which of the following formulas
+would you use?
+
+Q2.5 In a kernel where each thread writes its result to an output array, how can threadIdx
+be used to avoid race conditions?
+
+Q2.6 If threads within a block access contiguous memory locations in the arrays A and B
+during multiplication, this is termed as:
+
+Q2.7 If you want to load elements of arrays A and B into a faster on-chip memory before
+performing the multiplication, which memory space in CUDA would you use?
+

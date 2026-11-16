@@ -2,7 +2,10 @@
 QUIZ 1:
 
 Q1.1 How much time is spent in running the kernel, copying data from host to device and from device to host?
-
+    Kernel:         9 989 955 584 ns = 9989.96 ms
+    Host-to-device:    70 141 536 ns =   70.14 ms 
+    Device-to-host:    61 709 856 ns =   61.71 ms 
 
 Q1.2 Why is the performance so poor?
-
+    The performance is poor because it is only launched on one CUDA thread. 
+    Because of this, there is no parallell processing happening.

@@ -3,24 +3,46 @@ QUIZ 2:
 
 Q2.1 How much time is spent running the kernel, copying data from host to device and
 from device to host?
+    Kernel:         200 067 264 ns = 200.07 ms
+    Host-to-device:  69 800 224 ns =  69.80 ms
+    Device-to-host:  61 819 328 ns =  61.82 ms
 
 Q2.2 How much has the performance improved? Try other block sizes than 256. 512?
 1024?
+       1:   9989.96 ms
+     256:   200.1   ms
+     512:   161.53  ms
+    1024:   52.97   ms
+
+    From 1 to 256, the performance was improved by about 50 times. 
+    From 1 to 512, it was improved by about 62 times.
+    Fromt 1 to 1024, it was improved by about 189 times.
 
 Q2.3 Given two arrays A and B, both of size N, you launch a kernel with one thread per
 array element to multiply them. If you launch the kernel with <<<N, 1>>>, what does this
 configuration imply?
+    <<<N, 1>>> means that N is the number of blocks which each containing 1 thread. 
+    If it was <<<N, 256>>>, it would mean that N number of blocks each contain 256 threads.
 
 Q2.4 If you're using a 1D grid and 1D block configuration for the kernel launch and you
 wish to compute the global index of a thread in the grid, which of the following formulas
 would you use?
+    index = blockIdx.x * blockDim.x + threadIdx.x
 
 Q2.5 In a kernel where each thread writes its result to an output array, how can threadIdx
 be used to avoid race conditions?
+    threadIdx is used to ensure that each thread writes to a different memory location.
+
+*lecture 5, pg 13
 
 Q2.6 If threads within a block access contiguous memory locations in the arrays A and B
 during multiplication, this is termed as:
+    It is termed as coalesced memory access.
+    
+*lecture 5, pg 4
 
 Q2.7 If you want to load elements of arrays A and B into a faster on-chip memory before
 performing the multiplication, which memory space in CUDA would you use?
+    The memory space in CUDA to be used is shared memory.
 
+lecture 5, pg 22

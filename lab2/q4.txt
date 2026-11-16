@@ -4,5 +4,18 @@ QUIZ 4:
 Q4.1 How much time is spent in running the kernel, copying data from host to device and
 from device to host?
 
+    Sequential:
+    Kernel:          17 662 848   ns   =  17.66 ms
+    Host-to-device:  105 640 576  ns   = 105.64 ms
+    Device-to-host:  61 943 072   ns   =  61.94 ms
+
+    Shuffled:
+    Kernel:          8 106 684 032 ns   =  8106.68 ms
+    Host-to-device:  104 446 272   ns   =   104.45 ms
+    Device-to-host:  102 347 232   ns   =   102.35 ms
+
 Q4.2 Why is the performance so poor now?
+    The performance is poor because the memory is accessed in random locations instead
+    of the neighboring memory locations. It needs to do more memory transactions than necessary 
+    to do the same task. 
 

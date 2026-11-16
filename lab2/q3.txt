@@ -3,13 +3,42 @@ QUIZ 3:
 
 Q3.1 How much time is spent in running the kernel, copying data from host to device and
 from device to host? Better or worse than before? Why the difference?
+    Kernel:          18 628 256 ns = 18.63 ms
+    Host-to-device:  70 634 304 ns = 70.63 ms
+    Device-to-host:  62 663 008 ns = 62.66 ms
+
+    It is because, we use multiple blocks in exercise 3 compared to only one block in exercise 2.
 
 Q3.2 How many times faster is the GPU kernel than your best CPU version? Why is it not
 1024/6 ≈ 170 times faster?
 
+Exercise 3 GPU kernel time:        18.63 ms   
+6 CPU threads NEON big array time: 32.55 ms      
+
+The GPU kernel time is about 1.75 times faster than The CPU time. Far less than 170 times.
+The reason for this is because the multiplication depends on how quickly data is 
+read and written on the memory instead of how many cores are available. The memory
+becomes a bottleneck.
+
+*lecture 4, pg 4
+
 Q3.3 Now include the copies: is the GPU still faster? On the Jetson, CPU and GPU share one
 memory (Lecture 4): how could the copies be avoided?
+    No because time still needs to be spent to read and write the data from the memory. 
+    When taking that time into account and adding it on top of the kernel time, 
+    it becomes slower than what it would be on the CPU.
+    The copies can be avoided by accessing the mapped host memory 
+    instead of needing a separate cudaMemcpy operation. 
+
+*lecture 4, pg 9
+*lecture 5, pg 24
 
 Q3.4 Compare the three launches: 1 block (Exercise 2), 48 blocks, and all 262144 blocks
 (Exercise 3). Why is 48 so much faster than 1? Why is 262144 not faster than 48?
 
+    When it goes from 1 to 48 blocks, the GPU can distribute its work through all 8 
+    of its streaming multiprocessors. However, when it goes from 48 to 262144,
+    there is only a limited amount of blocks that can work simultaneously. 
+    The remaining blocks need to wait for their turn. 
+
+*lecture 4, pg 9

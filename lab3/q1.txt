@@ -6,6 +6,7 @@ Q1.1 What is the purpose of the videoSource object?
 Q1.2 What is the purpose of the videoOutput object?
 
 Q1.3 What frame rate and image size are reported when running the application?
+19.2 fps and 1280x720
 
 Q1.4 Where is the captured image stored?
 

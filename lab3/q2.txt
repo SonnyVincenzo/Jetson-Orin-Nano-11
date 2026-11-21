@@ -1,0 +1,24 @@
+
+QUIZ 2:
+
+Q2.1 What is A in this context?
+
+Q2.2 For our application right now, is it of any use?
+
+Q2.3 What is your best performance?
+
+Q2.4 Which is fastest, and why? Think of which pixels one warp handles (Lecture 5).
+
+
+Q2.5 In the cuda_gpu_kern_sum table your kernel and the library's I420ToRGB are
+listed together. Yours computes a weighted sum of three bytes per pixel; the library's
+converts each pixel from YUV, reading three planes. Which one takes longer? Should it?
+
+Q2.6 What is the difference between an FMA and a MUL instruction? How does the gray
+scale formula become one multiplication and two multiply-adds?
+
+
+Q2.7 Compare the two outputs and the two kernel times. What did you change in the code,
+and why does the GPU care so much when the instruction count is the same?
+
+Q2.8 How many times faster is your best kernel than the CPU loop? Is that what you expected from Lab 2?

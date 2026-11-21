@@ -1,0 +1,26 @@
+
+QUIZ 1:
+
+Q1.1 What is the purpose of the videoSource object?
+
+Q1.2 What is the purpose of the videoOutput object?
+
+Q1.3 What frame rate and image size are reported when running the application?
+
+Q1.4 Where is the captured image stored?
+
+Q1.5 In what format is each pixel stored?
+
+Q1.6 How much memory is needed per pixel?
+
+Q1.7 How much memory is needed for the entire image?
+
+Q1.8 What is the name of the CUDA kernel, and what do you think is the purpose of it?
+
+Q1.9 In average, how much time does it consume?
+
+Q1.10 In average, how much time does it consume now?
+
+Q1.11 Try to explain any differences from before?
+
+Q1.12 Does the image consume more or less memory after the type-change?

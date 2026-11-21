@@ -1,0 +1,7 @@
+
+QUIZ 3:
+
+
+Q3.1 Which allocation did you choose for the output buffer, and why?
+
+Q3.2 Compare the frame rate in the status bar with Exercise 2. Does the second buffer and window cost anything?

@@ -79,82 +79,350 @@ glDisplay video options:
 [gstreamer] gstreamer changed state from PAUSED to PLAYING ==> capsfilter0
 [gstreamer] gstreamer changed state from PAUSED to PLAYING ==> v4l2src0
 [gstreamer] gstreamer message stream-start ==> pipeline0
-[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[gstreamer] gstCamera -- onPreroll
+[gstreamer] gstCamera -- onPreroll
 [0;33m[gstreamer] gstBufferManager -- map buffer size was less than max size (1382400 vs 1382407)
 [0m[gstreamer] gstBufferManager recieve caps:  video/x-raw, format=(string)I420, width=(int)1280, height=(int)720, interlace-mode=(string)progressive, multiview-mode=(string)mono, multiview-flags=(GstVideoMultiviewFlagsSet)0:ffffffff:/right-view-first/left-flipped/left-flopped/right-flipped/right-flopped/half-aspect/mixed-mono, pixel-aspect-ratio=(fraction)1/1, chroma-site=(string)jpeg, colorimetry=(string)1:4:0:0, framerate=(fraction)25/1
 [gstreamer] gstBufferManager -- recieved first frame, codec=MJPEG format=i420 width=1280 height=720 size=1382407
-[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[cuda]   allocated 4 ring buffers (1382407 bytes each, 5529628 bytes total)
+[cuda]   allocated 4 ring buffers (1382407 bytes each, 5529628 bytes total)
 [cuda]   allocated 4 ring buffers (8 bytes each, 32 bytes total)
 [gstreamer] gstreamer changed state from READY to PAUSED ==> mysink
 [gstreamer] gstreamer message async-done ==> pipeline0
 [gstreamer] gstreamer message latency ==> mysink
 [gstreamer] gstreamer changed state from PAUSED to PLAYING ==> mysink
 [gstreamer] gstreamer changed state from PAUSED to PLAYING ==> pipeline0
+[gstreamer] gstreamer message qos ==> v4l2src0
 [cuda]   allocated 4 ring buffers (3686400 bytes each, 14745600 bytes total)
 [OpenGL] glDisplay -- set the window size to 1280x720
 [OpenGL] creating 1280x720 texture (GL_RGBA8 format, 3686400 bytes)
 [cuda]   registered openGL texture for interop access (1280x720, GL_RGBA8, 3686400 bytes)
-fps: 1.5
-[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[gstreamer] gstreamer message qos ==> v4l2src0
-fps: 1.1
-[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[gstreamer] gstreamer message qos ==> v4l2src0
-fps: 0.5
-[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 6.2
+fps: 7.4
+fps: 8.9
+fps: 10.4
+fps: 11.7
+fps: 13.1
+fps: 14.4
+fps: 15.6
+fps: 16.8
+fps: 17.7
+fps: 18.8
+fps: 19.5
+fps: 20.4
+fps: 20.8
+fps: 21.5
+fps: 21.8
+fps: 22.4
+fps: 22.4
+fps: 22.9
+fps: 22.9
+fps: 23.3
+fps: 23.6
+fps: 23.4
+fps: 23.6
+fps: 23.5
+fps: 23.8
+fps: 23.6
+fps: 23.9
+fps: 23.6
+fps: 23.9
+fps: 23.5
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 23.9
+fps: 23.8
+fps: 23.8
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 23.8
+fps: 23.7
+fps: 23.8
+fps: 24.2
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 24.1
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 24.1
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 23.9
+fps: 23.8
+fps: 23.9
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.2
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 24.1
+fps: 23.9
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 24.1
+fps: 23.9
+fps: 24.0
+fps: 23.8
+fps: 23.9
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.2
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.1
+fps: 23.8
+fps: 23.9
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.6
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.6
+fps: 24.0
+fps: 23.6
+fps: 24.0
+fps: 24.2
+fps: 23.9
+fps: 23.9
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 23.9
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 24.0
+fps: 24.1
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.8
+fps: 23.7
+fps: 23.9
+fps: 24.2
+fps: 23.9
+fps: 24.0
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.7
+fps: 23.8
+fps: 24.0
+fps: 24.2
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 24.2
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 23.9
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.1
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 24.2
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.1
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 24.2
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
 [OpenGL] glDisplay -- the window has been closed
-fps: 0.4
+fps: 24.0
 Collecting data...
-Generating '/tmp/nsys-report-aa71.qdstrm'
-[1/7] [0%                          ] report9.nsys-rep[1/7] [0%                          ] report9.nsys-rep[1/7] [==21%                       ] report9.nsys-rep[1/7] [=========43%                ] report9.nsys-rep[1/7] [============57%             ] report9.nsys-rep[1/7] [==================75%       ] report9.nsys-rep[1/7] [======================92%   ] report9.nsys-rep[1/7] [=======================93%  ] report9.nsys-rep[1/7] [=======================94%  ] report9.nsys-rep[1/7] [=======================95%  ] report9.nsys-rep[1/7] [=======================96%  ] report9.nsys-rep[1/7] [========================97% ] report9.nsys-rep[1/7] [========================98% ] report9.nsys-rep[1/7] [========================100%] report9.nsys-rep[1/7] [========================100%] report9.nsys-rep
-[2/7] [0%                          ] report9.sqlite[2/7] [1%                          ] report9.sqlite[2/7] [2%                          ] report9.sqlite[2/7] [3%                          ] report9.sqlite[2/7] [4%                          ] report9.sqlite[2/7] [5%                          ] report9.sqlite[2/7] [6%                          ] report9.sqlite[2/7] [7%                          ] report9.sqlite[2/7] [8%                          ] report9.sqlite[2/7] [9%                          ] report9.sqlite[2/7] [10%                         ] report9.sqlite[2/7] [11%                         ] report9.sqlite[2/7] [12%                         ] report9.sqlite[2/7] [13%                         ] report9.sqlite[2/7] [14%                         ] report9.sqlite[2/7] [=15%                        ] report9.sqlite[2/7] [=16%                        ] report9.sqlite[2/7] [=17%                        ] report9.sqlite[2/7] [==18%                       ] report9.sqlite[2/7] [==19%                       ] report9.sqlite[2/7] [==20%                       ] report9.sqlite[2/7] [==21%                       ] report9.sqlite[2/7] [===22%                      ] report9.sqlite[2/7] [===23%                      ] report9.sqlite[2/7] [===24%                      ] report9.sqlite[2/7] [====25%                     ] report9.sqlite[2/7] [====26%                     ] report9.sqlite[2/7] [====27%                     ] report9.sqlite[2/7] [====28%                     ] report9.sqlite[2/7] [=====29%                    ] report9.sqlite[2/7] [=====30%                    ] report9.sqlite[2/7] [=====31%                    ] report9.sqlite[2/7] [=====32%                    ] report9.sqlite[2/7] [======33%                   ] report9.sqlite[2/7] [======34%                   ] report9.sqlite[2/7] [======35%                   ] report9.sqlite[2/7] [=======36%                  ] report9.sqlite[2/7] [=======37%                  ] report9.sqlite[2/7] [=======38%                  ] report9.sqlite[2/7] [=======39%                  ] report9.sqlite[2/7] [========40%                 ] report9.sqlite[2/7] [========41%                 ] report9.sqlite[2/7] [========42%                 ] report9.sqlite[2/7] [=========43%                ] report9.sqlite[2/7] [=========44%                ] report9.sqlite[2/7] [=========45%                ] report9.sqlite[2/7] [=========46%                ] report9.sqlite[2/7] [==========47%               ] report9.sqlite[2/7] [==========48%               ] report9.sqlite[2/7] [==========49%               ] report9.sqlite[2/7] [===========50%              ] report9.sqlite[2/7] [===========51%              ] report9.sqlite[2/7] [===========52%              ] report9.sqlite[2/7] [===========53%              ] report9.sqlite[2/7] [============54%             ] report9.sqlite[2/7] [============55%             ] report9.sqlite[2/7] [============56%             ] report9.sqlite[2/7] [============57%             ] report9.sqlite[2/7] [=============58%            ] report9.sqlite[2/7] [=============59%            ] report9.sqlite[2/7] [=============60%            ] report9.sqlite[2/7] [==============61%           ] report9.sqlite[2/7] [==============62%           ] report9.sqlite[2/7] [==============63%           ] report9.sqlite[2/7] [==============64%           ] report9.sqlite[2/7] [===============65%          ] report9.sqlite[2/7] [===============66%          ] report9.sqlite[2/7] [===============67%          ] report9.sqlite[2/7] [================68%         ] report9.sqlite[2/7] [================69%         ] report9.sqlite[2/7] [================70%         ] report9.sqlite[2/7] [================71%         ] report9.sqlite[2/7] [=================72%        ] report9.sqlite[2/7] [=================73%        ] report9.sqlite[2/7] [=================74%        ] report9.sqlite[2/7] [==================75%       ] report9.sqlite[2/7] [==================76%       ] report9.sqlite[2/7] [==================77%       ] report9.sqlite[2/7] [==================78%       ] report9.sqlite[2/7] [===================79%      ] report9.sqlite[2/7] [===================80%      ] report9.sqlite[2/7] [===================81%      ] report9.sqlite[2/7] [===================82%      ] report9.sqlite[2/7] [====================83%     ] report9.sqlite[2/7] [====================84%     ] report9.sqlite[2/7] [====================85%     ] report9.sqlite[2/7] [=====================86%    ] report9.sqlite[2/7] [=====================87%    ] report9.sqlite[2/7] [=====================88%    ] report9.sqlite[2/7] [=====================89%    ] report9.sqlite[2/7] [======================90%   ] report9.sqlite[2/7] [======================91%   ] report9.sqlite[2/7] [======================92%   ] report9.sqlite[2/7] [=======================93%  ] report9.sqlite[2/7] [=======================94%  ] report9.sqlite[2/7] [=======================95%  ] report9.sqlite[2/7] [=======================96%  ] report9.sqlite[2/7] [========================97% ] report9.sqlite[2/7] [========================98% ] report9.sqlite[2/7] [========================99% ] report9.sqlite[2/7] [========================100%] report9.sqlite[2/7] [========================100%] report9.sqlite
-SKIPPED: /home/hpc29/Jetson-Orin-Nano-11/lab3/report9.sqlite does not contain NV Tools Extension (NVTX) data.
+Generating '/tmp/nsys-report-5c07.qdstrm'
+[1/7] [0%                          ] report11.nsys-rep[1/7] [0%                          ] report11.nsys-rep[1/7] [=====29%                    ] report11.nsys-rep[1/7] [===========53%              ] report11.nsys-rep[1/7] [=============60%            ] report11.nsys-rep[1/7] [================68%         ] report11.nsys-rep[1/7] [======================92%   ] report11.nsys-rep[1/7] [=======================93%  ] report11.nsys-rep[1/7] [=======================94%  ] report11.nsys-rep[1/7] [========================100%] report11.nsys-rep[1/7] [========================100%] report11.nsys-rep
+[2/7] [0%                          ] report11.sqlite[2/7] [1%                          ] report11.sqlite[2/7] [2%                          ] report11.sqlite[2/7] [3%                          ] report11.sqlite[2/7] [4%                          ] report11.sqlite[2/7] [5%                          ] report11.sqlite[2/7] [6%                          ] report11.sqlite[2/7] [7%                          ] report11.sqlite[2/7] [8%                          ] report11.sqlite[2/7] [9%                          ] report11.sqlite[2/7] [10%                         ] report11.sqlite[2/7] [11%                         ] report11.sqlite[2/7] [12%                         ] report11.sqlite[2/7] [13%                         ] report11.sqlite[2/7] [14%                         ] report11.sqlite[2/7] [=15%                        ] report11.sqlite[2/7] [=16%                        ] report11.sqlite[2/7] [=17%                        ] report11.sqlite[2/7] [==18%                       ] report11.sqlite[2/7] [==19%                       ] report11.sqlite[2/7] [==20%                       ] report11.sqlite[2/7] [==21%                       ] report11.sqlite[2/7] [===22%                      ] report11.sqlite[2/7] [===23%                      ] report11.sqlite[2/7] [===24%                      ] report11.sqlite[2/7] [====25%                     ] report11.sqlite[2/7] [====26%                     ] report11.sqlite[2/7] [====27%                     ] report11.sqlite[2/7] [====28%                     ] report11.sqlite[2/7] [=====29%                    ] report11.sqlite[2/7] [=====30%                    ] report11.sqlite[2/7] [=====31%                    ] report11.sqlite[2/7] [=====32%                    ] report11.sqlite[2/7] [======33%                   ] report11.sqlite[2/7] [======34%                   ] report11.sqlite[2/7] [======35%                   ] report11.sqlite[2/7] [=======36%                  ] report11.sqlite[2/7] [=======37%                  ] report11.sqlite[2/7] [=======38%                  ] report11.sqlite[2/7] [=======39%                  ] report11.sqlite[2/7] [========40%                 ] report11.sqlite[2/7] [========41%                 ] report11.sqlite[2/7] [========42%                 ] report11.sqlite[2/7] [=========43%                ] report11.sqlite[2/7] [=========44%                ] report11.sqlite[2/7] [=========45%                ] report11.sqlite[2/7] [=========46%                ] report11.sqlite[2/7] [==========47%               ] report11.sqlite[2/7] [==========48%               ] report11.sqlite[2/7] [==========49%               ] report11.sqlite[2/7] [===========50%              ] report11.sqlite[2/7] [===========51%              ] report11.sqlite[2/7] [===========52%              ] report11.sqlite[2/7] [===========53%              ] report11.sqlite[2/7] [============54%             ] report11.sqlite[2/7] [============55%             ] report11.sqlite[2/7] [============56%             ] report11.sqlite[2/7] [============57%             ] report11.sqlite[2/7] [=============58%            ] report11.sqlite[2/7] [=============59%            ] report11.sqlite[2/7] [=============60%            ] report11.sqlite[2/7] [==============61%           ] report11.sqlite[2/7] [==============62%           ] report11.sqlite[2/7] [==============63%           ] report11.sqlite[2/7] [==============64%           ] report11.sqlite[2/7] [===============65%          ] report11.sqlite[2/7] [===============66%          ] report11.sqlite[2/7] [===============67%          ] report11.sqlite[2/7] [================68%         ] report11.sqlite[2/7] [================69%         ] report11.sqlite[2/7] [================70%         ] report11.sqlite[2/7] [================71%         ] report11.sqlite[2/7] [=================72%        ] report11.sqlite[2/7] [=================73%        ] report11.sqlite[2/7] [=================74%        ] report11.sqlite[2/7] [==================75%       ] report11.sqlite[2/7] [==================76%       ] report11.sqlite[2/7] [==================77%       ] report11.sqlite[2/7] [==================78%       ] report11.sqlite[2/7] [===================79%      ] report11.sqlite[2/7] [===================80%      ] report11.sqlite[2/7] [===================81%      ] report11.sqlite[2/7] [===================82%      ] report11.sqlite[2/7] [====================83%     ] report11.sqlite[2/7] [====================84%     ] report11.sqlite[2/7] [====================85%     ] report11.sqlite[2/7] [=====================86%    ] report11.sqlite[2/7] [=====================87%    ] report11.sqlite[2/7] [=====================88%    ] report11.sqlite[2/7] [=====================89%    ] report11.sqlite[2/7] [======================90%   ] report11.sqlite[2/7] [======================91%   ] report11.sqlite[2/7] [======================92%   ] report11.sqlite[2/7] [=======================93%  ] report11.sqlite[2/7] [=======================94%  ] report11.sqlite[2/7] [=======================95%  ] report11.sqlite[2/7] [=======================96%  ] report11.sqlite[2/7] [========================97% ] report11.sqlite[2/7] [========================98% ] report11.sqlite[2/7] [========================99% ] report11.sqlite[2/7] [========================100%] report11.sqlite[2/7] [========================100%] report11.sqlite
+SKIPPED: /home/hpc29/Jetson-Orin-Nano-11/lab3/report11.sqlite does not contain NV Tools Extension (NVTX) data.
 [3/7] Executing 'nvtx_sum' stats report
 [4/7] Executing 'cuda_api_sum' stats report
 
  Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)    Max (ns)   StdDev (ns)               Name            
  --------  ---------------  ---------  -----------  -----------  ---------  ----------  ------------  ----------------------------
-     84,0       75 954 848         12  6 329 570,0    337 600,0      6 752  72 974 304  20 988 636,0  cudaHostAlloc               
-     10,0        9 042 784          4  2 260 696,0    179 648,0    159 648   8 523 840   4 175 441,0  cudaGraphicsMapResources    
-      2,0        2 373 312          8    296 664,0    114 512,0     21 600   1 189 952     430 729,0  cudaLaunchKernel            
-      1,0        1 361 728          1  1 361 728,0  1 361 728,0  1 361 728   1 361 728           0,0  cudaGraphicsGLRegisterBuffer
-      0,0          280 672          4     70 168,0     69 312,0     53 696      88 352      15 132,0  cudaGraphicsUnmapResources  
-      0,0          236 928          4     59 232,0     54 096,0     51 552      77 184      12 043,0  cudaMemcpyAsync             
-      0,0          160 352        413        388,0        288,0        160      12 384         627,0  cuGetProcAddress_v2         
-      0,0            6 272          1      6 272,0      6 272,0      6 272       6 272           0,0  cuInit                      
-      0,0            3 136          2      1 568,0      1 568,0        512       2 624       1 493,0  cuModuleGetLoadingMode      
+     31,0       66 715 712         12  5 559 642,0    302 704,0      6 816  64 024 576  18 412 567,0  cudaHostAlloc               
+     31,0       66 131 456        288    229 623,0    142 080,0     98 624  14 207 296     914 887,0  cudaGraphicsMapResources    
+     19,0       41 253 056        576     71 619,0     63 600,0     18 464   1 060 032      68 380,0  cudaLaunchKernel            
+     10,0       22 117 728        288     76 797,0     47 008,0     42 528   1 430 656     166 236,0  cudaGraphicsUnmapResources  
+      7,0       14 963 136        288     51 955,0     50 112,0     43 456     207 424      12 122,0  cudaMemcpyAsync             
+      0,0        1 097 216          1  1 097 216,0  1 097 216,0  1 097 216   1 097 216           0,0  cudaGraphicsGLRegisterBuffer
+      0,0          151 872        413        367,0        288,0        160      11 136         564,0  cuGetProcAddress_v2         
+      0,0            5 376          1      5 376,0      5 376,0      5 376       5 376           0,0  cuInit                      
+      0,0            2 048          2      1 024,0      1 024,0        352       1 696         950,0  cuModuleGetLoadingMode      
 
 [5/7] Executing 'cuda_gpu_kern_sum' stats report
 
  Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                     Name                                   
  --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  --------------------------------------------------------------------------
-     67,0        2 053 248          4  513 312,0  512 784,0   511 584   516 096      2 128,0  rgb2grayKernel(uchar4 *, int, int)                                        
-     32,0          974 560          4  243 640,0  243 808,0   238 336   248 608      5 072,0  void I420ToRGB<uchar4, (bool)0>(unsigned char *, int, T1 *, int, int, int)
+     68,0      147 226 304        287  512 983,0  512 992,0   508 416   518 560      1 832,0  rgb2grayKernel(uchar4 *, int, int)                                        
+     31,0       68 828 800        288  238 988,0  240 560,0   219 072   252 288      6 937,0  void I420ToRGB<uchar4, (bool)0>(unsigned char *, int, T1 *, int, int, int)
 
 [6/7] Executing 'cuda_gpu_mem_time_sum' stats report
 
  Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation          
  --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
-    100,0          598 208      4  149 552,0  148 464,0   147 264   154 016      3 049,0  [CUDA memcpy Host-to-Device]
+    100,0       46 755 936    287  162 912,0  161 216,0   145 472   183 488     12 231,0  [CUDA memcpy Host-to-Device]
 
 [7/7] Executing 'cuda_gpu_mem_size_sum' stats report
 
  Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
  ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
- 14,746          4  3,686     3,686     3,686     3,686     0,000        [CUDA memcpy Host-to-Device]
+ 1057,997      287  3,686     3,686     3,686     3,686     0,000        [CUDA memcpy Host-to-Device]
 
 Generated:
-    /home/hpc29/Jetson-Orin-Nano-11/lab3/report9.nsys-rep
-    /home/hpc29/Jetson-Orin-Nano-11/lab3/report9.sqlite
+    /home/hpc29/Jetson-Orin-Nano-11/lab3/report11.nsys-rep
+    /home/hpc29/Jetson-Orin-Nano-11/lab3/report11.sqlite

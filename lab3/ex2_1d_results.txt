@@ -90,283 +90,110 @@ glDisplay video options:
 [gstreamer] gstreamer message latency ==> mysink
 [gstreamer] gstreamer changed state from PAUSED to PLAYING ==> mysink
 [gstreamer] gstreamer changed state from PAUSED to PLAYING ==> pipeline0
-[gstreamer] gstreamer message qos ==> v4l2src0
 [cuda]   allocated 4 ring buffers (3686400 bytes each, 14745600 bytes total)
 [OpenGL] glDisplay -- set the window size to 1280x720
 [OpenGL] creating 1280x720 texture (GL_RGBA8 format, 3686400 bytes)
 [cuda]   registered openGL texture for interop access (1280x720, GL_RGBA8, 3686400 bytes)
-fps: 5.7
+fps: 5.9
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 5.3
+fps: 6.3
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 7.0
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 6.1
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 6.4
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 6.7
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 6.9
+fps: 8.0
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 6.3
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 6.6
+fps: 7.7
+[gstreamer] gstreamer message qos ==> v4l2src0
 fps: 6.8
-fps: 8.4
-fps: 9.6
-fps: 10.7
+fps: 8.0
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 7.0
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 5.6
+fps: 6.5
+fps: 7.7
+fps: 8.9
+fps: 10.2
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 9.7
+fps: 10.9
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 11.1
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 11.2
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 10.4
 fps: 11.7
-fps: 12.7
-fps: 13.6
-fps: 14.5
-fps: 15.2
-fps: 15.7
-fps: 16.3
-fps: 16.8
-fps: 17.2
-fps: 17.6
-fps: 17.9
-fps: 18.1
-fps: 18.4
-fps: 18.5
-fps: 18.7
-fps: 18.8
-fps: 18.9
-fps: 18.9
-fps: 19.0
-fps: 18.8
-fps: 18.8
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 18.6
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 18.9
-fps: 19.0
-fps: 19.0
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.1
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-fps: 19.2
-[OpenGL] glDisplay -- the window has been closed
-fps: 18.9
-Collecting data...
-Generating '/tmp/nsys-report-eb10.qdstrm'
-[1/7] [0%                          ] report6.nsys-rep[1/7] [0%                          ] report6.nsys-rep[1/7] [===22%                      ] report6.nsys-rep[1/7] [=========45%                ] report6.nsys-rep[1/7] [=================73%        ] report6.nsys-rep[1/7] [===================82%      ] report6.nsys-rep[1/7] [======================91%   ] report6.nsys-rep[1/7] [======================92%   ] report6.nsys-rep[1/7] [=======================93%  ] report6.nsys-rep[1/7] [=======================94%  ] report6.nsys-rep[1/7] [========================100%] report6.nsys-rep[1/7] [========================100%] report6.nsys-rep
-[2/7] [0%                          ] report6.sqlite[2/7] [1%                          ] report6.sqlite[2/7] [2%                          ] report6.sqlite[2/7] [3%                          ] report6.sqlite[2/7] [4%                          ] report6.sqlite[2/7] [5%                          ] report6.sqlite[2/7] [6%                          ] report6.sqlite[2/7] [7%                          ] report6.sqlite[2/7] [8%                          ] report6.sqlite[2/7] [9%                          ] report6.sqlite[2/7] [10%                         ] report6.sqlite[2/7] [11%                         ] report6.sqlite[2/7] [12%                         ] report6.sqlite[2/7] [13%                         ] report6.sqlite[2/7] [14%                         ] report6.sqlite[2/7] [=15%                        ] report6.sqlite[2/7] [=16%                        ] report6.sqlite[2/7] [=17%                        ] report6.sqlite[2/7] [==18%                       ] report6.sqlite[2/7] [==19%                       ] report6.sqlite[2/7] [==20%                       ] report6.sqlite[2/7] [==21%                       ] report6.sqlite[2/7] [===22%                      ] report6.sqlite[2/7] [===23%                      ] report6.sqlite[2/7] [===24%                      ] report6.sqlite[2/7] [====25%                     ] report6.sqlite[2/7] [====26%                     ] report6.sqlite[2/7] [====27%                     ] report6.sqlite[2/7] [====28%                     ] report6.sqlite[2/7] [=====29%                    ] report6.sqlite[2/7] [=====30%                    ] report6.sqlite[2/7] [=====31%                    ] report6.sqlite[2/7] [=====32%                    ] report6.sqlite[2/7] [======33%                   ] report6.sqlite[2/7] [======34%                   ] report6.sqlite[2/7] [======35%                   ] report6.sqlite[2/7] [=======36%                  ] report6.sqlite[2/7] [=======37%                  ] report6.sqlite[2/7] [=======38%                  ] report6.sqlite[2/7] [=======39%                  ] report6.sqlite[2/7] [========40%                 ] report6.sqlite[2/7] [========41%                 ] report6.sqlite[2/7] [========42%                 ] report6.sqlite[2/7] [=========43%                ] report6.sqlite[2/7] [=========44%                ] report6.sqlite[2/7] [=========45%                ] report6.sqlite[2/7] [=========46%                ] report6.sqlite[2/7] [==========47%               ] report6.sqlite[2/7] [==========48%               ] report6.sqlite[2/7] [==========49%               ] report6.sqlite[2/7] [===========50%              ] report6.sqlite[2/7] [===========51%              ] report6.sqlite[2/7] [===========52%              ] report6.sqlite[2/7] [===========53%              ] report6.sqlite[2/7] [============54%             ] report6.sqlite[2/7] [============55%             ] report6.sqlite[2/7] [============56%             ] report6.sqlite[2/7] [============57%             ] report6.sqlite[2/7] [=============58%            ] report6.sqlite[2/7] [=============59%            ] report6.sqlite[2/7] [=============60%            ] report6.sqlite[2/7] [==============61%           ] report6.sqlite[2/7] [==============62%           ] report6.sqlite[2/7] [==============63%           ] report6.sqlite[2/7] [==============64%           ] report6.sqlite[2/7] [===============65%          ] report6.sqlite[2/7] [===============66%          ] report6.sqlite[2/7] [===============67%          ] report6.sqlite[2/7] [================68%         ] report6.sqlite[2/7] [================69%         ] report6.sqlite[2/7] [================70%         ] report6.sqlite[2/7] [================71%         ] report6.sqlite[2/7] [=================72%        ] report6.sqlite[2/7] [=================73%        ] report6.sqlite[2/7] [=================74%        ] report6.sqlite[2/7] [==================75%       ] report6.sqlite[2/7] [==================76%       ] report6.sqlite[2/7] [==================77%       ] report6.sqlite[2/7] [==================78%       ] report6.sqlite[2/7] [===================79%      ] report6.sqlite[2/7] [===================80%      ] report6.sqlite[2/7] [===================81%      ] report6.sqlite[2/7] [===================82%      ] report6.sqlite[2/7] [====================83%     ] report6.sqlite[2/7] [====================84%     ] report6.sqlite[2/7] [====================85%     ] report6.sqlite[2/7] [=====================86%    ] report6.sqlite[2/7] [=====================87%    ] report6.sqlite[2/7] [=====================88%    ] report6.sqlite[2/7] [=====================89%    ] report6.sqlite[2/7] [======================90%   ] report6.sqlite[2/7] [======================91%   ] report6.sqlite[2/7] [======================92%   ] report6.sqlite[2/7] [=======================93%  ] report6.sqlite[2/7] [=======================94%  ] report6.sqlite[2/7] [=======================95%  ] report6.sqlite[2/7] [=======================96%  ] report6.sqlite[2/7] [========================97% ] report6.sqlite[2/7] [========================98% ] report6.sqlite[2/7] [========================99% ] report6.sqlite[2/7] [========================100%] report6.sqlite[2/7] [========================100%] report6.sqlite
-SKIPPED: /home/hpc29/Jetson-Orin-Nano-11/lab3/report6.sqlite does not contain NV Tools Extension (NVTX) data.
-[3/7] Executing 'nvtx_sum' stats report
-[4/7] Executing 'cuda_api_sum' stats report
-
- Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)    Max (ns)   StdDev (ns)               Name            
- --------  ---------------  ---------  -----------  -----------  ---------  ----------  ------------  ----------------------------
-     38,0       67 576 896         12  5 631 408,0    329 232,0      7 200  64 644 768  18 585 500,0  cudaHostAlloc               
-     25,0       45 057 120        232    194 211,0    143 792,0     83 808   8 916 064     580 239,0  cudaGraphicsMapResources    
-     19,0       34 826 368        464     75 056,0    100 944,0     20 992   1 108 864      75 898,0  cudaLaunchKernel            
-      7,0       13 013 216        232     56 091,0     45 456,0     40 960   1 254 656      81 706,0  cudaGraphicsUnmapResources  
-      7,0       12 299 808        232     53 016,0     50 496,0     45 952     231 584      13 636,0  cudaMemcpyAsync             
-      1,0        2 194 560          1  2 194 560,0  2 194 560,0  2 194 560   2 194 560           0,0  cudaGraphicsGLRegisterBuffer
-      0,0          157 152        413        380,0        288,0        192      15 040         744,0  cuGetProcAddress_v2         
-      0,0            5 760          1      5 760,0      5 760,0      5 760       5 760           0,0  cuInit                      
-      0,0            2 272          2      1 136,0      1 136,0        480       1 792         927,0  cuModuleGetLoadingMode      
-
-[5/7] Executing 'cuda_gpu_kern_sum' stats report
-
- Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                     Name                                   
- --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  --------------------------------------------------------------------------
-     68,0      117 582 400        231  509 014,0  508 896,0   505 664   513 728      1 467,0  rgb2grayKernel(uchar4 *, int, int)                                        
-     32,0       55 305 088        232  238 384,0  240 432,0   217 056   249 824      6 625,0  void I420ToRGB<uchar4, (bool)0>(unsigned char *, int, T1 *, int, int, int)
-
-[6/7] Executing 'cuda_gpu_mem_time_sum' stats report
-
- Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation          
- --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
-    100,0       35 538 464    231  153 846,0  148 032,0   145 792   181 184     10 524,0  [CUDA memcpy Host-to-Device]
-
-[7/7] Executing 'cuda_gpu_mem_size_sum' stats report
-
- Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
- ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
- 851,558       231  3,686     3,686     3,686     3,686     0,000        [CUDA memcpy Host-to-Device]
-
-Generated:
-    /home/hpc29/Jetson-Orin-Nano-11/lab3/report6.nsys-rep
-    /home/hpc29/Jetson-Orin-Nano-11/lab3/report6.sqlite
+fps: 13.1
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 7.8
+fps: 9.0
+fps: 10.3
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 10.6
+fps: 12.0
+fps: 13.2
+fps: 14.6
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 10.4
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 8.4
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 5.6
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 4.4
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 4.6
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 3.7
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 2.9
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 2.3
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 2.6
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 2.7
+[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 1.9
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 2.3
+[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 1.7
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 2.0
+[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 1.2
+[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 1.0
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 1.1
+[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 1.3
+[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 1.2
+[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m

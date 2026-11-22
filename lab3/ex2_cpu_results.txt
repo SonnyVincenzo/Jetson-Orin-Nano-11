@@ -92,74 +92,402 @@ glDisplay video options:
 [gstreamer] gstreamer changed state from PAUSED to PLAYING ==> pipeline0
 [gstreamer] gstreamer message qos ==> v4l2src0
 [cuda]   allocated 4 ring buffers (3686400 bytes each, 14745600 bytes total)
-CPU time: 37.524 ms
+CPU time: 37.903 ms
 [OpenGL] glDisplay -- set the window size to 1280x720
 [OpenGL] creating 1280x720 texture (GL_RGBA8 format, 3686400 bytes)
 [cuda]   registered openGL texture for interop access (1280x720, GL_RGBA8, 3686400 bytes)
-fps: 4.7
-CPU time: 37.484 ms
-fps: 5.6
-[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 5.8
+CPU time: 39.979 ms
+fps: 6.8
+CPU time: 42.261 ms
+fps: 7.9
+CPU time: 41.264 ms
+fps: 9.1
+CPU time: 37.596 ms
+fps: 10.4
+CPU time: 37.425 ms
+fps: 11.8
+CPU time: 37.353 ms
+fps: 13.3
+CPU time: 37.406 ms
+fps: 14.8
+CPU time: 37.426 ms
+fps: 16.2
+CPU time: 37.425 ms
+fps: 17.5
+CPU time: 37.455 ms
+fps: 18.7
+CPU time: 37.485 ms
+fps: 19.9
+CPU time: 37.431 ms
+fps: 20.9
+CPU time: 37.442 ms
+fps: 21.8
+CPU time: 37.371 ms
+fps: 22.5
+CPU time: 37.472 ms
+fps: 22.1
 CPU time: 37.536 ms
-fps: 3.3
-[gstreamer] gstreamer message qos ==> v4l2src0
-CPU time: 37.657 ms
-fps: 3.4
-[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 21.5
+CPU time: 37.548 ms
+fps: 21.0
+CPU time: 37.411 ms
+fps: 20.5
+CPU time: 37.403 ms
+fps: 20.3
+CPU time: 37.479 ms
+fps: 20.1
+CPU time: 37.443 ms
+fps: 19.9
+CPU time: 37.429 ms
+fps: 19.5
 CPU time: 37.452 ms
-fps: 2.8
-CPU time: 37.471 ms
-fps: 3.3
-[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[gstreamer] gstreamer message qos ==> v4l2src0
+fps: 19.4
+CPU time: 37.416 ms
+fps: 19.4
+CPU time: 37.444 ms
+fps: 19.4
+CPU time: 37.445 ms
+fps: 19.3
+CPU time: 37.546 ms
+fps: 20.1
+CPU time: 37.439 ms
+fps: 20.7
+CPU time: 39.106 ms
+fps: 21.3
+CPU time: 37.394 ms
+fps: 21.7
+CPU time: 37.455 ms
+fps: 22.3
+CPU time: 41.324 ms
+fps: 22.0
+CPU time: 41.194 ms
+fps: 22.3
+CPU time: 42.154 ms
+fps: 22.5
+CPU time: 41.949 ms
+fps: 22.6
+CPU time: 41.354 ms
+fps: 22.8
+CPU time: 42.065 ms
+fps: 22.9
+CPU time: 41.910 ms
+fps: 23.0
+CPU time: 41.569 ms
+fps: 23.1
+CPU time: 38.205 ms
+fps: 23.6
+CPU time: 37.403 ms
+fps: 24.0
+CPU time: 37.435 ms
+fps: 24.4
+CPU time: 37.424 ms
+fps: 24.1
+CPU time: 37.373 ms
+fps: 24.4
+CPU time: 37.487 ms
+fps: 24.0
+CPU time: 37.393 ms
+fps: 24.3
+CPU time: 37.394 ms
+fps: 23.9
+CPU time: 37.462 ms
+fps: 24.2
+CPU time: 37.403 ms
+fps: 23.9
+CPU time: 37.422 ms
+fps: 24.1
+CPU time: 37.422 ms
+fps: 24.3
+CPU time: 37.445 ms
+fps: 24.0
+CPU time: 37.439 ms
+fps: 24.2
+CPU time: 37.449 ms
+fps: 23.8
+CPU time: 37.389 ms
+fps: 24.1
+CPU time: 37.455 ms
+fps: 23.7
+CPU time: 37.392 ms
+fps: 23.9
+CPU time: 37.368 ms
+fps: 23.8
+CPU time: 37.475 ms
+fps: 23.9
+CPU time: 37.459 ms
+fps: 23.7
+CPU time: 37.357 ms
+fps: 23.9
+CPU time: 38.050 ms
+fps: 23.6
+CPU time: 37.511 ms
+fps: 24.0
+CPU time: 37.377 ms
+fps: 23.7
+CPU time: 37.427 ms
+fps: 23.9
+CPU time: 37.518 ms
+fps: 24.2
+CPU time: 37.458 ms
+fps: 23.8
+CPU time: 37.443 ms
+fps: 24.1
+CPU time: 37.506 ms
+fps: 23.7
+CPU time: 37.511 ms
+fps: 24.1
+CPU time: 37.487 ms
+fps: 23.6
+CPU time: 37.413 ms
+fps: 24.1
+CPU time: 37.442 ms
+fps: 23.9
+CPU time: 37.437 ms
+fps: 24.0
+CPU time: 37.385 ms
+fps: 23.7
+CPU time: 37.191 ms
+fps: 24.0
+CPU time: 37.622 ms
+fps: 23.7
+CPU time: 37.450 ms
+fps: 24.0
+CPU time: 40.808 ms
+fps: 23.2
+CPU time: 41.235 ms
+fps: 23.3
+CPU time: 42.149 ms
+fps: 23.3
+CPU time: 41.906 ms
+fps: 23.3
+CPU time: 42.262 ms
+fps: 23.3
+CPU time: 41.087 ms
+fps: 23.4
+CPU time: 42.139 ms
+fps: 23.3
+CPU time: 41.253 ms
+fps: 23.4
+CPU time: 39.525 ms
+fps: 23.7
+CPU time: 37.398 ms
+fps: 24.1
+CPU time: 37.459 ms
+fps: 24.5
+CPU time: 37.415 ms
+fps: 24.5
+CPU time: 37.431 ms
+fps: 24.7
+CPU time: 37.425 ms
+fps: 24.2
+CPU time: 37.437 ms
+fps: 24.4
+CPU time: 37.364 ms
+fps: 24.5
+CPU time: 37.476 ms
+fps: 24.1
+CPU time: 37.534 ms
+fps: 24.3
+CPU time: 37.405 ms
+fps: 24.0
+CPU time: 37.317 ms
+fps: 24.2
+CPU time: 37.484 ms
+fps: 23.8
+CPU time: 37.460 ms
+fps: 23.7
+CPU time: 37.423 ms
+fps: 23.8
+CPU time: 37.420 ms
+fps: 24.1
+CPU time: 37.434 ms
+fps: 23.6
+CPU time: 37.470 ms
+fps: 24.0
+CPU time: 37.410 ms
+fps: 23.8
+CPU time: 37.341 ms
+fps: 24.1
+CPU time: 37.445 ms
+fps: 23.8
+CPU time: 37.375 ms
+fps: 24.0
+CPU time: 37.390 ms
+fps: 24.2
+CPU time: 37.372 ms
+fps: 23.9
+CPU time: 37.361 ms
+fps: 24.1
+CPU time: 37.392 ms
+fps: 23.7
+CPU time: 37.415 ms
+fps: 24.0
+CPU time: 37.442 ms
+fps: 23.6
+CPU time: 37.367 ms
+fps: 24.0
+CPU time: 37.386 ms
+fps: 23.8
+CPU time: 37.415 ms
+fps: 24.1
+CPU time: 37.418 ms
+fps: 23.7
+CPU time: 37.474 ms
+fps: 24.0
+CPU time: 37.440 ms
+fps: 23.7
+CPU time: 37.412 ms
+fps: 23.9
+CPU time: 37.402 ms
+fps: 23.5
+CPU time: 37.451 ms
+fps: 24.0
+CPU time: 37.518 ms
+fps: 24.2
+CPU time: 37.404 ms
+fps: 23.9
+CPU time: 37.404 ms
+fps: 23.9
+CPU time: 37.511 ms
+fps: 23.7
+CPU time: 37.446 ms
+fps: 24.1
+CPU time: 37.504 ms
+fps: 23.7
+CPU time: 37.455 ms
+fps: 24.0
+CPU time: 37.454 ms
+fps: 23.8
+CPU time: 37.421 ms
+fps: 24.1
+CPU time: 37.417 ms
+fps: 23.5
+CPU time: 37.592 ms
+fps: 23.9
+CPU time: 37.464 ms
+fps: 23.6
+CPU time: 37.431 ms
+fps: 23.9
+CPU time: 37.437 ms
+fps: 23.6
+CPU time: 37.437 ms
+fps: 24.0
+CPU time: 37.406 ms
+fps: 24.2
+CPU time: 37.482 ms
+fps: 23.8
+CPU time: 38.027 ms
+fps: 24.1
+CPU time: 37.485 ms
+fps: 23.7
+CPU time: 37.512 ms
+fps: 23.7
+CPU time: 37.427 ms
+fps: 23.7
+CPU time: 37.429 ms
+fps: 24.1
+CPU time: 37.413 ms
+fps: 23.7
+CPU time: 37.421 ms
+fps: 24.1
+CPU time: 41.555 ms
+fps: 23.3
+CPU time: 37.422 ms
+fps: 23.8
+CPU time: 39.152 ms
+fps: 23.6
+CPU time: 37.476 ms
+fps: 23.7
+CPU time: 37.470 ms
+fps: 24.2
+CPU time: 37.454 ms
+fps: 24.1
+CPU time: 37.879 ms
+fps: 24.1
+CPU time: 38.090 ms
+fps: 23.9
+CPU time: 37.410 ms
+fps: 23.6
+CPU time: 38.281 ms
+fps: 24.0
+CPU time: 37.480 ms
+fps: 24.3
+CPU time: 37.531 ms
+fps: 22.9
+CPU time: 37.474 ms
+fps: 23.5
+CPU time: 37.649 ms
+fps: 23.9
+CPU time: 37.984 ms
+fps: 24.2
+CPU time: 37.513 ms
+fps: 24.0
+CPU time: 37.430 ms
+fps: 24.3
+CPU time: 37.437 ms
+fps: 24.5
+CPU time: 37.415 ms
+fps: 23.9
+CPU time: 37.454 ms
+fps: 24.3
 CPU time: 37.407 ms
-fps: 2.1
-[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m
+fps: 23.8
+CPU time: 37.391 ms
+fps: 24.2
+CPU time: 37.438 ms
+fps: 23.8
+CPU time: 37.398 ms
+fps: 24.1
+CPU time: 37.461 ms
+fps: 23.8
+CPU time: 37.355 ms
+fps: 24.1
+CPU time: 37.225 ms
+fps: 23.8
+CPU time: 37.538 ms
+fps: 23.9
+CPU time: 37.554 ms
+fps: 23.6
+CPU time: 37.475 ms
+[OpenGL] glDisplay -- the window has been closed
+fps: 23.9
+Collecting data...
+Generating '/tmp/nsys-report-79e3.qdstrm'
+[1/7] [0%                          ] report12.nsys-rep[1/7] [0%                          ] report12.nsys-rep[1/7] [7%                          ] report12.nsys-rep[1/7] [==========47%               ] report12.nsys-rep[1/7] [===========52%              ] report12.nsys-rep[1/7] [============56%             ] report12.nsys-rep[1/7] [============57%             ] report12.nsys-rep[1/7] [==================76%       ] report12.nsys-rep[1/7] [=======================95%  ] report12.nsys-rep[1/7] [========================98% ] report12.nsys-rep[1/7] [========================100%] report12.nsys-rep[1/7] [========================100%] report12.nsys-rep
+[2/7] [0%                          ] report12.sqlite[2/7] [1%                          ] report12.sqlite[2/7] [2%                          ] report12.sqlite[2/7] [3%                          ] report12.sqlite[2/7] [4%                          ] report12.sqlite[2/7] [5%                          ] report12.sqlite[2/7] [6%                          ] report12.sqlite[2/7] [7%                          ] report12.sqlite[2/7] [8%                          ] report12.sqlite[2/7] [9%                          ] report12.sqlite[2/7] [10%                         ] report12.sqlite[2/7] [11%                         ] report12.sqlite[2/7] [12%                         ] report12.sqlite[2/7] [13%                         ] report12.sqlite[2/7] [14%                         ] report12.sqlite[2/7] [=15%                        ] report12.sqlite[2/7] [=16%                        ] report12.sqlite[2/7] [=17%                        ] report12.sqlite[2/7] [==18%                       ] report12.sqlite[2/7] [==19%                       ] report12.sqlite[2/7] [==20%                       ] report12.sqlite[2/7] [==21%                       ] report12.sqlite[2/7] [===22%                      ] report12.sqlite[2/7] [===23%                      ] report12.sqlite[2/7] [===24%                      ] report12.sqlite[2/7] [====25%                     ] report12.sqlite[2/7] [====26%                     ] report12.sqlite[2/7] [====27%                     ] report12.sqlite[2/7] [====28%                     ] report12.sqlite[2/7] [=====29%                    ] report12.sqlite[2/7] [=====30%                    ] report12.sqlite[2/7] [=====31%                    ] report12.sqlite[2/7] [=====32%                    ] report12.sqlite[2/7] [======33%                   ] report12.sqlite[2/7] [======34%                   ] report12.sqlite[2/7] [======35%                   ] report12.sqlite[2/7] [=======36%                  ] report12.sqlite[2/7] [=======37%                  ] report12.sqlite[2/7] [=======38%                  ] report12.sqlite[2/7] [=======39%                  ] report12.sqlite[2/7] [========40%                 ] report12.sqlite[2/7] [========41%                 ] report12.sqlite[2/7] [========42%                 ] report12.sqlite[2/7] [=========43%                ] report12.sqlite[2/7] [=========44%                ] report12.sqlite[2/7] [=========45%                ] report12.sqlite[2/7] [=========46%                ] report12.sqlite[2/7] [==========47%               ] report12.sqlite[2/7] [==========48%               ] report12.sqlite[2/7] [==========49%               ] report12.sqlite[2/7] [===========50%              ] report12.sqlite[2/7] [===========51%              ] report12.sqlite[2/7] [===========52%              ] report12.sqlite[2/7] [===========53%              ] report12.sqlite[2/7] [============54%             ] report12.sqlite[2/7] [============55%             ] report12.sqlite[2/7] [============56%             ] report12.sqlite[2/7] [============57%             ] report12.sqlite[2/7] [=============58%            ] report12.sqlite[2/7] [=============59%            ] report12.sqlite[2/7] [=============60%            ] report12.sqlite[2/7] [==============61%           ] report12.sqlite[2/7] [==============62%           ] report12.sqlite[2/7] [==============63%           ] report12.sqlite[2/7] [==============64%           ] report12.sqlite[2/7] [===============65%          ] report12.sqlite[2/7] [===============66%          ] report12.sqlite[2/7] [===============67%          ] report12.sqlite[2/7] [================68%         ] report12.sqlite[2/7] [================69%         ] report12.sqlite[2/7] [================70%         ] report12.sqlite[2/7] [================71%         ] report12.sqlite[2/7] [=================72%        ] report12.sqlite[2/7] [=================73%        ] report12.sqlite[2/7] [=================74%        ] report12.sqlite[2/7] [==================75%       ] report12.sqlite[2/7] [==================76%       ] report12.sqlite[2/7] [==================77%       ] report12.sqlite[2/7] [==================78%       ] report12.sqlite[2/7] [===================79%      ] report12.sqlite[2/7] [===================80%      ] report12.sqlite[2/7] [===================81%      ] report12.sqlite[2/7] [===================82%      ] report12.sqlite[2/7] [====================83%     ] report12.sqlite[2/7] [====================84%     ] report12.sqlite[2/7] [====================85%     ] report12.sqlite[2/7] [=====================86%    ] report12.sqlite[2/7] [=====================87%    ] report12.sqlite[2/7] [=====================88%    ] report12.sqlite[2/7] [=====================89%    ] report12.sqlite[2/7] [======================90%   ] report12.sqlite[2/7] [======================91%   ] report12.sqlite[2/7] [======================92%   ] report12.sqlite[2/7] [=======================93%  ] report12.sqlite[2/7] [=======================94%  ] report12.sqlite[2/7] [=======================95%  ] report12.sqlite[2/7] [=======================96%  ] report12.sqlite[2/7] [========================97% ] report12.sqlite[2/7] [========================98% ] report12.sqlite[2/7] [========================99% ] report12.sqlite[2/7] [========================100%] report12.sqlite[2/7] [========================100%] report12.sqlite
+SKIPPED: /home/hpc29/Jetson-Orin-Nano-11/lab3/report12.sqlite does not contain NV Tools Extension (NVTX) data.
+[3/7] Executing 'nvtx_sum' stats report
+[4/7] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)    Max (ns)   StdDev (ns)               Name            
+ --------  ---------------  ---------  -----------  -----------  ---------  ----------  ------------  ----------------------------
+     42,0       67 858 240         12  5 654 853,0    306 208,0      7 840  64 968 096  18 679 881,0  cudaHostAlloc               
+     30,0       48 582 208        178    272 933,0    170 448,0     95 104   8 943 616     707 297,0  cudaGraphicsMapResources    
+     11,0       17 467 040        178     98 129,0     87 744,0     60 992   1 059 616      77 929,0  cudaLaunchKernel            
+      8,0       13 064 704        178     73 397,0     51 248,0     42 464   1 162 144     128 498,0  cudaGraphicsUnmapResources  
+      6,0       10 443 168        178     58 669,0     54 064,0     41 088     654 592      45 741,0  cudaMemcpyAsync             
+      0,0        1 119 648          1  1 119 648,0  1 119 648,0  1 119 648   1 119 648           0,0  cudaGraphicsGLRegisterBuffer
+      0,0            1 920          1      1 920,0      1 920,0      1 920       1 920           0,0  cuModuleGetLoadingMode      
+
+[5/7] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                     Name                                   
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  --------------------------------------------------------------------------
+    100,0       41 726 048        178  234 416,0  234 976,0   216 288   251 456      7 942,0  void I420ToRGB<uchar4, (bool)0>(unsigned char *, int, T1 *, int, int, int)
+
+[6/7] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
+    100,0       28 860 064    177  163 051,0  160 000,0   145 664   184 192     13 232,0  [CUDA memcpy Host-to-Device]
+
+[7/7] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+ 652,493       177  3,686     3,686     3,686     3,686     0,000        [CUDA memcpy Host-to-Device]
+
+Generated:
+    /home/hpc29/Jetson-Orin-Nano-11/lab3/report12.nsys-rep
+    /home/hpc29/Jetson-Orin-Nano-11/lab3/report12.sqlite

@@ -70,7 +70,7 @@ int main( int argc, char** argv )
         int height = input->GetHeight();
 
         //set number of threads per block
-        dim3 threadsPerBlock(8, 8);
+        dim3 threadsPerBlock(16, 16);
 
         //calculate how many blocks are needed
         dim3 blocksPerGrid((width + threadsPerBlock.x - 1) / threadsPerBlock.x,

@@ -1,0 +1,400 @@
+WARNING: ex3 and any of its children processes will be profiled.
+
+[gstreamer] initialized gstreamer, version 1.20.3.0
+[gstreamer] gstCamera -- attempting to create device v4l2:///dev/video0
+[gstreamer] gstCamera -- found v4l2 device: USB 2.0 Camera: USB 2.0 Camera
+[gstreamer] v4l2-proplist, device.path=(string)/dev/video0, udev-probed=(boolean)false, device.api=(string)v4l2, v4l2.device.driver=(string)uvcvideo, v4l2.device.card=(string)"USB\ 2.0\ Camera:\ USB\ 2.0\ Camera", v4l2.device.bus_info=(string)usb-3610000.usb-2.3, v4l2.device.version=(uint)331668, v4l2.device.capabilities=(uint)2225078273, v4l2.device.device_caps=(uint)69206017;
+[gstreamer] gstCamera -- found 14 caps for v4l2 device /dev/video0
+[gstreamer] [0] video/x-raw, format=(string)YUY2, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 5/1, 5/1 };
+[gstreamer] [1] video/x-raw, format=(string)YUY2, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 5/1, 5/1 };
+[gstreamer] [2] video/x-raw, format=(string)YUY2, width=(int)1280, height=(int)720, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)10/1;
+[gstreamer] [3] video/x-raw, format=(string)YUY2, width=(int)800, height=(int)600, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)20/1;
+[gstreamer] [4] video/x-raw, format=(string)YUY2, width=(int)640, height=(int)480, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)25/1;
+[gstreamer] [5] video/x-raw, format=(string)YUY2, width=(int)640, height=(int)360, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [6] video/x-raw, format=(string)YUY2, width=(int)320, height=(int)240, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [7] image/jpeg, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 30/1 };
+[gstreamer] [8] image/jpeg, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 30/1 };
+[gstreamer] [9] image/jpeg, width=(int)1280, height=(int)720, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)25/1;
+[gstreamer] [10] image/jpeg, width=(int)800, height=(int)600, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [11] image/jpeg, width=(int)640, height=(int)480, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [12] image/jpeg, width=(int)640, height=(int)360, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [13] image/jpeg, width=(int)320, height=(int)240, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] gstCamera -- selected device profile:  codec=MJPEG format=unknown width=1280 height=720 framerate=25
+[gstreamer] gstCamera pipeline string:
+[gstreamer] v4l2src device=/dev/video0 do-timestamp=true ! image/jpeg, width=(int)1280, height=(int)720, framerate=25/1 ! jpegdec name=decoder ! video/x-raw ! appsink name=mysink sync=false
+[gstreamer] gstCamera successfully created device v4l2:///dev/video0
+[0;32m[video]  created gstCamera from v4l2:///dev/video0
+[0m------------------------------------------------
+gstCamera video options:
+------------------------------------------------
+  -- URI: v4l2:///dev/video0
+     - protocol:  v4l2
+     - location:  /dev/video0
+  -- deviceType: v4l2
+  -- ioType:     input
+  -- codec:      MJPEG
+  -- codecType:  cpu
+  -- width:      1280
+  -- height:     720
+  -- frameRate:  25
+  -- numBuffers: 4
+  -- zeroCopy:   true
+  -- flipMethod: none
+------------------------------------------------
+[OpenGL] glDisplay -- X screen 0 resolution:  1920x1080
+[OpenGL] glDisplay -- X window resolution:    1920x1080
+[OpenGL] glDisplay -- display device initialized (1920x1080)
+[0;32m[video]  created glDisplay from display://0
+[0m------------------------------------------------
+glDisplay video options:
+------------------------------------------------
+  -- URI: display://0
+     - protocol:  display
+     - location:  0
+  -- deviceType: display
+  -- ioType:     output
+  -- width:      1920
+  -- height:     1080
+  -- frameRate:  0
+  -- numBuffers: 4
+  -- zeroCopy:   true
+------------------------------------------------
+[OpenGL] glDisplay -- X screen 0 resolution:  1920x1080
+[OpenGL] glDisplay -- X window resolution:    1920x1080
+[OpenGL] glDisplay -- display device initialized (1920x1080)
+[0;32m[video]  created glDisplay from display://0
+[0m------------------------------------------------
+glDisplay video options:
+------------------------------------------------
+  -- URI: display://0
+     - protocol:  display
+     - location:  0
+  -- deviceType: display
+  -- ioType:     output
+  -- width:      1920
+  -- height:     1080
+  -- frameRate:  0
+  -- numBuffers: 4
+  -- zeroCopy:   true
+------------------------------------------------
+[gstreamer] opening gstCamera for streaming, transitioning pipeline to GST_STATE_PLAYING
+[gstreamer] gstreamer changed state from NULL to READY ==> mysink
+[gstreamer] gstreamer changed state from NULL to READY ==> capsfilter1
+[gstreamer] gstreamer changed state from NULL to READY ==> decoder
+[gstreamer] gstreamer changed state from NULL to READY ==> capsfilter0
+[gstreamer] gstreamer changed state from NULL to READY ==> v4l2src0
+[gstreamer] gstreamer changed state from NULL to READY ==> pipeline0
+[gstreamer] gstreamer changed state from READY to PAUSED ==> capsfilter1
+[gstreamer] gstreamer changed state from READY to PAUSED ==> decoder
+[gstreamer] gstreamer changed state from READY to PAUSED ==> capsfilter0
+[gstreamer] gstreamer stream status CREATE ==> src
+[gstreamer] gstreamer changed state from READY to PAUSED ==> v4l2src0
+[gstreamer] gstreamer changed state from READY to PAUSED ==> pipeline0
+[gstreamer] gstreamer message new-clock ==> pipeline0
+[gstreamer] gstreamer stream status ENTER ==> src
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> capsfilter1
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> decoder
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> capsfilter0
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> v4l2src0
+[gstreamer] gstreamer message stream-start ==> pipeline0
+[gstreamer] gstCamera -- onPreroll
+[0;33m[gstreamer] gstBufferManager -- map buffer size was less than max size (1382400 vs 1382407)
+[0m[gstreamer] gstBufferManager recieve caps:  video/x-raw, format=(string)I420, width=(int)1280, height=(int)720, interlace-mode=(string)progressive, multiview-mode=(string)mono, multiview-flags=(GstVideoMultiviewFlagsSet)0:ffffffff:/right-view-first/left-flipped/left-flopped/right-flipped/right-flopped/half-aspect/mixed-mono, pixel-aspect-ratio=(fraction)1/1, chroma-site=(string)jpeg, colorimetry=(string)1:4:0:0, framerate=(fraction)25/1
+[gstreamer] gstBufferManager -- recieved first frame, codec=MJPEG format=i420 width=1280 height=720 size=1382407
+[cuda]   allocated 4 ring buffers (1382407 bytes each, 5529628 bytes total)
+[cuda]   allocated 4 ring buffers (8 bytes each, 32 bytes total)
+[gstreamer] gstreamer changed state from READY to PAUSED ==> mysink
+[gstreamer] gstreamer message async-done ==> pipeline0
+[gstreamer] gstreamer message latency ==> mysink
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> mysink
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> pipeline0
+[gstreamer] gstreamer message qos ==> v4l2src0
+[cuda]   allocated 4 ring buffers (3686400 bytes each, 14745600 bytes total)
+[OpenGL] glDisplay -- set the window size to 1280x720
+[OpenGL] creating 1280x720 texture (GL_RGBA8 format, 3686400 bytes)
+[cuda]   registered openGL texture for interop access (1280x720, GL_RGBA8, 3686400 bytes)
+fps: 6.1
+[OpenGL] glDisplay -- set the window size to 1280x720
+[OpenGL] creating 1280x720 texture (GL_RGBA8 format, 3686400 bytes)
+[cuda]   registered openGL texture for interop access (1280x720, GL_RGBA8, 3686400 bytes)
+fps: 7.0
+fps: 8.1
+fps: 9.2
+fps: 10.2
+fps: 11.4
+fps: 13.5
+fps: 15.0
+fps: 16.1
+fps: 16.8
+fps: 18.4
+fps: 19.4
+fps: 19.8
+fps: 20.8
+fps: 21.1
+fps: 21.9
+fps: 22.0
+fps: 22.5
+fps: 22.6
+fps: 23.1
+fps: 23.0
+fps: 23.4
+fps: 23.6
+fps: 23.5
+fps: 23.8
+fps: 23.6
+fps: 23.8
+fps: 23.6
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.8
+fps: 23.7
+fps: 23.9
+fps: 24.2
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.6
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.6
+fps: 24.0
+fps: 24.0
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 24.2
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.1
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.6
+fps: 23.9
+fps: 24.0
+fps: 23.9
+fps: 24.1
+fps: 23.7
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 23.6
+fps: 24.0
+fps: 24.2
+fps: 23.8
+fps: 24.1
+fps: 23.7
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.1
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 23.8
+fps: 23.7
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 24.2
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.8
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 24.2
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.1
+fps: 23.9
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 24.0
+fps: 23.9
+fps: 24.0
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.8
+fps: 24.2
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.6
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.2
+fps: 23.9
+fps: 24.1
+fps: 23.7
+fps: 23.9
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 23.9
+fps: 23.6
+fps: 23.9
+fps: 24.2
+[OpenGL] glDisplay -- the window has been closed
+Collecting data...
+Generating '/tmp/nsys-report-353b.qdstrm'
+[1/7] [0%                          ] report27.nsys-rep[1/7] [0%                          ] report27.nsys-rep[1/7] [======34%                   ] report27.nsys-rep[1/7] [=======38%                  ] report27.nsys-rep[1/7] [========42%                 ] report27.nsys-rep[1/7] [=========43%                ] report27.nsys-rep[1/7] [=============59%            ] report27.nsys-rep[1/7] [==================76%       ] report27.nsys-rep[1/7] [==================77%       ] report27.nsys-rep[1/7] [=======================96%  ] report27.nsys-rep[1/7] [========================100%] report27.nsys-rep[1/7] [========================100%] report27.nsys-rep
+[2/7] [0%                          ] report27.sqlite[2/7] [1%                          ] report27.sqlite[2/7] [2%                          ] report27.sqlite[2/7] [3%                          ] report27.sqlite[2/7] [4%                          ] report27.sqlite[2/7] [5%                          ] report27.sqlite[2/7] [6%                          ] report27.sqlite[2/7] [7%                          ] report27.sqlite[2/7] [8%                          ] report27.sqlite[2/7] [9%                          ] report27.sqlite[2/7] [10%                         ] report27.sqlite[2/7] [11%                         ] report27.sqlite[2/7] [12%                         ] report27.sqlite[2/7] [13%                         ] report27.sqlite[2/7] [14%                         ] report27.sqlite[2/7] [=15%                        ] report27.sqlite[2/7] [=16%                        ] report27.sqlite[2/7] [=17%                        ] report27.sqlite[2/7] [==18%                       ] report27.sqlite[2/7] [==19%                       ] report27.sqlite[2/7] [==20%                       ] report27.sqlite[2/7] [==21%                       ] report27.sqlite[2/7] [===22%                      ] report27.sqlite[2/7] [===23%                      ] report27.sqlite[2/7] [===24%                      ] report27.sqlite[2/7] [====25%                     ] report27.sqlite[2/7] [====26%                     ] report27.sqlite[2/7] [====27%                     ] report27.sqlite[2/7] [====28%                     ] report27.sqlite[2/7] [=====29%                    ] report27.sqlite[2/7] [=====30%                    ] report27.sqlite[2/7] [=====31%                    ] report27.sqlite[2/7] [=====32%                    ] report27.sqlite[2/7] [======33%                   ] report27.sqlite[2/7] [======34%                   ] report27.sqlite[2/7] [======35%                   ] report27.sqlite[2/7] [=======36%                  ] report27.sqlite[2/7] [=======37%                  ] report27.sqlite[2/7] [=======38%                  ] report27.sqlite[2/7] [=======39%                  ] report27.sqlite[2/7] [========40%                 ] report27.sqlite[2/7] [========41%                 ] report27.sqlite[2/7] [========42%                 ] report27.sqlite[2/7] [=========43%                ] report27.sqlite[2/7] [=========44%                ] report27.sqlite[2/7] [=========45%                ] report27.sqlite[2/7] [=========46%                ] report27.sqlite[2/7] [==========47%               ] report27.sqlite[2/7] [==========48%               ] report27.sqlite[2/7] [==========49%               ] report27.sqlite[2/7] [===========50%              ] report27.sqlite[2/7] [===========51%              ] report27.sqlite[2/7] [===========52%              ] report27.sqlite[2/7] [===========53%              ] report27.sqlite[2/7] [============54%             ] report27.sqlite[2/7] [============55%             ] report27.sqlite[2/7] [============56%             ] report27.sqlite[2/7] [============57%             ] report27.sqlite[2/7] [=============58%            ] report27.sqlite[2/7] [=============59%            ] report27.sqlite[2/7] [=============60%            ] report27.sqlite[2/7] [==============61%           ] report27.sqlite[2/7] [==============62%           ] report27.sqlite[2/7] [==============63%           ] report27.sqlite[2/7] [==============64%           ] report27.sqlite[2/7] [===============65%          ] report27.sqlite[2/7] [===============66%          ] report27.sqlite[2/7] [===============67%          ] report27.sqlite[2/7] [================68%         ] report27.sqlite[2/7] [================69%         ] report27.sqlite[2/7] [================70%         ] report27.sqlite[2/7] [================71%         ] report27.sqlite[2/7] [=================72%        ] report27.sqlite[2/7] [=================73%        ] report27.sqlite[2/7] [=================74%        ] report27.sqlite[2/7] [==================75%       ] report27.sqlite[2/7] [==================76%       ] report27.sqlite[2/7] [==================77%       ] report27.sqlite[2/7] [==================78%       ] report27.sqlite[2/7] [===================79%      ] report27.sqlite[2/7] [===================80%      ] report27.sqlite[2/7] [===================81%      ] report27.sqlite[2/7] [===================82%      ] report27.sqlite[2/7] [====================83%     ] report27.sqlite[2/7] [====================84%     ] report27.sqlite[2/7] [====================85%     ] report27.sqlite[2/7] [=====================86%    ] report27.sqlite[2/7] [=====================87%    ] report27.sqlite[2/7] [=====================88%    ] report27.sqlite[2/7] [=====================89%    ] report27.sqlite[2/7] [======================90%   ] report27.sqlite[2/7] [======================91%   ] report27.sqlite[2/7] [======================92%   ] report27.sqlite[2/7] [=======================93%  ] report27.sqlite[2/7] [=======================94%  ] report27.sqlite[2/7] [=======================95%  ] report27.sqlite[2/7] [=======================96%  ] report27.sqlite[2/7] [========================97% ] report27.sqlite[2/7] [========================98% ] report27.sqlite[2/7] [========================99% ] report27.sqlite[2/7] [========================100%] report27.sqlite[2/7] [========================100%] report27.sqlite
+SKIPPED: /home/hpc29/Jetson-Orin-Nano-11/lab3/report27.sqlite does not contain NV Tools Extension (NVTX) data.
+[3/7] Executing 'nvtx_sum' stats report
+[4/7] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)    Max (ns)   StdDev (ns)               Name            
+ --------  ---------------  ---------  -----------  -----------  ---------  ----------  ------------  ----------------------------
+     32,0       67 830 624         12  5 652 552,0    326 704,0      6 496  64 947 424  18 674 063,0  cudaHostAlloc               
+     25,0       53 605 664        472    113 571,0     71 808,0     54 112   9 353 120     500 034,0  cudaGraphicsMapResources    
+     17,0       36 555 840        472     77 448,0     91 424,0     20 064   1 359 616      83 769,0  cudaLaunchKernel            
+     12,0       25 902 976        472     54 879,0     45 696,0     38 784   1 596 192      81 224,0  cudaGraphicsUnmapResources  
+     10,0       22 379 968        472     47 415,0     46 352,0     27 744     297 536      17 727,0  cudaMemcpyAsync             
+      1,0        2 116 064          2  1 058 032,0  1 058 032,0    890 368   1 225 696     237 112,0  cudaGraphicsGLRegisterBuffer
+      0,0        1 253 024          1  1 253 024,0  1 253 024,0  1 253 024   1 253 024           0,0  cudaDeviceSynchronize       
+      0,0          619 872          1    619 872,0    619 872,0    619 872     619 872           0,0  cudaMallocManaged           
+      0,0          343 200          1    343 200,0    343 200,0    343 200     343 200           0,0  cudaFree                    
+      0,0          149 248        413        361,0        288,0        160       2 240         214,0  cuGetProcAddress_v2         
+      0,0            5 184          1      5 184,0      5 184,0      5 184       5 184           0,0  cuInit                      
+      0,0            2 432          2      1 216,0      1 216,0        480       1 952       1 040,0  cuModuleGetLoadingMode      
+
+[5/7] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                     Name                                   
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  --------------------------------------------------------------------------
+     68,0      120 252 544        236  509 544,0  509 616,0   502 784   516 320      2 195,0  rgb2grayKernel(uchar4 *, uchar4 *, int, int)                              
+     31,0       56 212 384        236  238 188,0  239 824,0   218 400   248 928      7 090,0  void I420ToRGB<uchar4, (bool)0>(unsigned char *, int, T1 *, int, int, int)
+
+[6/7] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
+    100,0       75 610 208    472  160 191,0  154 256,0   145 824   210 752     11 818,0  [CUDA memcpy Host-to-Device]
+
+[7/7] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+ 1739,981      472  3,686     3,686     3,686     3,686     0,000        [CUDA memcpy Host-to-Device]
+
+Generated:
+    /home/hpc29/Jetson-Orin-Nano-11/lab3/report27.nsys-rep
+    /home/hpc29/Jetson-Orin-Nano-11/lab3/report27.sqlite

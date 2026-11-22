@@ -34,6 +34,7 @@ int main( int argc, char** argv )
             sprintf(str, "Camera Viewer (%ux%u) | %0.1f FPS", input->GetWidth(),
             input->GetHeight(), output->GetFrameRate());
             output->SetStatus(str);
+            printf("fps: %.1f\n", output->GetFrameRate());
             if (!output->IsStreaming()) // check if the user quit
                 break;
         }

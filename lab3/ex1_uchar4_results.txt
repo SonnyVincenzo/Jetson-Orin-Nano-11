@@ -73,15 +73,189 @@ glDisplay video options:
 [gstreamer] gstreamer changed state from READY to PAUSED ==> v4l2src0
 [gstreamer] gstreamer changed state from READY to PAUSED ==> pipeline0
 [gstreamer] gstreamer message new-clock ==> pipeline0
-[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> capsfilter1
 [gstreamer] gstreamer stream status ENTER ==> src
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> capsfilter1
 [gstreamer] gstreamer changed state from PAUSED to PLAYING ==> decoder
 [gstreamer] gstreamer changed state from PAUSED to PLAYING ==> capsfilter0
 [gstreamer] gstreamer changed state from PAUSED to PLAYING ==> v4l2src0
 [gstreamer] gstreamer message stream-start ==> pipeline0
-[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
-[0m
+[gstreamer] gstCamera -- onPreroll
+[0;33m[gstreamer] gstBufferManager -- map buffer size was less than max size (1382400 vs 1382407)
+[0m[gstreamer] gstBufferManager recieve caps:  video/x-raw, format=(string)I420, width=(int)1280, height=(int)720, interlace-mode=(string)progressive, multiview-mode=(string)mono, multiview-flags=(GstVideoMultiviewFlagsSet)0:ffffffff:/right-view-first/left-flipped/left-flopped/right-flipped/right-flopped/half-aspect/mixed-mono, pixel-aspect-ratio=(fraction)1/1, chroma-site=(string)jpeg, colorimetry=(string)1:4:0:0, framerate=(fraction)25/1
+[gstreamer] gstBufferManager -- recieved first frame, codec=MJPEG format=i420 width=1280 height=720 size=1382407
+[cuda]   allocated 4 ring buffers (1382407 bytes each, 5529628 bytes total)
+[cuda]   allocated 4 ring buffers (8 bytes each, 32 bytes total)
+[gstreamer] gstreamer changed state from READY to PAUSED ==> mysink
+[gstreamer] gstreamer message async-done ==> pipeline0
+[gstreamer] gstreamer message latency ==> mysink
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> mysink
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> pipeline0
+[gstreamer] gstreamer message qos ==> v4l2src0
+[cuda]   allocated 4 ring buffers (3686400 bytes each, 14745600 bytes total)
+[OpenGL] glDisplay -- set the window size to 1280x720
+[OpenGL] creating 1280x720 texture (GL_RGBA8 format, 3686400 bytes)
+[cuda]   registered openGL texture for interop access (1280x720, GL_RGBA8, 3686400 bytes)
+fps: 6.4
+fps: 7.7
+fps: 9.5
+fps: 10.7
+fps: 12.1
+fps: 13.4
+fps: 14.7
+fps: 15.8
+fps: 17.1
+fps: 18.0
+fps: 19.0
+fps: 20.0
+fps: 20.5
+fps: 21.2
+fps: 21.5
+fps: 22.0
+fps: 22.2
+fps: 22.8
+fps: 22.6
+fps: 23.2
+fps: 23.0
+fps: 23.5
+fps: 23.2
+fps: 23.7
+fps: 23.8
+fps: 23.7
+fps: 23.8
+fps: 23.8
+fps: 23.7
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 23.9
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 24.0
+fps: 24.2
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.1
+fps: 24.1
+fps: 23.5
+fps: 24.1
+fps: 24.2
+fps: 24.0
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.1
+fps: 23.6
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.1
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+fps: 23.7
+fps: 23.9
+fps: 24.1
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.0
+fps: 23.8
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 24.1
+fps: 23.9
+fps: 24.1
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.8
+fps: 24.0
+fps: 23.7
+fps: 24.0
+fps: 23.7
+fps: 23.9
+[OpenGL] glDisplay -- the window has been closed
+fps: 23.7
+Collecting data...
+Generating '/tmp/nsys-report-39f8.qdstrm'
+[1/7] [0%                          ] report20.nsys-rep[1/7] [0%                          ] report20.nsys-rep[1/7] [13%                         ] report20.nsys-rep[1/7] [========41%                 ] report20.nsys-rep[1/7] [============54%             ] report20.nsys-rep[1/7] [===============67%          ] report20.nsys-rep[1/7] [================68%         ] report20.nsys-rep[1/7] [=======================96%  ] report20.nsys-rep[1/7] [========================100%] report20.nsys-rep[1/7] [========================100%] report20.nsys-rep
+[2/7] [0%                          ] report20.sqlite[2/7] [1%                          ] report20.sqlite[2/7] [2%                          ] report20.sqlite[2/7] [3%                          ] report20.sqlite[2/7] [4%                          ] report20.sqlite[2/7] [5%                          ] report20.sqlite[2/7] [6%                          ] report20.sqlite[2/7] [7%                          ] report20.sqlite[2/7] [8%                          ] report20.sqlite[2/7] [9%                          ] report20.sqlite[2/7] [10%                         ] report20.sqlite[2/7] [11%                         ] report20.sqlite[2/7] [12%                         ] report20.sqlite[2/7] [13%                         ] report20.sqlite[2/7] [14%                         ] report20.sqlite[2/7] [=15%                        ] report20.sqlite[2/7] [=16%                        ] report20.sqlite[2/7] [=17%                        ] report20.sqlite[2/7] [==18%                       ] report20.sqlite[2/7] [==19%                       ] report20.sqlite[2/7] [==20%                       ] report20.sqlite[2/7] [==21%                       ] report20.sqlite[2/7] [===22%                      ] report20.sqlite[2/7] [===23%                      ] report20.sqlite[2/7] [===24%                      ] report20.sqlite[2/7] [====25%                     ] report20.sqlite[2/7] [====26%                     ] report20.sqlite[2/7] [====27%                     ] report20.sqlite[2/7] [====28%                     ] report20.sqlite[2/7] [=====29%                    ] report20.sqlite[2/7] [=====30%                    ] report20.sqlite[2/7] [=====31%                    ] report20.sqlite[2/7] [=====32%                    ] report20.sqlite[2/7] [======33%                   ] report20.sqlite[2/7] [======34%                   ] report20.sqlite[2/7] [======35%                   ] report20.sqlite[2/7] [=======36%                  ] report20.sqlite[2/7] [=======37%                  ] report20.sqlite[2/7] [=======38%                  ] report20.sqlite[2/7] [=======39%                  ] report20.sqlite[2/7] [========40%                 ] report20.sqlite[2/7] [========41%                 ] report20.sqlite[2/7] [========42%                 ] report20.sqlite[2/7] [=========43%                ] report20.sqlite[2/7] [=========44%                ] report20.sqlite[2/7] [=========45%                ] report20.sqlite[2/7] [=========46%                ] report20.sqlite[2/7] [==========47%               ] report20.sqlite[2/7] [==========48%               ] report20.sqlite[2/7] [==========49%               ] report20.sqlite[2/7] [===========50%              ] report20.sqlite[2/7] [===========51%              ] report20.sqlite[2/7] [===========52%              ] report20.sqlite[2/7] [===========53%              ] report20.sqlite[2/7] [============54%             ] report20.sqlite[2/7] [============55%             ] report20.sqlite[2/7] [============56%             ] report20.sqlite[2/7] [============57%             ] report20.sqlite[2/7] [=============58%            ] report20.sqlite[2/7] [=============59%            ] report20.sqlite[2/7] [=============60%            ] report20.sqlite[2/7] [==============61%           ] report20.sqlite[2/7] [==============62%           ] report20.sqlite[2/7] [==============63%           ] report20.sqlite[2/7] [==============64%           ] report20.sqlite[2/7] [===============65%          ] report20.sqlite[2/7] [===============66%          ] report20.sqlite[2/7] [===============67%          ] report20.sqlite[2/7] [================68%         ] report20.sqlite[2/7] [================69%         ] report20.sqlite[2/7] [================70%         ] report20.sqlite[2/7] [================71%         ] report20.sqlite[2/7] [=================72%        ] report20.sqlite[2/7] [=================73%        ] report20.sqlite[2/7] [=================74%        ] report20.sqlite[2/7] [==================75%       ] report20.sqlite[2/7] [==================76%       ] report20.sqlite[2/7] [==================77%       ] report20.sqlite[2/7] [==================78%       ] report20.sqlite[2/7] [===================79%      ] report20.sqlite[2/7] [===================80%      ] report20.sqlite[2/7] [===================81%      ] report20.sqlite[2/7] [===================82%      ] report20.sqlite[2/7] [====================83%     ] report20.sqlite[2/7] [====================84%     ] report20.sqlite[2/7] [====================85%     ] report20.sqlite[2/7] [=====================86%    ] report20.sqlite[2/7] [=====================87%    ] report20.sqlite[2/7] [=====================88%    ] report20.sqlite[2/7] [=====================89%    ] report20.sqlite[2/7] [======================90%   ] report20.sqlite[2/7] [======================91%   ] report20.sqlite[2/7] [======================92%   ] report20.sqlite[2/7] [=======================93%  ] report20.sqlite[2/7] [=======================94%  ] report20.sqlite[2/7] [=======================95%  ] report20.sqlite[2/7] [=======================96%  ] report20.sqlite[2/7] [========================97% ] report20.sqlite[2/7] [========================98% ] report20.sqlite[2/7] [========================99% ] report20.sqlite[2/7] [========================100%] report20.sqlite[2/7] [========================100%] report20.sqlite
+SKIPPED: /home/hpc29/Jetson-Orin-Nano-11/lab3/report20.sqlite does not contain NV Tools Extension (NVTX) data.
+[3/7] Executing 'nvtx_sum' stats report
+[4/7] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)    Max (ns)   StdDev (ns)               Name            
+ --------  ---------------  ---------  -----------  -----------  ---------  ----------  ------------  ----------------------------
+     48,0       83 218 592         12  6 934 882,0    301 936,0      6 816  80 483 648  23 162 594,0  cudaHostAlloc               
+     31,0       52 663 136        124    424 702,0    147 408,0    116 416  30 337 184   2 712 790,0  cudaGraphicsMapResources    
+     10,0       18 277 504        124    147 399,0    106 096,0     99 872   3 461 280     303 256,0  cudaLaunchKernel            
+      4,0        7 697 824        124     62 079,0     47 376,0     42 560     490 080      53 587,0  cudaGraphicsUnmapResources  
+      4,0        6 764 384        124     54 551,0     50 784,0     46 752     153 184      13 991,0  cudaMemcpyAsync             
+      0,0        1 468 864          1  1 468 864,0  1 468 864,0  1 468 864   1 468 864           0,0  cudaGraphicsGLRegisterBuffer
+      0,0            2 016          1      2 016,0      2 016,0      2 016       2 016           0,0  cuModuleGetLoadingMode      
+
+[5/7] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                     Name                                   
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  --------------------------------------------------------------------------
+    100,0       29 455 296        124  237 542,0  239 360,0   217 952   253 088      7 141,0  void I420ToRGB<uchar4, (bool)0>(unsigned char *, int, T1 *, int, int, int)
+
+[6/7] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
+    100,0       20 014 688    123  162 721,0  161 440,0   145 728   181 056     12 052,0  [CUDA memcpy Host-to-Device]
+
+[7/7] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+ 453,427       123  3,686     3,686     3,686     3,686     0,000        [CUDA memcpy Host-to-Device]
+
+Generated:
+    /home/hpc29/Jetson-Orin-Nano-11/lab3/report20.nsys-rep
+    /home/hpc29/Jetson-Orin-Nano-11/lab3/report20.sqlite

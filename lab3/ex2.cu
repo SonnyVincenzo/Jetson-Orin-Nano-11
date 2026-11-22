@@ -90,6 +90,7 @@ int main( int argc, char** argv )
                     input->GetHeight(), 
                     output->GetFrameRate());
             output->SetStatus(str);
+            printf("fps: %.1f\n", output->GetFrameRate());
             if (!output->IsStreaming()) // check if the user quit
                 break;
         }

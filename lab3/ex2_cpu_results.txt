@@ -1,0 +1,165 @@
+WARNING: ex2_cpu and any of its children processes will be profiled.
+
+[gstreamer] initialized gstreamer, version 1.20.3.0
+[gstreamer] gstCamera -- attempting to create device v4l2:///dev/video0
+[gstreamer] gstCamera -- found v4l2 device: USB 2.0 Camera: USB 2.0 Camera
+[gstreamer] v4l2-proplist, device.path=(string)/dev/video0, udev-probed=(boolean)false, device.api=(string)v4l2, v4l2.device.driver=(string)uvcvideo, v4l2.device.card=(string)"USB\ 2.0\ Camera:\ USB\ 2.0\ Camera", v4l2.device.bus_info=(string)usb-3610000.usb-2.3, v4l2.device.version=(uint)331668, v4l2.device.capabilities=(uint)2225078273, v4l2.device.device_caps=(uint)69206017;
+[gstreamer] gstCamera -- found 14 caps for v4l2 device /dev/video0
+[gstreamer] [0] video/x-raw, format=(string)YUY2, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 5/1, 5/1 };
+[gstreamer] [1] video/x-raw, format=(string)YUY2, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 5/1, 5/1 };
+[gstreamer] [2] video/x-raw, format=(string)YUY2, width=(int)1280, height=(int)720, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)10/1;
+[gstreamer] [3] video/x-raw, format=(string)YUY2, width=(int)800, height=(int)600, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)20/1;
+[gstreamer] [4] video/x-raw, format=(string)YUY2, width=(int)640, height=(int)480, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)25/1;
+[gstreamer] [5] video/x-raw, format=(string)YUY2, width=(int)640, height=(int)360, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [6] video/x-raw, format=(string)YUY2, width=(int)320, height=(int)240, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [7] image/jpeg, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 30/1 };
+[gstreamer] [8] image/jpeg, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 30/1 };
+[gstreamer] [9] image/jpeg, width=(int)1280, height=(int)720, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)25/1;
+[gstreamer] [10] image/jpeg, width=(int)800, height=(int)600, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [11] image/jpeg, width=(int)640, height=(int)480, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [12] image/jpeg, width=(int)640, height=(int)360, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [13] image/jpeg, width=(int)320, height=(int)240, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] gstCamera -- selected device profile:  codec=MJPEG format=unknown width=1280 height=720 framerate=25
+[gstreamer] gstCamera pipeline string:
+[gstreamer] v4l2src device=/dev/video0 do-timestamp=true ! image/jpeg, width=(int)1280, height=(int)720, framerate=25/1 ! jpegdec name=decoder ! video/x-raw ! appsink name=mysink sync=false
+[gstreamer] gstCamera successfully created device v4l2:///dev/video0
+[0;32m[video]  created gstCamera from v4l2:///dev/video0
+[0m------------------------------------------------
+gstCamera video options:
+------------------------------------------------
+  -- URI: v4l2:///dev/video0
+     - protocol:  v4l2
+     - location:  /dev/video0
+  -- deviceType: v4l2
+  -- ioType:     input
+  -- codec:      MJPEG
+  -- codecType:  cpu
+  -- width:      1280
+  -- height:     720
+  -- frameRate:  25
+  -- numBuffers: 4
+  -- zeroCopy:   true
+  -- flipMethod: none
+------------------------------------------------
+[OpenGL] glDisplay -- X screen 0 resolution:  1920x1080
+[OpenGL] glDisplay -- X window resolution:    1920x1080
+[OpenGL] glDisplay -- display device initialized (1920x1080)
+[0;32m[video]  created glDisplay from display://0
+[0m------------------------------------------------
+glDisplay video options:
+------------------------------------------------
+  -- URI: display://0
+     - protocol:  display
+     - location:  0
+  -- deviceType: display
+  -- ioType:     output
+  -- width:      1920
+  -- height:     1080
+  -- frameRate:  0
+  -- numBuffers: 4
+  -- zeroCopy:   true
+------------------------------------------------
+[gstreamer] opening gstCamera for streaming, transitioning pipeline to GST_STATE_PLAYING
+[gstreamer] gstreamer changed state from NULL to READY ==> mysink
+[gstreamer] gstreamer changed state from NULL to READY ==> capsfilter1
+[gstreamer] gstreamer changed state from NULL to READY ==> decoder
+[gstreamer] gstreamer changed state from NULL to READY ==> capsfilter0
+[gstreamer] gstreamer changed state from NULL to READY ==> v4l2src0
+[gstreamer] gstreamer changed state from NULL to READY ==> pipeline0
+[gstreamer] gstreamer changed state from READY to PAUSED ==> capsfilter1
+[gstreamer] gstreamer changed state from READY to PAUSED ==> decoder
+[gstreamer] gstreamer changed state from READY to PAUSED ==> capsfilter0
+[gstreamer] gstreamer stream status CREATE ==> src
+[gstreamer] gstreamer changed state from READY to PAUSED ==> v4l2src0
+[gstreamer] gstreamer changed state from READY to PAUSED ==> pipeline0
+[gstreamer] gstreamer message new-clock ==> pipeline0
+[gstreamer] gstreamer stream status ENTER ==> src
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> capsfilter1
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> decoder
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> capsfilter0
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> v4l2src0
+[gstreamer] gstreamer message stream-start ==> pipeline0
+[gstreamer] gstCamera -- onPreroll
+[0;33m[gstreamer] gstBufferManager -- map buffer size was less than max size (1382400 vs 1382407)
+[0m[gstreamer] gstBufferManager recieve caps:  video/x-raw, format=(string)I420, width=(int)1280, height=(int)720, interlace-mode=(string)progressive, multiview-mode=(string)mono, multiview-flags=(GstVideoMultiviewFlagsSet)0:ffffffff:/right-view-first/left-flipped/left-flopped/right-flipped/right-flopped/half-aspect/mixed-mono, pixel-aspect-ratio=(fraction)1/1, chroma-site=(string)jpeg, colorimetry=(string)1:4:0:0, framerate=(fraction)25/1
+[gstreamer] gstBufferManager -- recieved first frame, codec=MJPEG format=i420 width=1280 height=720 size=1382407
+[cuda]   allocated 4 ring buffers (1382407 bytes each, 5529628 bytes total)
+[cuda]   allocated 4 ring buffers (8 bytes each, 32 bytes total)
+[gstreamer] gstreamer changed state from READY to PAUSED ==> mysink
+[gstreamer] gstreamer message async-done ==> pipeline0
+[gstreamer] gstreamer message latency ==> mysink
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> mysink
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> pipeline0
+[gstreamer] gstreamer message qos ==> v4l2src0
+[cuda]   allocated 4 ring buffers (3686400 bytes each, 14745600 bytes total)
+CPU time: 37.524 ms
+[OpenGL] glDisplay -- set the window size to 1280x720
+[OpenGL] creating 1280x720 texture (GL_RGBA8 format, 3686400 bytes)
+[cuda]   registered openGL texture for interop access (1280x720, GL_RGBA8, 3686400 bytes)
+fps: 4.7
+CPU time: 37.484 ms
+fps: 5.6
+[gstreamer] gstreamer message qos ==> v4l2src0
+CPU time: 37.536 ms
+fps: 3.3
+[gstreamer] gstreamer message qos ==> v4l2src0
+CPU time: 37.657 ms
+fps: 3.4
+[gstreamer] gstreamer message qos ==> v4l2src0
+CPU time: 37.452 ms
+fps: 2.8
+CPU time: 37.471 ms
+fps: 3.3
+[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[gstreamer] gstreamer message qos ==> v4l2src0
+CPU time: 37.407 ms
+fps: 2.1
+[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m[0;33m[gstreamer] gstCamera::Capture() -- a timeout occurred waiting for the next image buffer
+[0m

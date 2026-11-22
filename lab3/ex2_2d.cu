@@ -70,7 +70,7 @@ int main( int argc, char** argv )
         int height = input->GetHeight();
 
         //set number of threads per block
-        dim3 threadsPerBlock(32, 8);
+        dim3 threadsPerBlock(8, 8);
 
         //calculate how many blocks are needed
         dim3 blocksPerGrid((width + threadsPerBlock.x - 1) / threadsPerBlock.x,
@@ -92,6 +92,7 @@ int main( int argc, char** argv )
                     input->GetHeight(), 
                     output->GetFrameRate());
             output->SetStatus(str);
+            printf("fps: %.1f\n", output->GetFrameRate());
             if (!output->IsStreaming()) // check if the user quit
                 break;
         }

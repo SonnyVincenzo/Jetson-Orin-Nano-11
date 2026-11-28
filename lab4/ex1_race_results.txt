@@ -1,0 +1,1160 @@
+WARNING: ex1 and any of its children processes will be profiled.
+
+[gstreamer] initialized gstreamer, version 1.20.3.0
+[gstreamer] gstCamera -- attempting to create device v4l2:///dev/video0
+[gstreamer] gstCamera -- found v4l2 device: USB 2.0 Camera: USB 2.0 Camera
+[gstreamer] v4l2-proplist, device.path=(string)/dev/video0, udev-probed=(boolean)false, device.api=(string)v4l2, v4l2.device.driver=(string)uvcvideo, v4l2.device.card=(string)"USB\ 2.0\ Camera:\ USB\ 2.0\ Camera", v4l2.device.bus_info=(string)usb-3610000.usb-2.3, v4l2.device.version=(uint)331668, v4l2.device.capabilities=(uint)2225078273, v4l2.device.device_caps=(uint)69206017;
+[gstreamer] gstCamera -- found 14 caps for v4l2 device /dev/video0
+[gstreamer] [0] video/x-raw, format=(string)YUY2, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 5/1, 5/1 };
+[gstreamer] [1] video/x-raw, format=(string)YUY2, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 5/1, 5/1 };
+[gstreamer] [2] video/x-raw, format=(string)YUY2, width=(int)1280, height=(int)720, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)10/1;
+[gstreamer] [3] video/x-raw, format=(string)YUY2, width=(int)800, height=(int)600, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)20/1;
+[gstreamer] [4] video/x-raw, format=(string)YUY2, width=(int)640, height=(int)480, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)25/1;
+[gstreamer] [5] video/x-raw, format=(string)YUY2, width=(int)640, height=(int)360, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [6] video/x-raw, format=(string)YUY2, width=(int)320, height=(int)240, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [7] image/jpeg, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 30/1 };
+[gstreamer] [8] image/jpeg, width=(int)1920, height=(int)1080, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 30/1 };
+[gstreamer] [9] image/jpeg, width=(int)1280, height=(int)720, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction)25/1;
+[gstreamer] [10] image/jpeg, width=(int)800, height=(int)600, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [11] image/jpeg, width=(int)640, height=(int)480, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [12] image/jpeg, width=(int)640, height=(int)360, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] [13] image/jpeg, width=(int)320, height=(int)240, pixel-aspect-ratio=(fraction)1/1, framerate=(fraction){ 30/1, 25/1, 20/1, 15/1, 10/1, 5/1 };
+[gstreamer] gstCamera -- selected device profile:  codec=MJPEG format=unknown width=1280 height=720 framerate=25
+[gstreamer] gstCamera pipeline string:
+[gstreamer] v4l2src device=/dev/video0 do-timestamp=true ! image/jpeg, width=(int)1280, height=(int)720, framerate=25/1 ! jpegdec name=decoder ! video/x-raw ! appsink name=mysink sync=false
+[gstreamer] gstCamera successfully created device v4l2:///dev/video0
+[0;32m[video]  created gstCamera from v4l2:///dev/video0
+[0m------------------------------------------------
+gstCamera video options:
+------------------------------------------------
+  -- URI: v4l2:///dev/video0
+     - protocol:  v4l2
+     - location:  /dev/video0
+  -- deviceType: v4l2
+  -- ioType:     input
+  -- codec:      MJPEG
+  -- codecType:  cpu
+  -- width:      1280
+  -- height:     720
+  -- frameRate:  25
+  -- numBuffers: 4
+  -- zeroCopy:   true
+  -- flipMethod: none
+------------------------------------------------
+[OpenGL] glDisplay -- X screen 0 resolution:  2560x1440
+[OpenGL] glDisplay -- X window resolution:    2560x1440
+[OpenGL] glDisplay -- display device initialized (2560x1440)
+[0;32m[video]  created glDisplay from display://0
+[0m------------------------------------------------
+glDisplay video options:
+------------------------------------------------
+  -- URI: display://0
+     - protocol:  display
+     - location:  0
+  -- deviceType: display
+  -- ioType:     output
+  -- width:      2560
+  -- height:     1440
+  -- frameRate:  0
+  -- numBuffers: 4
+  -- zeroCopy:   true
+------------------------------------------------
+[OpenGL] glDisplay -- X screen 0 resolution:  2560x1440
+[OpenGL] glDisplay -- X window resolution:    2560x1440
+[OpenGL] glDisplay -- display device initialized (2560x1440)
+[0;32m[video]  created glDisplay from display://0
+[0m------------------------------------------------
+glDisplay video options:
+------------------------------------------------
+  -- URI: display://0
+     - protocol:  display
+     - location:  0
+  -- deviceType: display
+  -- ioType:     output
+  -- width:      2560
+  -- height:     1440
+  -- frameRate:  0
+  -- numBuffers: 4
+  -- zeroCopy:   true
+------------------------------------------------
+[gstreamer] opening gstCamera for streaming, transitioning pipeline to GST_STATE_PLAYING
+[gstreamer] gstreamer changed state from NULL to READY ==> mysink
+[gstreamer] gstreamer changed state from NULL to READY ==> capsfilter1
+[gstreamer] gstreamer changed state from NULL to READY ==> decoder
+[gstreamer] gstreamer changed state from NULL to READY ==> capsfilter0
+[gstreamer] gstreamer changed state from NULL to READY ==> v4l2src0
+[gstreamer] gstreamer changed state from NULL to READY ==> pipeline0
+[gstreamer] gstreamer changed state from READY to PAUSED ==> capsfilter1
+[gstreamer] gstreamer changed state from READY to PAUSED ==> decoder
+[gstreamer] gstreamer changed state from READY to PAUSED ==> capsfilter0
+[gstreamer] gstreamer stream status CREATE ==> src
+[gstreamer] gstreamer changed state from READY to PAUSED ==> v4l2src0
+[gstreamer] gstreamer changed state from READY to PAUSED ==> pipeline0
+[gstreamer] gstreamer message new-clock ==> pipeline0
+[gstreamer] gstreamer stream status ENTER ==> src
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> capsfilter1
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> decoder
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> capsfilter0
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> v4l2src0
+[gstreamer] gstreamer message stream-start ==> pipeline0
+[gstreamer] gstCamera -- onPreroll
+[0;33m[gstreamer] gstBufferManager -- map buffer size was less than max size (1382400 vs 1382407)
+[0m[gstreamer] gstBufferManager recieve caps:  video/x-raw, format=(string)I420, width=(int)1280, height=(int)720, interlace-mode=(string)progressive, multiview-mode=(string)mono, multiview-flags=(GstVideoMultiviewFlagsSet)0:ffffffff:/right-view-first/left-flipped/left-flopped/right-flipped/right-flopped/half-aspect/mixed-mono, pixel-aspect-ratio=(fraction)1/1, chroma-site=(string)jpeg, colorimetry=(string)1:4:0:0, framerate=(fraction)25/1
+[gstreamer] gstBufferManager -- recieved first frame, codec=MJPEG format=i420 width=1280 height=720 size=1382407
+[cuda]   allocated 4 ring buffers (1382407 bytes each, 5529628 bytes total)
+[cuda]   allocated 4 ring buffers (8 bytes each, 32 bytes total)
+[gstreamer] gstreamer changed state from READY to PAUSED ==> mysink
+[gstreamer] gstreamer message async-done ==> pipeline0
+[gstreamer] gstreamer message latency ==> mysink
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> mysink
+[gstreamer] gstreamer changed state from PAUSED to PLAYING ==> pipeline0
+[cuda]   allocated 4 ring buffers (3686400 bytes each, 14745600 bytes total)
+histogram sum: 9024 | Expected: 921600
+[OpenGL] glDisplay -- set the window size to 1280x720
+[gstreamer] gstreamer message qos ==> v4l2src0
+[OpenGL] creating 1280x720 texture (GL_RGBA8 format, 3686400 bytes)
+[cuda]   registered openGL texture for interop access (1280x720, GL_RGBA8, 3686400 bytes)
+fps: 6.2
+[OpenGL] glDisplay -- set the window size to 1280x720
+[OpenGL] creating 1280x720 texture (GL_RGBA8 format, 3686400 bytes)
+[cuda]   registered openGL texture for interop access (1280x720, GL_RGBA8, 3686400 bytes)
+histogram sum: 7437 | Expected: 921600
+fps: 7.3
+histogram sum: 7408 | Expected: 921600
+fps: 9.0
+histogram sum: 7837 | Expected: 921600
+fps: 10.7
+histogram sum: 7662 | Expected: 921600
+fps: 12.2
+histogram sum: 8944 | Expected: 921600
+fps: 13.7
+histogram sum: 9146 | Expected: 921600
+fps: 15.0
+histogram sum: 8969 | Expected: 921600
+fps: 16.2
+histogram sum: 8962 | Expected: 921600
+fps: 17.6
+histogram sum: 8899 | Expected: 921600
+fps: 18.7
+histogram sum: 8921 | Expected: 921600
+fps: 19.7
+histogram sum: 9034 | Expected: 921600
+fps: 20.6
+histogram sum: 9141 | Expected: 921600
+fps: 21.4
+histogram sum: 9188 | Expected: 921600
+fps: 21.9
+histogram sum: 9143 | Expected: 921600
+fps: 22.5
+histogram sum: 9437 | Expected: 921600
+fps: 22.9
+histogram sum: 9732 | Expected: 921600
+fps: 23.4
+histogram sum: 9563 | Expected: 921600
+fps: 23.6
+histogram sum: 9504 | Expected: 921600
+fps: 24.0
+histogram sum: 9650 | Expected: 921600
+fps: 24.2
+histogram sum: 9744 | Expected: 921600
+fps: 24.3
+histogram sum: 9615 | Expected: 921600
+fps: 24.4
+histogram sum: 9529 | Expected: 921600
+fps: 24.6
+histogram sum: 9994 | Expected: 921600
+fps: 24.5
+histogram sum: 10073 | Expected: 921600
+fps: 24.7
+histogram sum: 10261 | Expected: 921600
+fps: 24.6
+histogram sum: 10102 | Expected: 921600
+fps: 24.8
+histogram sum: 10036 | Expected: 921600
+fps: 24.9
+histogram sum: 9979 | Expected: 921600
+fps: 24.8
+histogram sum: 9755 | Expected: 921600
+fps: 25.0
+histogram sum: 10032 | Expected: 921600
+fps: 24.5
+histogram sum: 10077 | Expected: 921600
+fps: 25.0
+histogram sum: 9649 | Expected: 921600
+fps: 25.0
+histogram sum: 10069 | Expected: 921600
+fps: 24.9
+histogram sum: 10064 | Expected: 921600
+fps: 25.0
+histogram sum: 9870 | Expected: 921600
+fps: 24.6
+histogram sum: 10081 | Expected: 921600
+fps: 25.0
+histogram sum: 9901 | Expected: 921600
+fps: 25.0
+histogram sum: 10113 | Expected: 921600
+fps: 25.0
+histogram sum: 10131 | Expected: 921600
+fps: 25.0
+histogram sum: 9958 | Expected: 921600
+fps: 25.0
+histogram sum: 10201 | Expected: 921600
+fps: 25.0
+histogram sum: 10353 | Expected: 921600
+fps: 25.0
+histogram sum: 10111 | Expected: 921600
+fps: 24.9
+histogram sum: 9884 | Expected: 921600
+fps: 25.1
+histogram sum: 10258 | Expected: 921600
+fps: 24.9
+histogram sum: 10216 | Expected: 921600
+fps: 25.0
+histogram sum: 10060 | Expected: 921600
+fps: 25.0
+histogram sum: 9982 | Expected: 921600
+fps: 24.9
+histogram sum: 10020 | Expected: 921600
+fps: 25.0
+histogram sum: 9845 | Expected: 921600
+fps: 24.5
+histogram sum: 10082 | Expected: 921600
+fps: 25.0
+histogram sum: 10016 | Expected: 921600
+fps: 25.1
+histogram sum: 10017 | Expected: 921600
+fps: 25.0
+histogram sum: 9766 | Expected: 921600
+fps: 25.0
+histogram sum: 10084 | Expected: 921600
+fps: 25.0
+histogram sum: 10060 | Expected: 921600
+fps: 25.1
+histogram sum: 10070 | Expected: 921600
+fps: 25.1
+histogram sum: 10129 | Expected: 921600
+fps: 24.9
+histogram sum: 10065 | Expected: 921600
+fps: 25.0
+histogram sum: 9782 | Expected: 921600
+fps: 25.0
+histogram sum: 9804 | Expected: 921600
+fps: 25.1
+histogram sum: 10041 | Expected: 921600
+fps: 25.1
+histogram sum: 10240 | Expected: 921600
+fps: 25.0
+histogram sum: 10074 | Expected: 921600
+fps: 25.1
+histogram sum: 10035 | Expected: 921600
+fps: 25.5
+histogram sum: 9842 | Expected: 921600
+fps: 25.4
+histogram sum: 10346 | Expected: 921600
+fps: 25.4
+histogram sum: 9888 | Expected: 921600
+fps: 25.1
+histogram sum: 10138 | Expected: 921600
+fps: 25.3
+histogram sum: 9896 | Expected: 921600
+fps: 25.1
+histogram sum: 9966 | Expected: 921600
+fps: 25.2
+histogram sum: 10061 | Expected: 921600
+fps: 25.0
+histogram sum: 9952 | Expected: 921600
+fps: 25.1
+histogram sum: 10163 | Expected: 921600
+fps: 25.1
+histogram sum: 10108 | Expected: 921600
+fps: 25.1
+histogram sum: 9992 | Expected: 921600
+fps: 25.1
+histogram sum: 10117 | Expected: 921600
+fps: 24.8
+histogram sum: 9780 | Expected: 921600
+fps: 25.1
+histogram sum: 10221 | Expected: 921600
+fps: 25.1
+histogram sum: 10063 | Expected: 921600
+fps: 25.1
+histogram sum: 10075 | Expected: 921600
+fps: 25.1
+histogram sum: 10239 | Expected: 921600
+fps: 24.9
+histogram sum: 9976 | Expected: 921600
+fps: 25.1
+histogram sum: 10036 | Expected: 921600
+fps: 25.1
+histogram sum: 10147 | Expected: 921600
+fps: 25.0
+histogram sum: 10329 | Expected: 921600
+fps: 25.0
+histogram sum: 10108 | Expected: 921600
+fps: 24.9
+histogram sum: 10053 | Expected: 921600
+fps: 25.0
+histogram sum: 10027 | Expected: 921600
+fps: 24.9
+histogram sum: 10136 | Expected: 921600
+fps: 25.0
+histogram sum: 10252 | Expected: 921600
+fps: 25.0
+histogram sum: 9750 | Expected: 921600
+fps: 24.9
+histogram sum: 10251 | Expected: 921600
+fps: 25.0
+histogram sum: 10151 | Expected: 921600
+fps: 25.1
+histogram sum: 10113 | Expected: 921600
+fps: 25.0
+histogram sum: 10057 | Expected: 921600
+fps: 25.1
+histogram sum: 10001 | Expected: 921600
+fps: 24.7
+histogram sum: 9810 | Expected: 921600
+fps: 25.0
+histogram sum: 9962 | Expected: 921600
+fps: 25.1
+histogram sum: 9919 | Expected: 921600
+fps: 25.1
+histogram sum: 9804 | Expected: 921600
+fps: 24.9
+histogram sum: 10276 | Expected: 921600
+fps: 25.0
+histogram sum: 9926 | Expected: 921600
+fps: 24.7
+histogram sum: 10087 | Expected: 921600
+fps: 25.0
+histogram sum: 10238 | Expected: 921600
+fps: 25.1
+histogram sum: 10067 | Expected: 921600
+fps: 25.0
+histogram sum: 9860 | Expected: 921600
+fps: 25.0
+histogram sum: 9968 | Expected: 921600
+fps: 25.0
+histogram sum: 10032 | Expected: 921600
+fps: 24.8
+histogram sum: 10125 | Expected: 921600
+fps: 25.1
+histogram sum: 10138 | Expected: 921600
+fps: 24.7
+histogram sum: 10199 | Expected: 921600
+fps: 25.2
+histogram sum: 10051 | Expected: 921600
+fps: 25.0
+histogram sum: 9720 | Expected: 921600
+fps: 25.0
+histogram sum: 10153 | Expected: 921600
+fps: 25.2
+histogram sum: 10389 | Expected: 921600
+fps: 24.7
+histogram sum: 10212 | Expected: 921600
+fps: 25.1
+histogram sum: 10270 | Expected: 921600
+fps: 25.2
+histogram sum: 9877 | Expected: 921600
+fps: 25.0
+histogram sum: 9874 | Expected: 921600
+fps: 25.1
+histogram sum: 10101 | Expected: 921600
+fps: 24.6
+histogram sum: 9876 | Expected: 921600
+fps: 25.2
+histogram sum: 10193 | Expected: 921600
+fps: 25.1
+histogram sum: 10064 | Expected: 921600
+fps: 25.1
+histogram sum: 10099 | Expected: 921600
+fps: 25.1
+histogram sum: 9854 | Expected: 921600
+fps: 24.8
+histogram sum: 10066 | Expected: 921600
+fps: 25.1
+histogram sum: 10072 | Expected: 921600
+fps: 25.1
+histogram sum: 10032 | Expected: 921600
+fps: 25.0
+histogram sum: 10261 | Expected: 921600
+fps: 25.1
+histogram sum: 10149 | Expected: 921600
+fps: 25.0
+histogram sum: 9839 | Expected: 921600
+fps: 25.1
+histogram sum: 10197 | Expected: 921600
+fps: 25.1
+histogram sum: 9813 | Expected: 921600
+fps: 24.9
+histogram sum: 9990 | Expected: 921600
+fps: 25.1
+histogram sum: 10007 | Expected: 921600
+fps: 24.9
+histogram sum: 10148 | Expected: 921600
+fps: 24.9
+histogram sum: 10018 | Expected: 921600
+fps: 25.1
+histogram sum: 10187 | Expected: 921600
+fps: 25.0
+histogram sum: 10055 | Expected: 921600
+fps: 25.1
+histogram sum: 9890 | Expected: 921600
+fps: 24.6
+histogram sum: 9950 | Expected: 921600
+fps: 25.1
+histogram sum: 10013 | Expected: 921600
+fps: 25.1
+histogram sum: 9824 | Expected: 921600
+fps: 25.0
+histogram sum: 10056 | Expected: 921600
+fps: 25.1
+histogram sum: 9937 | Expected: 921600
+fps: 25.0
+histogram sum: 9949 | Expected: 921600
+fps: 25.0
+histogram sum: 10239 | Expected: 921600
+fps: 25.1
+histogram sum: 10308 | Expected: 921600
+fps: 25.0
+histogram sum: 10129 | Expected: 921600
+fps: 25.1
+histogram sum: 10046 | Expected: 921600
+fps: 25.0
+histogram sum: 10190 | Expected: 921600
+fps: 24.8
+histogram sum: 10209 | Expected: 921600
+fps: 25.1
+histogram sum: 10208 | Expected: 921600
+fps: 25.1
+histogram sum: 10044 | Expected: 921600
+fps: 25.1
+histogram sum: 9913 | Expected: 921600
+fps: 25.1
+histogram sum: 10198 | Expected: 921600
+fps: 25.0
+histogram sum: 9938 | Expected: 921600
+fps: 25.1
+histogram sum: 9701 | Expected: 921600
+fps: 25.0
+histogram sum: 10120 | Expected: 921600
+fps: 25.0
+histogram sum: 10071 | Expected: 921600
+fps: 25.0
+histogram sum: 10263 | Expected: 921600
+fps: 24.9
+histogram sum: 10191 | Expected: 921600
+fps: 25.1
+histogram sum: 13852 | Expected: 921600
+fps: 25.1
+histogram sum: 17221 | Expected: 921600
+fps: 25.0
+histogram sum: 19550 | Expected: 921600
+fps: 24.3
+histogram sum: 18758 | Expected: 921600
+fps: 25.1
+histogram sum: 19470 | Expected: 921600
+fps: 25.2
+histogram sum: 18965 | Expected: 921600
+fps: 24.9
+histogram sum: 17862 | Expected: 921600
+fps: 25.2
+histogram sum: 13046 | Expected: 921600
+fps: 25.0
+histogram sum: 11707 | Expected: 921600
+fps: 25.1
+histogram sum: 13953 | Expected: 921600
+fps: 25.0
+histogram sum: 18501 | Expected: 921600
+fps: 25.0
+histogram sum: 16821 | Expected: 921600
+fps: 24.9
+histogram sum: 16342 | Expected: 921600
+fps: 24.8
+histogram sum: 16987 | Expected: 921600
+fps: 25.0
+histogram sum: 17967 | Expected: 921600
+fps: 25.0
+histogram sum: 15962 | Expected: 921600
+fps: 24.9
+histogram sum: 14301 | Expected: 921600
+fps: 25.1
+histogram sum: 14831 | Expected: 921600
+fps: 25.1
+histogram sum: 14707 | Expected: 921600
+fps: 24.7
+histogram sum: 15550 | Expected: 921600
+fps: 25.1
+histogram sum: 16360 | Expected: 921600
+fps: 25.1
+histogram sum: 16824 | Expected: 921600
+fps: 25.0
+histogram sum: 15393 | Expected: 921600
+fps: 25.0
+histogram sum: 16043 | Expected: 921600
+fps: 25.0
+histogram sum: 15550 | Expected: 921600
+fps: 25.0
+histogram sum: 15829 | Expected: 921600
+fps: 24.9
+histogram sum: 15135 | Expected: 921600
+fps: 25.0
+histogram sum: 14085 | Expected: 921600
+fps: 25.1
+histogram sum: 13895 | Expected: 921600
+fps: 24.9
+histogram sum: 17728 | Expected: 921600
+fps: 25.1
+histogram sum: 21155 | Expected: 921600
+fps: 25.0
+histogram sum: 19927 | Expected: 921600
+fps: 24.9
+histogram sum: 15494 | Expected: 921600
+fps: 25.1
+histogram sum: 12593 | Expected: 921600
+fps: 25.0
+histogram sum: 13469 | Expected: 921600
+fps: 25.5
+histogram sum: 14019 | Expected: 921600
+fps: 25.5
+histogram sum: 16215 | Expected: 921600
+fps: 25.4
+histogram sum: 16794 | Expected: 921600
+fps: 25.2
+histogram sum: 16786 | Expected: 921600
+fps: 24.7
+histogram sum: 15921 | Expected: 921600
+fps: 25.3
+histogram sum: 15033 | Expected: 921600
+fps: 25.2
+histogram sum: 14558 | Expected: 921600
+fps: 25.1
+histogram sum: 13425 | Expected: 921600
+fps: 25.2
+histogram sum: 13766 | Expected: 921600
+fps: 24.8
+histogram sum: 13871 | Expected: 921600
+fps: 25.1
+histogram sum: 14240 | Expected: 921600
+fps: 25.2
+histogram sum: 12944 | Expected: 921600
+fps: 25.0
+histogram sum: 12148 | Expected: 921600
+fps: 25.2
+histogram sum: 12217 | Expected: 921600
+fps: 24.7
+histogram sum: 13232 | Expected: 921600
+fps: 25.1
+histogram sum: 14647 | Expected: 921600
+fps: 25.1
+histogram sum: 15281 | Expected: 921600
+fps: 24.9
+histogram sum: 17311 | Expected: 921600
+fps: 25.1
+histogram sum: 16815 | Expected: 921600
+fps: 24.5
+histogram sum: 16544 | Expected: 921600
+fps: 24.7
+histogram sum: 16288 | Expected: 921600
+fps: 24.3
+histogram sum: 17007 | Expected: 921600
+fps: 24.4
+histogram sum: 17450 | Expected: 921600
+fps: 24.1
+histogram sum: 15644 | Expected: 921600
+fps: 24.2
+histogram sum: 12632 | Expected: 921600
+fps: 23.8
+histogram sum: 11713 | Expected: 921600
+fps: 24.2
+histogram sum: 11562 | Expected: 921600
+fps: 23.8
+histogram sum: 11360 | Expected: 921600
+fps: 24.1
+histogram sum: 11302 | Expected: 921600
+fps: 24.2
+histogram sum: 11115 | Expected: 921600
+fps: 23.9
+histogram sum: 12962 | Expected: 921600
+fps: 23.7
+histogram sum: 11767 | Expected: 921600
+fps: 24.0
+histogram sum: 5608 | Expected: 921600
+fps: 24.2
+histogram sum: 2862 | Expected: 921600
+fps: 24.0
+histogram sum: 2122 | Expected: 921600
+fps: 22.9
+histogram sum: 2397 | Expected: 921600
+fps: 22.1
+histogram sum: 2479 | Expected: 921600
+fps: 21.4
+histogram sum: 2573 | Expected: 921600
+fps: 20.9
+histogram sum: 2972 | Expected: 921600
+fps: 20.5
+histogram sum: 3184 | Expected: 921600
+fps: 20.3
+histogram sum: 3502 | Expected: 921600
+fps: 20.0
+histogram sum: 3919 | Expected: 921600
+fps: 19.8
+histogram sum: 4513 | Expected: 921600
+fps: 19.6
+histogram sum: 5046 | Expected: 921600
+fps: 19.3
+histogram sum: 5879 | Expected: 921600
+fps: 19.3
+histogram sum: 6067 | Expected: 921600
+fps: 19.2
+histogram sum: 6536 | Expected: 921600
+fps: 19.3
+histogram sum: 7454 | Expected: 921600
+fps: 19.3
+histogram sum: 8408 | Expected: 921600
+fps: 19.2
+histogram sum: 9466 | Expected: 921600
+fps: 19.2
+histogram sum: 10307 | Expected: 921600
+fps: 19.2
+histogram sum: 10883 | Expected: 921600
+fps: 19.2
+histogram sum: 11355 | Expected: 921600
+fps: 19.2
+histogram sum: 11878 | Expected: 921600
+fps: 19.3
+histogram sum: 12298 | Expected: 921600
+fps: 19.2
+histogram sum: 11893 | Expected: 921600
+fps: 19.3
+histogram sum: 9167 | Expected: 921600
+fps: 19.3
+histogram sum: 7512 | Expected: 921600
+fps: 19.0
+histogram sum: 6666 | Expected: 921600
+fps: 19.1
+histogram sum: 5917 | Expected: 921600
+fps: 19.1
+histogram sum: 5820 | Expected: 921600
+fps: 19.1
+histogram sum: 5702 | Expected: 921600
+fps: 19.2
+histogram sum: 5387 | Expected: 921600
+fps: 19.2
+histogram sum: 5476 | Expected: 921600
+fps: 19.2
+histogram sum: 5767 | Expected: 921600
+fps: 19.2
+histogram sum: 6285 | Expected: 921600
+fps: 19.2
+histogram sum: 6370 | Expected: 921600
+fps: 19.1
+histogram sum: 6542 | Expected: 921600
+fps: 19.2
+histogram sum: 6692 | Expected: 921600
+fps: 19.2
+histogram sum: 7074 | Expected: 921600
+fps: 19.2
+histogram sum: 7457 | Expected: 921600
+fps: 19.2
+histogram sum: 8439 | Expected: 921600
+fps: 18.9
+histogram sum: 12032 | Expected: 921600
+fps: 18.9
+histogram sum: 15780 | Expected: 921600
+fps: 18.9
+histogram sum: 14801 | Expected: 921600
+fps: 19.1
+histogram sum: 1788 | Expected: 921600
+fps: 19.3
+histogram sum: 857 | Expected: 921600
+fps: 19.3
+histogram sum: 2248 | Expected: 921600
+fps: 19.3
+histogram sum: 4039 | Expected: 921600
+fps: 19.3
+histogram sum: 5259 | Expected: 921600
+fps: 19.8
+histogram sum: 7950 | Expected: 921600
+fps: 20.7
+histogram sum: 12341 | Expected: 921600
+fps: 21.4
+histogram sum: 9019 | Expected: 921600
+fps: 22.0
+histogram sum: 10411 | Expected: 921600
+fps: 22.6
+histogram sum: 13237 | Expected: 921600
+fps: 23.0
+histogram sum: 15045 | Expected: 921600
+fps: 23.0
+histogram sum: 15370 | Expected: 921600
+fps: 23.6
+histogram sum: 13295 | Expected: 921600
+fps: 23.8
+histogram sum: 9225 | Expected: 921600
+fps: 24.0
+histogram sum: 6996 | Expected: 921600
+fps: 24.3
+histogram sum: 6322 | Expected: 921600
+fps: 23.9
+histogram sum: 6479 | Expected: 921600
+fps: 24.6
+histogram sum: 6793 | Expected: 921600
+fps: 24.7
+histogram sum: 14037 | Expected: 921600
+fps: 24.7
+histogram sum: 9714 | Expected: 921600
+fps: 24.9
+histogram sum: 9542 | Expected: 921600
+fps: 24.9
+histogram sum: 10394 | Expected: 921600
+fps: 24.8
+histogram sum: 11101 | Expected: 921600
+fps: 25.0
+histogram sum: 11887 | Expected: 921600
+fps: 25.0
+histogram sum: 13303 | Expected: 921600
+fps: 25.0
+histogram sum: 14137 | Expected: 921600
+fps: 24.9
+histogram sum: 14442 | Expected: 921600
+fps: 24.8
+histogram sum: 15268 | Expected: 921600
+fps: 24.9
+histogram sum: 19044 | Expected: 921600
+fps: 24.8
+histogram sum: 19959 | Expected: 921600
+fps: 24.9
+histogram sum: 21414 | Expected: 921600
+fps: 24.9
+histogram sum: 22737 | Expected: 921600
+fps: 24.9
+histogram sum: 23579 | Expected: 921600
+fps: 25.1
+histogram sum: 23570 | Expected: 921600
+fps: 25.0
+histogram sum: 25687 | Expected: 921600
+fps: 25.1
+histogram sum: 25869 | Expected: 921600
+fps: 24.9
+histogram sum: 26497 | Expected: 921600
+fps: 25.0
+histogram sum: 25757 | Expected: 921600
+fps: 25.1
+histogram sum: 25932 | Expected: 921600
+fps: 24.7
+histogram sum: 26850 | Expected: 921600
+fps: 25.1
+histogram sum: 26870 | Expected: 921600
+fps: 25.1
+histogram sum: 29837 | Expected: 921600
+fps: 25.0
+histogram sum: 29703 | Expected: 921600
+fps: 25.0
+histogram sum: 30082 | Expected: 921600
+fps: 25.0
+histogram sum: 32024 | Expected: 921600
+fps: 25.0
+histogram sum: 31257 | Expected: 921600
+fps: 25.0
+histogram sum: 31894 | Expected: 921600
+fps: 24.9
+histogram sum: 32010 | Expected: 921600
+fps: 25.0
+histogram sum: 32474 | Expected: 921600
+fps: 24.8
+histogram sum: 32802 | Expected: 921600
+fps: 25.1
+histogram sum: 33032 | Expected: 921600
+fps: 25.1
+histogram sum: 32905 | Expected: 921600
+fps: 25.1
+histogram sum: 33278 | Expected: 921600
+fps: 25.1
+histogram sum: 33102 | Expected: 921600
+fps: 24.7
+histogram sum: 33682 | Expected: 921600
+fps: 25.1
+histogram sum: 32350 | Expected: 921600
+fps: 25.0
+histogram sum: 33022 | Expected: 921600
+fps: 25.1
+histogram sum: 33187 | Expected: 921600
+fps: 25.0
+histogram sum: 33109 | Expected: 921600
+fps: 24.5
+histogram sum: 33819 | Expected: 921600
+fps: 25.1
+histogram sum: 33152 | Expected: 921600
+fps: 25.1
+histogram sum: 33791 | Expected: 921600
+fps: 25.0
+histogram sum: 33144 | Expected: 921600
+fps: 25.1
+histogram sum: 33356 | Expected: 921600
+fps: 24.8
+histogram sum: 33589 | Expected: 921600
+fps: 25.0
+histogram sum: 33944 | Expected: 921600
+fps: 25.1
+histogram sum: 32946 | Expected: 921600
+fps: 25.0
+histogram sum: 33018 | Expected: 921600
+fps: 25.1
+histogram sum: 32993 | Expected: 921600
+fps: 24.7
+histogram sum: 32473 | Expected: 921600
+fps: 25.1
+histogram sum: 33097 | Expected: 921600
+fps: 25.1
+histogram sum: 32672 | Expected: 921600
+fps: 25.1
+histogram sum: 33509 | Expected: 921600
+fps: 25.1
+histogram sum: 33266 | Expected: 921600
+fps: 24.8
+histogram sum: 33339 | Expected: 921600
+fps: 24.9
+histogram sum: 33908 | Expected: 921600
+fps: 25.1
+histogram sum: 33939 | Expected: 921600
+fps: 25.0
+histogram sum: 34338 | Expected: 921600
+fps: 25.1
+histogram sum: 35063 | Expected: 921600
+fps: 24.7
+histogram sum: 34446 | Expected: 921600
+fps: 24.9
+histogram sum: 34456 | Expected: 921600
+fps: 25.1
+histogram sum: 34274 | Expected: 921600
+fps: 25.1
+histogram sum: 33997 | Expected: 921600
+fps: 25.1
+histogram sum: 34539 | Expected: 921600
+fps: 24.7
+histogram sum: 34304 | Expected: 921600
+fps: 25.1
+histogram sum: 34255 | Expected: 921600
+fps: 25.1
+histogram sum: 34704 | Expected: 921600
+fps: 25.1
+histogram sum: 34729 | Expected: 921600
+fps: 25.1
+histogram sum: 35310 | Expected: 921600
+fps: 24.6
+histogram sum: 34562 | Expected: 921600
+fps: 25.2
+histogram sum: 33761 | Expected: 921600
+fps: 25.1
+histogram sum: 34713 | Expected: 921600
+fps: 25.0
+histogram sum: 34427 | Expected: 921600
+fps: 25.1
+histogram sum: 34041 | Expected: 921600
+fps: 24.9
+histogram sum: 34264 | Expected: 921600
+fps: 25.1
+histogram sum: 34436 | Expected: 921600
+fps: 25.1
+histogram sum: 33841 | Expected: 921600
+fps: 25.0
+histogram sum: 33325 | Expected: 921600
+fps: 25.1
+histogram sum: 33355 | Expected: 921600
+fps: 24.7
+histogram sum: 34173 | Expected: 921600
+fps: 25.1
+histogram sum: 34120 | Expected: 921600
+fps: 25.1
+histogram sum: 34118 | Expected: 921600
+fps: 25.1
+histogram sum: 34050 | Expected: 921600
+fps: 25.1
+histogram sum: 33732 | Expected: 921600
+fps: 24.7
+histogram sum: 33547 | Expected: 921600
+fps: 25.1
+histogram sum: 34477 | Expected: 921600
+fps: 25.1
+histogram sum: 33956 | Expected: 921600
+fps: 25.1
+histogram sum: 34040 | Expected: 921600
+fps: 25.1
+histogram sum: 33053 | Expected: 921600
+fps: 25.0
+histogram sum: 33780 | Expected: 921600
+fps: 25.0
+histogram sum: 34489 | Expected: 921600
+fps: 25.0
+histogram sum: 34623 | Expected: 921600
+fps: 24.9
+histogram sum: 34201 | Expected: 921600
+fps: 25.1
+histogram sum: 34074 | Expected: 921600
+fps: 25.0
+histogram sum: 34466 | Expected: 921600
+fps: 25.0
+histogram sum: 34467 | Expected: 921600
+fps: 25.0
+histogram sum: 35015 | Expected: 921600
+fps: 25.0
+histogram sum: 34217 | Expected: 921600
+fps: 25.0
+histogram sum: 34671 | Expected: 921600
+fps: 25.1
+histogram sum: 34158 | Expected: 921600
+fps: 24.8
+histogram sum: 34347 | Expected: 921600
+fps: 25.1
+histogram sum: 34336 | Expected: 921600
+fps: 24.8
+histogram sum: 33987 | Expected: 921600
+fps: 25.1
+histogram sum: 34152 | Expected: 921600
+fps: 25.0
+histogram sum: 34357 | Expected: 921600
+fps: 25.0
+histogram sum: 33442 | Expected: 921600
+fps: 25.1
+histogram sum: 33728 | Expected: 921600
+fps: 24.9
+histogram sum: 33827 | Expected: 921600
+fps: 25.1
+histogram sum: 33085 | Expected: 921600
+fps: 25.1
+histogram sum: 33411 | Expected: 921600
+fps: 24.9
+histogram sum: 33996 | Expected: 921600
+fps: 25.1
+histogram sum: 34354 | Expected: 921600
+fps: 24.9
+histogram sum: 33523 | Expected: 921600
+fps: 25.5
+histogram sum: 32786 | Expected: 921600
+fps: 25.5
+histogram sum: 32297 | Expected: 921600
+fps: 25.1
+histogram sum: 32440 | Expected: 921600
+fps: 25.5
+histogram sum: 30073 | Expected: 921600
+fps: 25.3
+histogram sum: 28986 | Expected: 921600
+fps: 25.2
+histogram sum: 26523 | Expected: 921600
+fps: 25.3
+histogram sum: 22906 | Expected: 921600
+fps: 24.8
+histogram sum: 17503 | Expected: 921600
+fps: 25.3
+histogram sum: 15475 | Expected: 921600
+fps: 25.2
+histogram sum: 15090 | Expected: 921600
+fps: 25.2
+histogram sum: 12885 | Expected: 921600
+fps: 25.2
+histogram sum: 10762 | Expected: 921600
+fps: 25.1
+histogram sum: 10406 | Expected: 921600
+fps: 25.1
+histogram sum: 9936 | Expected: 921600
+fps: 25.0
+histogram sum: 9959 | Expected: 921600
+fps: 24.9
+histogram sum: 9292 | Expected: 921600
+fps: 25.0
+histogram sum: 10556 | Expected: 921600
+fps: 24.3
+histogram sum: 12966 | Expected: 921600
+fps: 25.1
+histogram sum: 15068 | Expected: 921600
+fps: 25.0
+histogram sum: 15869 | Expected: 921600
+fps: 25.0
+histogram sum: 16589 | Expected: 921600
+fps: 25.1
+histogram sum: 15168 | Expected: 921600
+fps: 24.5
+histogram sum: 14901 | Expected: 921600
+fps: 25.1
+histogram sum: 13810 | Expected: 921600
+fps: 25.1
+histogram sum: 13017 | Expected: 921600
+fps: 25.1
+histogram sum: 14022 | Expected: 921600
+fps: 25.1
+histogram sum: 15471 | Expected: 921600
+fps: 24.5
+histogram sum: 15090 | Expected: 921600
+fps: 25.0
+histogram sum: 14399 | Expected: 921600
+fps: 25.1
+histogram sum: 14218 | Expected: 921600
+fps: 25.1
+histogram sum: 13910 | Expected: 921600
+fps: 25.2
+histogram sum: 12194 | Expected: 921600
+fps: 24.4
+histogram sum: 11723 | Expected: 921600
+fps: 25.0
+histogram sum: 9613 | Expected: 921600
+fps: 25.2
+histogram sum: 8539 | Expected: 921600
+fps: 25.1
+histogram sum: 7650 | Expected: 921600
+fps: 25.1
+histogram sum: 7368 | Expected: 921600
+fps: 24.6
+histogram sum: 7370 | Expected: 921600
+fps: 25.0
+histogram sum: 7309 | Expected: 921600
+fps: 25.1
+histogram sum: 6772 | Expected: 921600
+fps: 25.1
+histogram sum: 7557 | Expected: 921600
+fps: 25.1
+histogram sum: 8129 | Expected: 921600
+fps: 25.1
+histogram sum: 9335 | Expected: 921600
+fps: 24.8
+histogram sum: 9580 | Expected: 921600
+fps: 25.2
+histogram sum: 10453 | Expected: 921600
+fps: 25.1
+histogram sum: 10610 | Expected: 921600
+fps: 25.1
+histogram sum: 10543 | Expected: 921600
+fps: 25.0
+histogram sum: 10759 | Expected: 921600
+fps: 24.9
+histogram sum: 10448 | Expected: 921600
+fps: 25.1
+histogram sum: 10693 | Expected: 921600
+fps: 24.9
+histogram sum: 10370 | Expected: 921600
+fps: 25.1
+histogram sum: 10446 | Expected: 921600
+fps: 25.1
+histogram sum: 10733 | Expected: 921600
+fps: 25.0
+histogram sum: 10635 | Expected: 921600
+fps: 25.1
+histogram sum: 10480 | Expected: 921600
+fps: 24.9
+histogram sum: 10418 | Expected: 921600
+fps: 25.1
+histogram sum: 10398 | Expected: 921600
+fps: 24.6
+histogram sum: 10567 | Expected: 921600
+fps: 25.1
+histogram sum: 10930 | Expected: 921600
+fps: 25.1
+histogram sum: 10365 | Expected: 921600
+fps: 24.9
+histogram sum: 10538 | Expected: 921600
+fps: 25.1
+histogram sum: 10194 | Expected: 921600
+fps: 25.1
+histogram sum: 10555 | Expected: 921600
+fps: 25.1
+histogram sum: 10560 | Expected: 921600
+fps: 25.0
+histogram sum: 10304 | Expected: 921600
+fps: 25.1
+histogram sum: 10393 | Expected: 921600
+fps: 25.0
+histogram sum: 10282 | Expected: 921600
+fps: 25.0
+histogram sum: 10388 | Expected: 921600
+fps: 25.0
+histogram sum: 10381 | Expected: 921600
+fps: 25.0
+histogram sum: 10337 | Expected: 921600
+fps: 25.0
+histogram sum: 10281 | Expected: 921600
+fps: 25.0
+histogram sum: 10723 | Expected: 921600
+fps: 25.0
+histogram sum: 10213 | Expected: 921600
+fps: 25.0
+histogram sum: 10661 | Expected: 921600
+fps: 24.9
+histogram sum: 10399 | Expected: 921600
+fps: 25.0
+histogram sum: 10513 | Expected: 921600
+fps: 25.0
+histogram sum: 10442 | Expected: 921600
+fps: 24.9
+histogram sum: 10487 | Expected: 921600
+fps: 25.0
+histogram sum: 10792 | Expected: 921600
+fps: 25.0
+histogram sum: 10525 | Expected: 921600
+fps: 24.9
+histogram sum: 10579 | Expected: 921600
+fps: 25.1
+histogram sum: 10604 | Expected: 921600
+fps: 24.9
+histogram sum: 10385 | Expected: 921600
+fps: 25.0
+histogram sum: 10710 | Expected: 921600
+fps: 25.0
+histogram sum: 10606 | Expected: 921600
+fps: 25.0
+histogram sum: 10422 | Expected: 921600
+fps: 24.9
+histogram sum: 10575 | Expected: 921600
+fps: 24.9
+[OpenGL] glDisplay -- the window has been closed
+Collecting data...
+Generating '/tmp/nsys-report-77de.qdstrm'
+[1/7] [0%                          ] report3.nsys-rep[1/7] [0%                          ] report3.nsys-rep[1/7] [=======36%                  ] report3.nsys-rep[1/7] [=========45%                ] report3.nsys-rep[1/7] [===========53%              ] report3.nsys-rep[1/7] [==============61%           ] report3.nsys-rep[1/7] [================68%         ] report3.nsys-rep[1/7] [=======================94%  ] report3.nsys-rep[1/7] [========================100%] report3.nsys-rep[1/7] [========================100%] report3.nsys-rep
+[2/7] [0%                          ] report3.sqlite[2/7] [1%                          ] report3.sqlite[2/7] [2%                          ] report3.sqlite[2/7] [3%                          ] report3.sqlite[2/7] [4%                          ] report3.sqlite[2/7] [5%                          ] report3.sqlite[2/7] [6%                          ] report3.sqlite[2/7] [7%                          ] report3.sqlite[2/7] [8%                          ] report3.sqlite[2/7] [9%                          ] report3.sqlite[2/7] [10%                         ] report3.sqlite[2/7] [11%                         ] report3.sqlite[2/7] [12%                         ] report3.sqlite[2/7] [13%                         ] report3.sqlite[2/7] [14%                         ] report3.sqlite[2/7] [=15%                        ] report3.sqlite[2/7] [=16%                        ] report3.sqlite[2/7] [=17%                        ] report3.sqlite[2/7] [==18%                       ] report3.sqlite[2/7] [==19%                       ] report3.sqlite[2/7] [==20%                       ] report3.sqlite[2/7] [==21%                       ] report3.sqlite[2/7] [===22%                      ] report3.sqlite[2/7] [===23%                      ] report3.sqlite[2/7] [===24%                      ] report3.sqlite[2/7] [====25%                     ] report3.sqlite[2/7] [====26%                     ] report3.sqlite[2/7] [====27%                     ] report3.sqlite[2/7] [====28%                     ] report3.sqlite[2/7] [=====29%                    ] report3.sqlite[2/7] [=====30%                    ] report3.sqlite[2/7] [=====31%                    ] report3.sqlite[2/7] [=====32%                    ] report3.sqlite[2/7] [======33%                   ] report3.sqlite[2/7] [======34%                   ] report3.sqlite[2/7] [======35%                   ] report3.sqlite[2/7] [=======36%                  ] report3.sqlite[2/7] [=======37%                  ] report3.sqlite[2/7] [=======38%                  ] report3.sqlite[2/7] [=======39%                  ] report3.sqlite[2/7] [========40%                 ] report3.sqlite[2/7] [========41%                 ] report3.sqlite[2/7] [========42%                 ] report3.sqlite[2/7] [=========43%                ] report3.sqlite[2/7] [=========44%                ] report3.sqlite[2/7] [=========45%                ] report3.sqlite[2/7] [=========46%                ] report3.sqlite[2/7] [==========47%               ] report3.sqlite[2/7] [==========48%               ] report3.sqlite[2/7] [==========49%               ] report3.sqlite[2/7] [===========50%              ] report3.sqlite[2/7] [===========51%              ] report3.sqlite[2/7] [===========52%              ] report3.sqlite[2/7] [===========53%              ] report3.sqlite[2/7] [============54%             ] report3.sqlite[2/7] [============55%             ] report3.sqlite[2/7] [============56%             ] report3.sqlite[2/7] [============57%             ] report3.sqlite[2/7] [=============58%            ] report3.sqlite[2/7] [=============59%            ] report3.sqlite[2/7] [=============60%            ] report3.sqlite[2/7] [==============61%           ] report3.sqlite[2/7] [==============62%           ] report3.sqlite[2/7] [==============63%           ] report3.sqlite[2/7] [==============64%           ] report3.sqlite[2/7] [===============65%          ] report3.sqlite[2/7] [===============66%          ] report3.sqlite[2/7] [===============67%          ] report3.sqlite[2/7] [================68%         ] report3.sqlite[2/7] [================69%         ] report3.sqlite[2/7] [================70%         ] report3.sqlite[2/7] [================71%         ] report3.sqlite[2/7] [=================72%        ] report3.sqlite[2/7] [=================73%        ] report3.sqlite[2/7] [=================74%        ] report3.sqlite[2/7] [==================75%       ] report3.sqlite[2/7] [==================76%       ] report3.sqlite[2/7] [==================77%       ] report3.sqlite[2/7] [==================78%       ] report3.sqlite[2/7] [===================79%      ] report3.sqlite[2/7] [===================80%      ] report3.sqlite[2/7] [===================81%      ] report3.sqlite[2/7] [===================82%      ] report3.sqlite[2/7] [====================83%     ] report3.sqlite[2/7] [====================84%     ] report3.sqlite[2/7] [====================85%     ] report3.sqlite[2/7] [=====================86%    ] report3.sqlite[2/7] [=====================87%    ] report3.sqlite[2/7] [=====================88%    ] report3.sqlite[2/7] [=====================89%    ] report3.sqlite[2/7] [======================90%   ] report3.sqlite[2/7] [======================91%   ] report3.sqlite[2/7] [======================92%   ] report3.sqlite[2/7] [=======================93%  ] report3.sqlite[2/7] [=======================94%  ] report3.sqlite[2/7] [=======================95%  ] report3.sqlite[2/7] [=======================96%  ] report3.sqlite[2/7] [========================97% ] report3.sqlite[2/7] [========================98% ] report3.sqlite[2/7] [========================99% ] report3.sqlite[2/7] [========================100%] report3.sqlite[2/7] [========================100%] report3.sqlite
+SKIPPED: /home/hpc29/Jetson-Orin-Nano-11/lab4/report3.sqlite does not contain NV Tools Extension (NVTX) data.
+[3/7] Executing 'nvtx_sum' stats report
+[4/7] Executing 'cuda_api_sum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)      Med (ns)     Min (ns)    Max (ns)   StdDev (ns)              Name            
+ --------  ---------------  ---------  ------------  ------------  ----------  ----------  -----------  ----------------------------
+     68,0      760 626 464        494   1 539 729,0   1 186 960,0   1 051 168   6 951 072    890 885,0  cudaMemcpy                  
+      7,0       85 693 216        988      86 734,0      76 448,0      51 456   2 257 024    105 382,0  cudaGraphicsMapResources    
+      6,0       77 675 712      1 482      52 412,0      23 792,0      11 232     905 632     51 354,0  cudaLaunchKernel            
+      5,0       63 192 544          1  63 192 544,0  63 192 544,0  63 192 544  63 192 544          0,0  cudaMalloc                  
+      5,0       55 877 088        988      56 555,0      48 448,0      41 216   1 154 208     59 870,0  cudaGraphicsUnmapResources  
+      4,0       52 105 760        988      52 738,0      49 200,0      31 360     170 336     18 350,0  cudaMemcpyAsync             
+      1,0       15 985 344        494      32 359,0      28 544,0      23 264     245 600     15 554,0  cudaMemset                  
+      0,0        3 077 504         12     256 458,0     293 744,0       7 392     612 320    198 587,0  cudaHostAlloc               
+      0,0        1 927 168          2     963 584,0     963 584,0     856 864   1 070 304    150 924,0  cudaGraphicsGLRegisterBuffer
+      0,0        1 357 536          1   1 357 536,0   1 357 536,0   1 357 536   1 357 536          0,0  cudaDeviceSynchronize       
+      0,0          553 632          2     276 816,0     276 816,0     183 904     369 728    131 397,0  cudaFree                    
+      0,0          424 864          1     424 864,0     424 864,0     424 864     424 864          0,0  cudaMallocManaged           
+      0,0          158 912        413         384,0         288,0         192       3 392        265,0  cuGetProcAddress_v2         
+      0,0            7 008          1       7 008,0       7 008,0       7 008       7 008          0,0  cuInit                      
+      0,0            3 936          2       1 968,0       1 968,0         704       3 232      1 787,0  cuModuleGetLoadingMode      
+
+[5/7] Executing 'cuda_gpu_kern_sum' stats report
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                     Name                                   
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  --------------------------------------------------------------------------
+     53,0      251 418 976        494  508 945,0  508 896,0   502 624   514 720      1 727,0  rgb2grayKernel(uchar4 *, uchar4 *, int, int)                              
+     25,0      118 366 464        494  239 608,0  240 720,0   214 848   253 632      7 169,0  void I420ToRGB<uchar4, (bool)0>(unsigned char *, int, T1 *, int, int, int)
+     21,0      101 402 624        494  205 268,0  202 288,0   110 176   252 128     16 816,0  calcHistogramKernel(uchar4 *, unsigned int *, int, int)                   
+
+[6/7] Executing 'cuda_gpu_mem_time_sum' stats report
+
+ Time (%)  Total Time (ns)  Count  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Operation          
+ --------  ---------------  -----  ---------  ---------  --------  --------  -----------  ----------------------------
+     99,0      155 005 696    988  156 888,0  153 440,0   146 176   210 080      8 794,0  [CUDA memcpy Host-to-Device]
+      0,0        1 116 992    494    2 261,0    2 144,0     1 472     3 296        340,0  [CUDA memcpy Device-to-Host]
+      0,0          364 768    494      738,0      704,0       544     1 792        115,0  [CUDA memset]               
+
+[7/7] Executing 'cuda_gpu_mem_size_sum' stats report
+
+ Total (MB)  Count  Avg (MB)  Med (MB)  Min (MB)  Max (MB)  StdDev (MB)           Operation          
+ ----------  -----  --------  --------  --------  --------  -----------  ----------------------------
+ 3642,163      988  3,686     3,686     3,686     3,686     0,000        [CUDA memcpy Host-to-Device]
+ 0,506         494  0,001     0,001     0,001     0,001     0,000        [CUDA memcpy Device-to-Host]
+ 0,506         494  0,001     0,001     0,001     0,001     0,000        [CUDA memset]               
+
+Generated:
+    /home/hpc29/Jetson-Orin-Nano-11/lab4/report3.nsys-rep
+    /home/hpc29/Jetson-Orin-Nano-11/lab4/report3.sqlite

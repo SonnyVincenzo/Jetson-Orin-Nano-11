@@ -23,7 +23,7 @@ __global__ void rgb2grayKernel(uchar4* inputImage, uchar4* outputImage, int widt
     int numPixels = width * height;
 
     //check that thread is inside image
-    if(index < width * height){
+    if(index < numPixels){
 
         //calculate grayscale intensity 
         unsigned char g = rgb2gray(inputImage[index]);

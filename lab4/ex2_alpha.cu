@@ -23,7 +23,7 @@ __global__ void rgb2grayKernel(uchar4* inputImage, uchar4* outputImage, int widt
     int numPixels = width * height;
 
     //check that thread is inside image
-    if(index < width * height){
+    if(index < numPixels){
 
         //calculate grayscale intensity 
         unsigned char g = rgb2gray(inputImage[index]);
@@ -59,9 +59,11 @@ __global__ void plotHistogramKernel(uchar4* image, hist_t* histogram, int width,
         int index = blockIdx.x * blockDim.x + threadIdx.x;
         
         //define colors for histogram
-        uchar4 white_pixel = make_uchar4(255, 255, 255, 255, 128);
-        uchar4 black_pixel = make_uchar4(0, 0, 0, 255, 128);
-        
+        uchar4 white_pixel = make_uchar4(255, 255, 255, 128);
+        uchar4 black_pixel = make_uchar4(0, 0, 0, 128);
+        //select color depending on histogram frequency
+        uchar4 graph_pixel;
+
         //one thread handles one histogram bin
         if (index < 256)
         {   
@@ -74,13 +76,28 @@ __global__ void plotHistogramKernel(uchar4* image, hist_t* histogram, int width,
                 int row = height - i - 1;
                 if (i <= freq)
                 {
-                    image[row * width + 2*index] = white_pixel;
-                    image[row * width + 2*index+1] = white_pixel;
+                    graph_pixel = white_pixel;
                 }
                 else
                 {
-                    image[row * width + 2*index] = black_pixel;
-                    image[row * width + 2*index+1] = black_pixel;
+                    graph_pixel = black_pixel;
+                }
+
+                //each histogram bar is two pixels wide
+                for(int j = 0; j < 2; j++){
+                    
+                    //calculate pixel index
+                    int pixelIndex = row * width + (2*index + j);
+
+                    //read original pixel
+                    uchar4 original_pixel = image[pixelIndex];
+
+                    //blend graph pixel with original pixel
+                    image[pixelIndex] = make_uchar4(
+                                        (original_pixel.x + graph_pixel.x) / 2,
+                                        (original_pixel.x + graph_pixel.y) / 2,
+                                        (original_pixel.x + graph_pixel.z) / 2,
+                                        255);
                 }
             }
         }

@@ -145,6 +145,24 @@ int main( int argc, char** argv )
         //print results
         printf("histogram sum: %u | Expected: %d\n", sum, width * height);
 
+        //calculate number of dark and light pixels
+        hist_t dark  = 0;
+        hist_t light = 0;
+
+        for(int i = 0; i < 64; i++){
+            
+            dark += histogram[i]; 
+        }
+
+        for(int i = 192; i < 256; i++){
+            
+            light += histogram[i]; 
+        }
+
+        //print number of dark and light pixels
+        printf("dark: %u | light: %u\n", dark, light);
+
+
         if ( output != NULL )
         {
             //display captured image

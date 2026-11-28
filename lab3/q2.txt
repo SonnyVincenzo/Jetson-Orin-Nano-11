@@ -2,23 +2,65 @@
 QUIZ 2:
 
 Q2.1 What is A in this context?
+A is the alpha channel. It defines the transparency in an RGB image. 
 
 Q2.2 For our application right now, is it of any use?
+No, because we only need red, green and blue values for the grayscale conversion.
+Alpha channel is used more for image editing (photoshop) than recording images with a camera. 
 
 Q2.3 What is your best performance?
+The best performance is 1D. I got 513 280 ns.
 
 Q2.4 Which is fastest, and why? Think of which pixels one warp handles (Lecture 5).
 
+1d      : 513 280 ns
+2d 32x8 : 515 840 ns
+2d 16x16: 517 472 ns
+2d 8x8  : 518 560 ns 
+
+The 1d is the fastest because the calculation for 1d is simpler.
+In the 1d version, the threads next to each other work on pixels next to each
+other. This makes it easier for the GPU to read the pixels
+
+*lecture 5, pg 6 warp
 
 Q2.5 In the cuda_gpu_kern_sum table your kernel and the library's I420ToRGB are
 listed together. Yours computes a weighted sum of three bytes per pixel; the library's
 converts each pixel from YUV, reading three planes. Which one takes longer? Should it?
+1d grayscale: 513 280 ns
+1d rbg      : 249 024 ns
+
+513280/249024 = 2.06 times faster
+RGB is 2.06 times faster than grayscale. The reason is because the grayscale formula
+uses double calculations which is slower on the gpu.
 
 Q2.6 What is the difference between an FMA and a MUL instruction? How does the gray
 scale formula become one multiplication and two multiply-adds?
-
+MUL instruction performs multiplication (a * b)
+FMA performs multiplication and addition together (a * b + 1)
+The grayscale formula is: 0.299R + 0.576G + 0.114B
+It first uses MUL, and then FMA twice for the additional 2 additions.
 
 Q2.7 Compare the two outputs and the two kernel times. What did you change in the code,
 and why does the GPU care so much when the instruction count is the same?
 
+I went from:
+float gray = 0.299*pixel.x + 0.587*pixel.y + 0.114*pixel.z;
+
+to (I added f to each double to make them floats): 
+float gray = 0.299f*pixel.x + 0.587f*pixel.y + 0.114f*pixel.z;
+
+fp64 : 513 472 ns
+fp32 : 127 104 ns
+
+fp32 was 4.08 times faster than fp64. The reason why is because gpu performs 
+float calculations faster than double calculations.
+
 Q2.8 How many times faster is your best kernel than the CPU loop? Is that what you expected from Lab 2?
+
+CPU time: around 37 ms
+fastest gpu kernel time is in fp32: 127 104 ns = 0.13 ms
+
+37/0.13 = 284.6 times faster 
+The gpu is around 285 times faster than the cpu because the gpu can work on several pixels
+at a time while the cpu can only work on one pixel at a time, one after another. 

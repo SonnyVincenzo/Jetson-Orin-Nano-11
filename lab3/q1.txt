@@ -10,22 +10,35 @@ The purpose of the videOutput object is to display the images in a window
 and provide info such as frame rate and resolution.
 
 Q1.3 What frame rate and image size are reported when running the application?
-framerate: 19.2 fps resolution: 1280x720
+framerate: around 24 fps resolution: 1280x720
 
 Q1.4 Where is the captured image stored?
+The captured image is stored in a memory buffer provided by videoSource and accessed
+with the image pointer
 
 Q1.5 In what format is each pixel stored?
+Each pixel is stored as uchar3 which has the red, green and blue values
 
 Q1.6 How much memory is needed per pixel?
+Memory needed per pixel is 3 bytes because uchar3 has 3 unsigned characters (3 in uchar3)
 
 Q1.7 How much memory is needed for the entire image?
+Resolution is 1280x720, and every pixel is 3 bytes. 
+1280 * 720 * 3 = 2764800 bytes = 2.76 MB
 
 Q1.8 What is the name of the CUDA kernel, and what do you think is the purpose of it?
+The name of the cuda kernel is I420ToRGB<>. Its purpose is to convert the camera image
+to RGB so it can be displayed. 
 
 Q1.9 In average, how much time does it consume?
+441 312 ns = 0.44 ms
 
 Q1.10 In average, how much time does it consume now?
+253 088 ns = 0.25 ms
 
 Q1.11 Try to explain any differences from before?
+0.44/0.25 = 1.76 faster. uchar4 is 1.76 times faster than uchar3. 
 
 Q1.12 Does the image consume more or less memory after the type-change?
+It consumes more memory with uchar4 because now each uchar is now
+4 bytes instead of 3. 

@@ -36,6 +36,7 @@ int main( int argc, char** argv )
         //start measuring cpu execution time
         auto start = std::chrono::steady_clock::now();
 
+        //go through every pixel, one at a time
         for(int i = 0; i < width * height; i++){
 
             //read pixel

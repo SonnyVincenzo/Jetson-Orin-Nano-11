@@ -4,4 +4,15 @@ QUIZ 3:
 
 Q3.1 Which allocation did you choose for the output buffer, and why?
 
-Q3.2 Compare the frame rate in the status bar with Exercise 2. Does the second buffer and window cost anything?
+I used cudaMallocManaged to allocate memory for the grayscale image (managed memory).
+With this allocation, both the cpu and gpu can access the same memory without having
+to copy the image between them myself.
+
+lecture 5, pg 24
+
+Q3.2 Compare the frame rate in the status bar with Exercise 2. 
+Does the second buffer and window cost anything?
+
+Both exercise 2 and 3 had around the same framerate (24 fps), although 
+exercise 3 uses two windows and a separate buffer which uses more memory and
+processing power. 

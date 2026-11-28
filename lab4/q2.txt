@@ -1,0 +1,6 @@
+
+QUIZ 2:
+
+Q2.1 Is it? Set the alpha component (w) of the graph's pixels to 128 instead of 255 and
+look. What happens, and why does the blending have to be done in your kernel?
+

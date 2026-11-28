@@ -1,0 +1,9 @@
+
+QUIZ 3:
+
+Q3.1 How fast is your new kernel according to nsys nvprof, and how many times faster
+than Exercise 1? Is the sum of the bins still right?
+
+Q3.2 Faster or slower, and why? Think of how many private histograms a frame now has,
+and how many blocks an SM can hold at once.
+

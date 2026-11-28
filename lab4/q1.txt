@@ -1,0 +1,30 @@
+
+QUIZ 1:
+
+Q1.1 What datatype is necessary for the histogram vector? Define it once as typedef ...
+hist_t; and declare the histogram as hist_t histogram[256];.
+
+Q1.2 How many pixels does the image contain?
+
+Q1.3 What is the maximum and minimum number of occurrences an intensity value can have
+in an image?
+(In other words, what is the maximum and minimum values we can find in a histogram)
+
+Q1.4 Sometimes it can be valuable to calculate the histogram for each component (R, G and B)
+in the image. How can that be achieved?
+
+Q1.5 What can go wrong when 921 600 threads add one to 256 counters at the same time,
+and how is it prevented? (Lecture 7)
+
+Q1.6 What should the sum of the bins be? What do you get, and is it the same in every
+frame? Cover the camera with your hand and look again.
+
+Q1.7 Why does it matter where the histogram lives, when the image can stay where it is?
+(Lecture 7: where the counter lives)
+
+Q1.8 Without plotting the histogram, what sanity checks can you do? The sum is one. What
+happens to the bins when you cover the camera, or point it at the ceiling light?
+
+Q1.9 What is the execution time of your histogram kernel with atomicAdd (nsys
+nvprof, clocks locked)? Find it by its name in the cuda_gpu_kern_sum table, below the
+library's kernels.

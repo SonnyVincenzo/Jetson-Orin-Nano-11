@@ -1,30 +1,71 @@
 
 QUIZ 1:
 
-Q1.1 What datatype is necessary for the histogram vector? Define it once as typedef ...
+*Q1.1 What datatype is necessary for the histogram vector? Define it once as typedef ...
 hist_t; and declare the histogram as hist_t histogram[256];.
 
-Q1.2 How many pixels does the image contain?
+The necessary datatype is unsigned int, because each histogram bin has an 
+int that represents the number of pixels and its intensity. 
+I used unsigned int instead of int because the histogram bins 
+aren't negative and unsigned can also use a higher positive value. 
 
-Q1.3 What is the maximum and minimum number of occurrences an intensity value can have
+*Q1.2 How many pixels does the image contain?
+
+The display has a 1280x720 resolution. 1280*720 = 921600 pixels
+
+*Q1.3 What is the maximum and minimum number of occurrences an intensity value can have
 in an image?
 (In other words, what is the maximum and minimum values we can find in a histogram)
 
-Q1.4 Sometimes it can be valuable to calculate the histogram for each component (R, G and B)
+The minimum is 0 and the maximum is 921600 (number of pixels). The pixels have an intensity between 0 and 255,
+but it also counts how many times the intensity happened and that's why the number is much higher. 
+
+*Q1.4 Sometimes it can be valuable to calculate the histogram for each component (R, G and B)
 in the image. How can that be achieved?
 
-Q1.5 What can go wrong when 921 600 threads add one to 256 counters at the same time,
+Instead of only using hist_t histogram[256], one can use, 
+hist_t histogramR[256]
+hist_t histogramG[256]
+hist_t histogramB[256] , one histogram for each color.
+
+
+*Q1.5 What can go wrong when 921 600 threads add one to 256 counters at the same time,
 and how is it prevented? (Lecture 7)
 
-Q1.6 What should the sum of the bins be? What do you get, and is it the same in every
+A race condition can happen. That means that two threads can read the same value, neither of them writes the result yet,
+and then because of that an increment can be lost. 
+when histogram[g]++ is written this is exactly what happens because the results have lower sums than expected.
+The solution is to replace that line with AtomicAdd. An atomic operation ensures that no other threads
+can perform another read-modify-write operation on the same location until the current atomic operation is complete.
+
+Lecture 7, pg 21.
+
+*Q1.6 What should the sum of the bins be? What do you get, and is it the same in every
 frame? Cover the camera with your hand and look again.
 
-Q1.7 Why does it matter where the histogram lives, when the image can stay where it is?
+The sum of every histogram bin should be the total number of pixels, 921600. The actual number is much lower than that
+The maximum sum I got, when I pointed at a lamp is 35310 pixels. 
+When I cover the camera, the sums become even lower. This is because when the camera display is 
+completely black, more threads than usual try to calculate the same bins. I got a minimum of 857 pixels then. 
+
+*Q1.7 Why does it matter where the histogram lives, when the image can stay where it is?
 (Lecture 7: where the counter lives)
 
-Q1.8 Without plotting the histogram, what sanity checks can you do? The sum is one. What
+Each pixel is read by the histogram kernel. The counters are read and calculated by several threads.
+Mapped memory         : The atomic operations accessess DRAM which gives poor performance.
+L2 Cache (CudaMalloc) : Is faster than mapped memory because of GPU caching. 
+Shared memory         : The fastest because the memory is shared inside the streaming multiprocessors and is closest to the threads.  
+
+*Q1.8 Without plotting the histogram, what sanity checks can you do? The sum is one. What
 happens to the bins when you cover the camera, or point it at the ceiling light?
 
-Q1.9 What is the execution time of your histogram kernel with atomicAdd (nsys
+I can check the amount of light and dark pixels in the image. Every pixel with an intensity lower than 64 and higher than 0 is dark.
+Every pixel with an intensity higher than 192 and lower than 256 is light. Then print out how many of each there are.
+When I cover the camera, the dark pixels are abundant while there are little to none light pixels.
+Vice versa when I point the camera to the ceiling light.
+
+*Q1.9 What is the execution time of your histogram kernel with atomicAdd (nsys
 nvprof, clocks locked)? Find it by its name in the cuda_gpu_kern_sum table, below the
 library's kernels.
+
+Average time: 641 506 ns = 0.64 ms

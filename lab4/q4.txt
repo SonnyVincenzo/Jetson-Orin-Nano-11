@@ -1,7 +1,0 @@
-
-QUIZ 4:
-
-Q4.1 Which is fastest, and why? What does each block do less of, and what happens below
-48 blocks?
-
-Q4.2 How many times faster than Exercise 1 is your best kernel now?

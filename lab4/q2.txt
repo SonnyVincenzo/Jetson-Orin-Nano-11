@@ -1,6 +1,15 @@
 
 QUIZ 2:
 
-Q2.1 Is it? Set the alpha component (w) of the graph's pixels to 128 instead of 255 and
+*Q2.1 Is it? Set the alpha component (w) of the graph's pixels to 128 instead of 255 and
 look. What happens, and why does the blending have to be done in your kernel?
+
+Nothing happened when I set the alpha channel pixels to 128. It didn't become transparent.
+The reason why is because the kernel overwrites the original pixel. If we want it to be transparent,
+we need to blend it.
+
+I take the original pixel value from the image, add the pixel value from the graph and then divide the whole thing by 2.
+
+new_pixel = (original_pixel.x + graph_pixel.x) / 2
+
 

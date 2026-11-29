@@ -4,10 +4,10 @@ QUIZ 1:
 *Q1.1 What datatype is necessary for the histogram vector? Define it once as typedef ...
 hist_t; and declare the histogram as hist_t histogram[256];.
 
-The necessary datatype is unsigned int, because each histogram bin has an 
-int that represents the number of pixels and its intensity. 
+The necessary datatype is unsigned int, because each histogram bin 
+stores the number of pixels with a specific intensity. 
 I used unsigned int instead of int because the histogram bins 
-aren't negative and unsigned can also use a higher positive value. 
+can't be negative and unsigned can also be a higher positive value. 
 
 *Q1.2 How many pixels does the image contain?
 
@@ -53,14 +53,14 @@ completely black, more threads than usual try to calculate the same bins. I got 
 
 Each pixel is read by the histogram kernel. The counters are read and calculated by several threads.
 Mapped memory         : The atomic operations accessess DRAM which gives poor performance.
-L2 Cache (CudaMalloc) : Is faster than mapped memory because of GPU caching. 
+L2 Cache (cudaMalloc) : Is faster than mapped memory because of GPU caching. 
 Shared memory         : The fastest because the memory is shared inside the streaming multiprocessors and is closest to the threads.  
 
 *Q1.8 Without plotting the histogram, what sanity checks can you do? The sum is one. What
 happens to the bins when you cover the camera, or point it at the ceiling light?
 
-I can check the amount of light and dark pixels in the image. Every pixel with an intensity lower than 64 and higher than 0 is dark.
-Every pixel with an intensity higher than 192 and lower than 256 is light. Then print out how many of each there are.
+I can check the amount of light and dark pixels in the image. Every pixel with an intensity between 63 and 0 is dark.
+Every pixel with an intensity between 192 and 255 is light. Then print out how many of each there are.
 When I cover the camera, the dark pixels are abundant while there are little to none light pixels.
 Vice versa when I point the camera to the ceiling light.
 

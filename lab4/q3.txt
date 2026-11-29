@@ -4,11 +4,23 @@ QUIZ 3:
 *Q3.1 How fast is your new kernel according to nsys nvprof, and how many times faster
 than Exercise 1? Is the sum of the bins still right?
 
-My new kernel uses shared memory for each thread block and calculates from there instead of 
-all the threads updating the same global histogram. I got 
+My new kernel uses shared memory for each thread block and calculates with local histograms in each instead of 
+all the threads updating in the same global histogram in cudamalloc.
+
+I got 124 729 ns (0.125 ms) for the shared memory kernel compared to 641 506 ns (0.642 ms) 
+in exercise 1. 0.642/0.125 = 5.14 times faster using shared memory.
+
+The sums of the bins are still right (histogram sum: 921600 | Expected: 921600).
 
 *Q3.2 Faster or slower, and why? Think of how many private histograms a frame now has,
 and how many blocks an SM can hold at once.
 
+It is slightly slower, 195 937 ns (0.2 ms) compared to 124 729 ns (0.125 ms).
+The reason why is because, before we had 256 threads per block from a total of 1536 threads.
+1536/6 = 256. It fits beautifully and every thread is used. In a single block of 1024 threads,
+there are 512 threads that aren't being used. Because of this, even though there are fewer private
+histograms to combine (900 in the 1024 version compared to 3600 in the 256 version), the performance is worse.
 
+921600/1024 = 900
+921600/256  = 3600
 

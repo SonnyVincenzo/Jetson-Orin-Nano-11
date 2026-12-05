@@ -5,8 +5,7 @@ QUIZ 2:
 look. What happens, and why does the blending have to be done in your kernel?
 
 Nothing happened when I set the alpha channel pixels to 128. It didn't become transparent.
-The reason why is because the kernel overwrites the original pixel. If we want it to be transparent,
-we need to blend it.
+The reason why is because the kernel overwrites the original pixel.
 
 I take the original pixel value from the image, add the pixel value from the graph and then divide the whole thing by 2.
 

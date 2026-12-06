@@ -1,0 +1,75 @@
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 7862 (/home/hpc29/Jetson-Orin-Nano-11/lab5/ex1)
+==PROF== Profiling "reduceSum(int *, int *, int)" - 0: 0%....50%....100% - 8 passes
+Total Sum (GPU) = 830584179
+Total Sum (CPU) = 830584179
+==PROF== Disconnected from process 7862
+[7862] ex1@127.0.0.1
+  reduceSum(int *, int *, int) (16384, 1, 1)x(512, 1, 1), Context 1, Stream 7, Device 0, CC 8.7
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    SM Frequency                    Mhz       906,84
+    Elapsed Cycles                cycle    3 796 175
+    Memory Throughput                 %        46,72
+    Duration                         ms         4,19
+    L1/TEX Cache Throughput           %        46,74
+    L2 Cache Throughput               %        17,01
+    SM Active Cycles              cycle 3 714 350,88
+    Compute (SM) Throughput           %        65,10
+    ----------------------- ----------- ------------
+
+    OPT   Compute is more heavily utilized than Memory: Look at the Compute Workload Analysis section to see what the   
+          compute pipelines are spending their time doing. Also, consider whether any computation is redundant and      
+          could be reduced or moved to look-up tables.                                                                  
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   512
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                 16 384
+    Registers Per Thread             register/thread              16
+    Shared Memory Configuration Size           Kbyte           16,38
+    Driver Shared Memory Per Block       Kbyte/block            1,02
+    Dynamic Shared Memory Per Block      Kbyte/block            4,10
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM               8
+    Threads                                   thread       8 388 608
+    Uses Green Context                                             0
+    Waves Per SM                                              682,67
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            8
+    Block Limit Shared Mem                block            3
+    Block Limit Warps                     block            3
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        95,56
+    Achieved Active Warps Per SM           warp        45,87
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average L1 Active Cycles         cycle 3 714 350,88
+    Total L1 Elapsed Cycles          cycle   29 729 344
+    Average L2 Active Cycles         cycle 3 419 850,50
+    Total L2 Elapsed Cycles          cycle   15 183 604
+    Average SM Active Cycles         cycle 3 714 350,88
+    Total SM Elapsed Cycles          cycle   29 729 344
+    Average SMSP Active Cycles       cycle 3 714 531,81
+    Total SMSP Elapsed Cycles        cycle  118 917 376
+    -------------------------- ----------- ------------
+
+    WRN   The optional metric dram__cycles_active.avg could not be found. Collecting it as an additional metric could   
+          enable the rule to provide more guidance.                                                                     
+

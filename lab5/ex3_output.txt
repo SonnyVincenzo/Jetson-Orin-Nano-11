@@ -1,0 +1,2 @@
+Total Sum (GPU) = 830584179
+Total Sum (CPU) = 830584179

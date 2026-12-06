@@ -1,0 +1,74 @@
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 9349 (/home/hpc29/Jetson-Orin-Nano-11/lab5/ex3)
+==PROF== Profiling "reduceSum(int *, int *, int)" - 0: 0%....50%....100% - 8 passes
+Total Sum (GPU) = 830584179
+Total Sum (CPU) = 830584179
+==PROF== Disconnected from process 9349
+[9349] ex3@127.0.0.1
+  reduceSum(int *, int *, int) (16384, 1, 1)x(512, 1, 1), Context 1, Stream 7, Device 0, CC 8.7
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    SM Frequency                    Mhz       906,59
+    Elapsed Cycles                cycle    1 929 346
+    Memory Throughput                 %        62,68
+    Duration                         ms         2,13
+    L1/TEX Cache Throughput           %        62,76
+    L2 Cache Throughput               %        33,41
+    SM Active Cycles              cycle    1 739 864
+    Compute (SM) Throughput           %        58,54
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   512
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                 16 384
+    Registers Per Thread             register/thread              16
+    Shared Memory Configuration Size           Kbyte           16,38
+    Driver Shared Memory Per Block       Kbyte/block            1,02
+    Dynamic Shared Memory Per Block      Kbyte/block            2,05
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM               8
+    Threads                                   thread       8 388 608
+    Uses Green Context                                             0
+    Waves Per SM                                              682,67
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            8
+    Block Limit Shared Mem                block            5
+    Block Limit Warps                     block            3
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        91,51
+    Achieved Active Warps Per SM           warp        43,92
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average L1 Active Cycles         cycle    1 739 864
+    Total L1 Elapsed Cycles          cycle   13 937 040
+    Average L2 Active Cycles         cycle    1 734 685
+    Total L2 Elapsed Cycles          cycle    7 717 920
+    Average SM Active Cycles         cycle    1 739 864
+    Total SM Elapsed Cycles          cycle   13 937 040
+    Average SMSP Active Cycles       cycle 1 741 494,31
+    Total SMSP Elapsed Cycles        cycle   55 748 160
+    -------------------------- ----------- ------------
+
+    WRN   The optional metric dram__cycles_active.avg could not be found. Collecting it as an additional metric could   
+          enable the rule to provide more guidance.                                                                     
+

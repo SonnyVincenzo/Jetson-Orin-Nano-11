@@ -309,7 +309,11 @@ int main( int argc, char** argv )
                 maxValue = h_max[i];
         }
 
+        //calculate mean grayscale intensity
         float mean = (float)sum / numPixels;
+
+        //print reduction results
+        printf("min: %d | max: %d | mean: %.2f\n", minValue, maxValue, mean);
 
         if ( output != NULL )
         {

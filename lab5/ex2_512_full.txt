@@ -1,0 +1,188 @@
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 9038 (/home/hpc29/Jetson-Orin-Nano-11/lab5/ex2)
+==PROF== Profiling "reduceSum(int *, int *, int)" - 0: 0%....50%....100% - 31 passes
+Total Sum (GPU) = 830584179
+Total Sum (CPU) = 830584179
+==PROF== Disconnected from process 9038
+[9038] ex2@127.0.0.1
+  reduceSum(int *, int *, int) (16384, 1, 1)x(512, 1, 1), Context 1, Stream 7, Device 0, CC 8.7
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    SM Frequency                    Mhz       906,98
+    Elapsed Cycles                cycle    2 038 321
+    Memory Throughput                 %        66,10
+    Duration                         ms         2,25
+    L1/TEX Cache Throughput           %        66,24
+    L2 Cache Throughput               %        31,72
+    SM Active Cycles              cycle 1 866 037,38
+    Compute (SM) Throughput           %        61,55
+    ----------------------- ----------- ------------
+
+    INF   Compute and Memory are well-balanced: To reduce runtime, both computation and memory traffic must be reduced. 
+          Check both the Compute Workload Analysis and Memory Workload Analysis sections.                               
+
+    Section: GPU Speed Of Light Roofline Chart
+    INF   The ratio of peak float (fp32) to double (fp64) performance on this device is 64:1. The kernel achieved 0% of 
+          this device's fp32 peak performance and 0% of its fp64 peak performance. See the Kernel Profiling Guide       
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#roofline) for more details on roofline      
+          analysis.                                                                                                     
+
+    Section: PM Sampling
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Maximum Buffer Size             Mbyte         8,39
+    Dropped Samples                sample            0
+    Maximum Sampling Interval          us            1
+    # Pass Groups                                    2
+    ------------------------- ----------- ------------
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         2,18
+    Executed Ipc Elapsed  inst/cycle         2,18
+    Issue Slots Busy               %        54,58
+    Issued Ipc Active     inst/cycle         2,18
+    SM Busy                        %        54,58
+    -------------------- ----------- ------------
+
+    INF   ALU is the highest-utilized pipeline (39.5%) based on active cycles, taking into account the rates of its     
+          different instructions. It executes integer and logic operations. It is well-utilized, but should not be a    
+          bottleneck.                                                                                                   
+
+    Section: Memory Workload Analysis
+    --------------------------- ----------- ------------
+    Metric Name                 Metric Unit Metric Value
+    --------------------------- ----------- ------------
+    Mem Busy                              %        66,10
+    Max Bandwidth                         %        61,55
+    L1/TEX Hit Rate                       %         0,58
+    L2 Compression Success Rate           %            0
+    L2 Compression Ratio                               0
+    L2 Hit Rate                           %         0,78
+    Mem Pipes Busy                        %        61,55
+    --------------------------- ----------- ------------
+
+    Section: Memory Workload Analysis Chart
+    WRN   The optional metric dram__bytes_read.sum.pct_of_peak_sustained_elapsed could not be found. Collecting it as   
+          an additional metric could enable the rule to provide more guidance.                                          
+
+    Section: Memory Workload Analysis Tables
+    OPT   Est. Speedup: 57.84%                                                                                          
+          The memory access pattern for global stores to L1TEX might not be optimal. On average, only 4.0 of the 32     
+          bytes transmitted per sector are utilized by each thread. This could possibly be caused by a stride between   
+          threads. Check the Source Counters section for uncoalesced global stores.                                     
+
+    Section: Scheduler Statistics
+    ---------------------------- ----------- ------------
+    Metric Name                  Metric Unit Metric Value
+    ---------------------------- ----------- ------------
+    One or More Eligible                   %        54,61
+    Issued Warp Per Scheduler                        0,55
+    No Eligible                            %        45,39
+    Active Warps Per Scheduler          warp        10,96
+    Eligible Warps Per Scheduler        warp         1,25
+    ---------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 33.9%                                                                                     
+          Every scheduler is capable of issuing one instruction per cycle, but for this kernel each scheduler only      
+          issues an instruction every 1.8 cycles. This might leave hardware resources underutilized and may lead to     
+          less optimal performance. Out of the maximum of 12 warps per scheduler, this kernel allocates an average of   
+          10.96 active warps per scheduler, but only an average of 1.25 warps were eligible per cycle. Eligible warps   
+          are the subset of active warps that are ready to issue their next instruction. Every cycle with no eligible   
+          warp results in no instruction being issued and the issue slot remains unused. To increase the number of      
+          eligible warps, avoid possible load imbalances due to highly different execution durations per warp.          
+          Reducing stalls indicated on the Warp State Statistics and Source Counters sections can help, too.            
+
+    Section: Warp State Statistics
+    ---------------------------------------- ----------- ------------
+    Metric Name                              Metric Unit Metric Value
+    ---------------------------------------- ----------- ------------
+    Warp Cycles Per Issued Instruction             cycle        20,08
+    Warp Cycles Per Executed Instruction           cycle        20,08
+    Avg. Active Threads Per Warp                                31,92
+    Avg. Not Predicated Off Threads Per Warp                    21,11
+    ---------------------------------------- ----------- ------------
+
+    OPT   Est. Speedup: 20.95%                                                                                          
+          Instructions are executed in warps, which are groups of 32 threads. Optimal instruction throughput is         
+          achieved if all 32 threads of a warp execute the same instruction. The chosen launch configuration, early     
+          thread completion, and divergent flow control can significantly lower the number of active threads in a warp  
+          per cycle. This kernel achieves an average of 31.9 threads being active per cycle. This is further reduced    
+          to 21.1 threads per warp due to predication. The compiler may use predication to avoid an actual branch.      
+          Instead, all instructions are scheduled, but a per-thread condition code or predicate controls which threads  
+          execute the instructions. Try to avoid different execution paths within a warp when possible.                 
+
+    Section: Instruction Statistics
+    ---------------------------------------- ----------- ------------
+    Metric Name                              Metric Unit Metric Value
+    ---------------------------------------- ----------- ------------
+    Avg. Executed Instructions Per Scheduler        inst    1 018 368
+    Executed Instructions                           inst   32 587 776
+    Avg. Issued Instructions Per Scheduler          inst 1 018 444,38
+    Issued Instructions                             inst   32 590 220
+    ---------------------------------------- ----------- ------------
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   512
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                 16 384
+    Registers Per Thread             register/thread              16
+    Shared Memory Configuration Size           Kbyte           16,38
+    Driver Shared Memory Per Block       Kbyte/block            1,02
+    Dynamic Shared Memory Per Block      Kbyte/block            4,10
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM               8
+    Threads                                   thread       8 388 608
+    Uses Green Context                                             0
+    Waves Per SM                                              682,67
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            8
+    Block Limit Shared Mem                block            3
+    Block Limit Warps                     block            3
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        91,93
+    Achieved Active Warps Per SM           warp        44,13
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- ------------
+    Metric Name                Metric Unit Metric Value
+    -------------------------- ----------- ------------
+    Average L1 Active Cycles         cycle 1 866 037,38
+    Total L1 Elapsed Cycles          cycle   14 960 424
+    Average L2 Active Cycles         cycle 1 855 417,75
+    Total L2 Elapsed Cycles          cycle    8 152 348
+    Average SM Active Cycles         cycle 1 866 037,38
+    Total SM Elapsed Cycles          cycle   14 960 424
+    Average SMSP Active Cycles       cycle 1 865 093,34
+    Total SMSP Elapsed Cycles        cycle   59 841 696
+    -------------------------- ----------- ------------
+
+    WRN   The optional metric dram__cycles_active.avg could not be found. Collecting it as an additional metric could   
+          enable the rule to provide more guidance.                                                                     
+
+    Section: Source Counters
+    ------------------------- ----------- ------------
+    Metric Name               Metric Unit Metric Value
+    ------------------------- ----------- ------------
+    Branch Instructions Ratio           %         0,11
+    Branch Instructions              inst    3 424 256
+    Branch Efficiency                   %          100
+    Avg. Divergent Branches                          0
+    ------------------------- ----------- ------------
+

@@ -22,12 +22,14 @@ __global__ void reduceSum(int* input, int* output, int n)
     //start position is input array for the block
     unsigned int start = 2*blockIdx.x*blockDim.x;
 
-    //each thread loads two values into shared memory
-    partialSum[tid] = input[start + tid];
-    partialSum[blockDim.x+tid] = input[start + blockDim.x+tid];
+    //perform first reduction step while loading
+    //store sum of 2 input values in shared memory
+    //sdata[t] = input[t] + input[t + blocksize]
+    partialSum[tid] = input[start + tid] + input[start + tid + blockDim.x];
     
-    //perform reduction by halving stride each iteration
-    for (unsigned int stride = blockDim.x; stride > 0; stride >>= 1)
+    //first reduction step has already been made so I start stride at
+    //half the block size so it doesn't go out of bounds
+    for (unsigned int stride = blockDim.x / 2; stride > 0; stride >>= 1)
     {
         //wait until all threads have finished previous step
         __syncthreads();
@@ -51,7 +53,10 @@ int main(void) {
     const int threadsPerBlock = 512;
     const int blocksPerGrid = (numElements + threadsPerBlock * 2 - 1) /
     (threadsPerBlock * 2);
-    const int smemSize = 2 * threadsPerBlock * sizeof(int);
+
+    //allocate half of shared memory, now each thread stores one partial sum instead of two values
+    //shared memory per block is now 2048 bytes instead of 4096
+    const int smemSize = threadsPerBlock * sizeof(int);
     int *h_input = (int *)malloc(numElements * sizeof(int));
     int *h_output = (int *)malloc(blocksPerGrid * sizeof(int));
     

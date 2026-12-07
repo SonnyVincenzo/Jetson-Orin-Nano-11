@@ -1,0 +1,9 @@
+
+
+
+Q2.1 Do blocksPerGrid and smemSize need to change for the new kernel? Explain.
+
+Q2.2 Profile this version. How much faster is it?
+
+Q2.3 Explain why ex2 is faster and more efficient than ex1.
+

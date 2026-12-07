@@ -1,0 +1,11 @@
+
+
+
+Q3.1 How much did the Duration change?
+
+Q3.2 Is there a way to improve the code by not using loops? What is this practice called?
+
+Q3.3 What happens when only one warp is left running? Is there any risk of race
+conditions then? Explain.
+
+Q3.4 Can we take advantage of this situation in some way?

@@ -1,0 +1,16 @@
+
+
+Q1.1 What do these show when you hit a breakpoint in the reduceSum function?
+
+Q1.2 How did you do it? (hint: a breakpoint can be edited; do it while the program is
+stopped in the kernel, because before the first stop the debugger knows no threadIdx
+and silently drops a condition it cannot read)
+
+Q1.3 What is the Duration of your kernel?
+
+Q1.4 Does the ncu output tell you why the kernel performs so poorly? Pick out the relevant
+lines (the OPT blocks) and explain to the lab assistant what could be improved.
+
+Q1.5 Is it faster or slower? What did you expect?
+
+Q1.6 Why does the execution speed differ?

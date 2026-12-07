@@ -2,8 +2,17 @@
 
 
 Q2.1 Do blocksPerGrid and smemSize need to change for the new kernel? Explain.
+No they don't need to change. The updated reduceSum kernel still processes 2 input
+elements per thread and both elements are stored in shared memory. 
 
 Q2.2 Profile this version. How much faster is it?
+The new kernel is 2.25 ms. 
+4.19/2.25 = 1.86 times faster.
 
 Q2.3 Explain why ex2 is faster and more efficient than ex1.
+It is faster because the reduction is changed so that the active threads
+are consecutive instead of being scattered throughout the block. 
+Fewer warps need to perform the additions and consecutive memory accesses reduce
+bank conflicts.
 
+lecture 8 pg 11

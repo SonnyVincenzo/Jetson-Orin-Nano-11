@@ -2,3 +2,7 @@
 
 
 Q4.1 Are the min, max and mean values what you expected?
+Yes the values were what I expected. When i covered the camera, the mean decreased
+because the image became darker. I flashed a light towards the camera and the mean
+increased. This is expected because darker pixels have lower values and brighter
+pixels have higher values.

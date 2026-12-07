@@ -2,15 +2,53 @@
 
 Q1.1 What do these show when you hit a breakpoint in the reduceSum function?
 
+threadIdx.x = 0
+blockIdx.x  = 0
+blockDim.x  = 512
+gridDim.x   = 16384
+
 Q1.2 How did you do it? (hint: a breakpoint can be edited; do it while the program is
 stopped in the kernel, because before the first stop the debugger knows no threadIdx
 and silently drops a condition it cannot read)
 
+I right clicked the breakpoint inside the reduceSum function 
+when the debugger was stopped in the kernel.
+I then clicked "edit breakpoint" and typed in "threadIdx.x == 76".
+I got the results: 
+threadIdx.x = 76
+blockIdx.x  = 18
+blockDim.x  = 512
+gridDim.x   = 16384
+
 Q1.3 What is the Duration of your kernel?
+4.19 ms
 
 Q1.4 Does the ncu output tell you why the kernel performs so poorly? Pick out the relevant
 lines (the OPT blocks) and explain to the lab assistant what could be improved.
 
+Yes, the OPT says 
+"OPT   Est. Speedup: 19.24%                                                                                          
+          The memory access pattern for shared loads might not be optimal and causes on average a 1.7 - way bank        
+          conflict across all 3653632 shared load requests.This results in 2621991 bank conflicts,  which represent     
+          41.16% of the overall 6370579 wavefronts for shared loads. Check the Source Counters section for uncoalesced  
+          shared loads."
+
+The shared memory access pattern causes bank conflicts.
+Multiple threads try to access different values in the same memory bank at the same time.
+Some memory requests have to wait, which makes the program slower. 
+I can improve this by making consecutive threads access consecutive shared memory locations. 
+
+lecture 8, pg 10
+
 Q1.5 Is it faster or slower? What did you expect?
+It is slower. It is now 7.52 ms compared to 4.19 ms. I expected this because of 
+the previous assignment in exercise 3 where 1024 threads per block had unused threads. 
+It is also because increasing the block size doesn't increase
+the number of threads but it just changes how they're divided. 
 
 Q1.6 Why does the execution speed differ?
+It is similar to lab 4 exercise 3, where 1024 threads per block 
+causes the SM to leave out potential threads. 
+1536/512  = 3   (3 even blocks used to their full potential)
+1536/1024 = 1.5 (1024 threads are being used while there is unused space for 512 threads)
+This is why the 1024 version is slower.

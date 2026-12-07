@@ -2,10 +2,32 @@
 
 
 Q3.1 How much did the Duration change?
+It became 2.13 ms. 
+1.97 times faster than exercise 1 and 1.06 times
+faster than exercise 2.
 
 Q3.2 Is there a way to improve the code by not using loops? What is this practice called?
+Yes it is called loop unrolling. You take the for loop and make it not be a for loop.
+For example:
+    for(int i = 0; i < 3; i++)
+        sum += input[i]
+becomes: 
+    sum += input[0]
+    sum += input[1]
+    sum += input[2]
+both of them do the same addition but the unrolled for loop doesn't increase i, and
+check the loop to see if it's done, which improves performance.
+
+lecture 8, pg 17
 
 Q3.3 What happens when only one warp is left running? Is there any risk of race
 conditions then? Explain.
+When only one warp is left running, then a max of 32 threads are still active
+in the calculation. Race conditions can still happen because threads within a warp
+aren't guaranteed to stay synchronized. A thread can read a value before another
+thread has finished writing it. Because of this, synchronization is still needed. 
 
 Q3.4 Can we take advantage of this situation in some way?
+Yes because only 1 warp is performing the remaining calculations. syncwarp can be used
+instead of syncthreads for the final steps. Only the warp needs to be synchronized instead
+of the whole block. 
